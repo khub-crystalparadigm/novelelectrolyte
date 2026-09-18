@@ -1,0 +1,6 @@
+Model,Unweighted F1 (test),Class-weighted F1 (test),Threshold-Tuned F1 (test),Best SMOTE-NC F1 (test),Best SMOTE Ratio,Best Overall Approach,PR-AUC (best approach)
+XGBoost,0.8864,0.8632,0.8889,0.8889,20%,Threshold Tuning (tau=0.90),0.9601
+Gradient Boosting,0.8571,0.8556,0.8851,0.8736,20%,Threshold Tuning (tau=0.85),0.9619
+Random Forest,0.8706,0.8495,0.8353,0.8757,20%,SMOTE-NC (20% share),0.9655
+Logistic Regression,0.8372,0.783,0.8315,0.8427,20%,SMOTE-NC (20% share),0.9306
+TabPFN,0.9091,N/A (not supported),0.9143,0.9143,20%,Threshold Tuning (tau=0.40),0.9815

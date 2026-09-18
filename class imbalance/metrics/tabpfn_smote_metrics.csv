@@ -1,0 +1,4 @@
+Model,SMOTE Ratio,Sampling Strategy,Split,Accuracy,Precision,Recall,F1,ROC-AUC,PR-AUC
+TabPFN,20%,0.25,Test (Untouched),0.9875,0.8989,0.9302,0.9143,0.9976,0.982
+TabPFN,30%,0.43,Test (Untouched),0.9842,0.8602,0.9302,0.8939,0.9971,0.979
+TabPFN,40%,0.67,Test (Untouched),0.9808,0.8182,0.9419,0.8757,0.9968,0.975

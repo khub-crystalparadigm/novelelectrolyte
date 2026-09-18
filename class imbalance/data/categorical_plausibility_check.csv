@@ -1,0 +1,6 @@
+Categorical Feature,Real Min,Real Max,Real Mean,Real Unique Count,Synthetic Min,Synthetic Max,Synthetic Mean,Synthetic Unique Count,Synthetic Within Real Domain,Integer Preserved
+spacegroup_num,2.0,227.0,94.9475,40,2.0,227.0,93.73924877517692,37,True,True
+is_centrosymmetric,0.0,1.0,0.53,2,0.0,1.0,0.45345672291780076,2,True,True
+MagpieData mode MendeleevNumber,1.0,95.0,94.3775,3,94.0,95.0,94.69297768100164,2,True,True
+MagpieData mode NsUnfilled,0.0,0.0,0.0,1,0.0,0.0,0.0,1,True,True
+MagpieData mode NpUnfilled,0.0,1.0,0.9975,2,1.0,1.0,1.0,1,True,True

@@ -1,0 +1,6 @@
+Screening_Stage,Filter_Criterion,Threshold_Applied,Input_Count,Retained_Count,Retained_Pct,Removed_Count,Removed_Pct
+Stage 1: Input Dataset,All Li-containing solid materials,Li composition > 0,8006,8006,100,0,0
+Stage 2: Thermodynamic Stability,Energy above convex hull (E_hull-m),E_hull-m < 0.03 eV/atom,8006,8006,100,0,0
+Stage 3: Electronic Insulation,Metallic probability (Metal Prob.),Metal Prob. < 0.10,8006,7741,96.68998251,265,3.310017487
+Stage 4: Fast Li-Ion Conductor (BVSE),High-throughput estimated migration barrier,estimated_barrier < 0.40 eV,8006,572,7.144641519,7434,92.85535848
+Final Integrated Screening Pool,Fast + Stable + Non-metallic combined,Barrier < 0.4 eV & E_hull < 0.03 eV & Metal < 0.10,8006,555,6.932300774,7451,93.06769923

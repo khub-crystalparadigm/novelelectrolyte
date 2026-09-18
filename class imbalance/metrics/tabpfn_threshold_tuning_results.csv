@@ -1,0 +1,2 @@
+Model,Optimal Threshold (Val),Val F1 at tau*,Test Precision (tau=0.5),Test Recall (tau=0.5),Test F1 (tau=0.5),Test Confusion Matrix (tau=0.5),Test Precision (tau*),Test Recall (tau*),Test F1 (tau*),Test Confusion Matrix (tau*),Test ROC-AUC,Test PR-AUC
+TabPFN,0.25,0.9398907103825137,0.9080459770114943,0.9186046511627907,0.9132947976878613,"[[1107, 8], [7, 79]]",0.9148936170212766,1.0,0.9555555555555556,"[[1107, 8], [0, 86]]",0.9994159974971322,0.9928409056017011
