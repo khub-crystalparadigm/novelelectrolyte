@@ -107,7 +107,7 @@ make_table(doc, ["Question", "Current evidence-based answer"], [
 
 doc.add_heading("1. Dataset source and screening funnel", level=1)
 doc.add_paragraph(
-    "The workflow began from a Matterverse export of inorganic materials and calculated descriptors. The supplied export has 896,068 unique IDs. The old repository README says 896,069, a one-entry discrepancy. The complete initial export is not stored in this checkout; the dataset README points to the shared spreadsheet. Later-stage files and the 8,006-row model input are present. The local Stage 1 and Stage 2 CSVs are incomplete, so their counts are available but their exact filter implementations cannot be reconstructed from local rows."
+    "The workflow began from a Matterverse export of inorganic materials and calculated descriptors. The supplied export has 896,068 unique IDs. The old repository README says 896,069, a one-entry discrepancy. The connected project stores the original spreadsheet export at additional data/reference/initial_material_database_export.csv. The Git checkout links to the shared spreadsheet. Later-stage files and the 8,006-row model input are present. The local Stage 1 and Stage 2 CSVs are incomplete, so their counts are available but their exact filter implementations cannot be reconstructed from local rows."
 )
 make_table(doc, ["Stage", "Retained", "Removed from prior stage", "% retained", "Filter / evidence"], [
     ("Initial export", "896,068", "—", "—", "Matterverse export; README discrepancy is 1 record."),
@@ -121,7 +121,7 @@ make_table(doc, ["Stage", "Retained", "Removed from prior stage", "% retained", 
     ("Shortlist", "15", "331 from Stage 7", "4.34%", "Archived distance-selected candidates for follow-up; not a new full-dataset BVSE ranking."),
 ], size=8)
 doc.add_paragraph(
-    "Stage counts are historical pipeline counts, not a new end-to-end reproduction from the raw export. The available records audit the Stage 3–7 IDs and show that the 8,006 distance labels match the stored criterion. The complete initial export and some original early filters are not in the local project."
+    "Stage counts are historical pipeline counts, not a new end-to-end reproduction from the raw export. The available records audit the Stage 3–7 IDs and show that the 8,006 distance labels match the stored criterion. The starting export is available locally. The missing early filter implementations limit reconstruction."
 )
 doc.add_paragraph("Overall, 346/896,068 (0.0386%) remained after Stage 7, and 15/896,068 (0.00167%) were shortlisted for the reported candidate follow-up.")
 
@@ -231,10 +231,13 @@ make_table(doc, ["Material ID", "Composition", "Space group"], [
 doc.add_paragraph("Candidate analysis included CIF formula/site/symmetry checks, BVlain percolation barriers, and CHGNet MD. Only six original MSD trajectories were recovered and refit. Do not say the classifier ran only on the final 15; it was an 8,006-row proxy-label classification experiment.")
 
 doc.add_heading("7. BVSE, 1D/2D/3D and the naming issue", level=1)
-doc.add_paragraph("The paper title does not contain BVSE. BVSE appears in the keywords and background because barrier calculations are part of the subject. The original classifier target was not BVSE: it was reciprocal distance. The original wording blurred those two steps. The revision now identifies the old quantity as a proxy and reports the later BVlain calculations as separate evidence.")
+doc.add_paragraph("The original manuscript is titled “Multistage BVSE–Machine Learning Screening and Molecular Dynamics Validation for Solid-State Electrolyte Discovery.” Its abstract attributes 572 selections to barriers below 0.40 eV and calls the 15 shortlisted structures the lowest-barrier candidates. The archived labels instead follow a reciprocal-distance rule. The current draft is titled “Multistage Screening and Molecular Dynamics Assessment of Lithium Solid-State Electrolytes.” This title describes both the original selection and the scope of the single-trajectory MD estimates.")
 doc.add_paragraph("In BVlain, 1D, 2D and 3D describe the dimensionality/connectivity of percolating lithium migration pathways on the energy landscape. The outputs are barriers in eV for each pathway dimensionality. They are not the number of model features or classes. The old reciprocal-distance label had no pathway dimensionality.")
 doc.add_paragraph("Full-set BVlain settings: version 0.25.1, Li⁺, 10 Å cutoff, k=100, f=0.74, softBV covalent radii disabled, 5 eV search limit. At 0.20 Å, 7,211 rows computed 1D/2D/3D barriers. After retry, 795 remained failed: 693 missing Pm parameters, 40 missing H parameters, 56 without a standard charge-balanced oxidation assignment, and 6 other element/charge lookup errors. No barrier labels were assigned to failures. The 15 shortlisted CIFs have separate 0.10 Å results.")
 doc.add_paragraph("For six accepted MD fits, the 0.10 Å BVlain barriers have Spearman correlations with MD conductivity of −0.30 for 1D (p=0.60), −0.30 for 2D (p=0.60), and −0.17 for 3D (p=0.75). These results do not support a positive BVSE-to-MD rank relationship in this small subset. The earlier −0.43 used reciprocal distance, not BVSE barriers.")
+
+doc.add_paragraph("Matching the original selections by material ID gives a direct comparison. Of the 572 structures selected at 1/d < 0.40 Å⁻¹, 551 have a completed 0.20 Å-grid BVlain result. Only 33 of those have E₃ᴅ < 0.40 eV. The other 518 have E₃ᴅ ≥ 0.40 eV, and 21 selected structures lack a result. Another 335 structures outside the original selection meet this 3D barrier criterion. This comparison evaluates the screening rule. Classifier precision in Table 2 concerns a different question.")
+doc.add_paragraph("Reviewer 2 compared the six conductivity ranks printed in the original table and reported ρ = −0.43. Both quantities in that comparison were presented as conductivities, so agreement would imply a positive association. The revision compares explicit barriers with MD conductivity, for which lower barrier would instead suggest higher conductivity. With six fits the observed association is weak. Neither reviewer identifies 1/d as the source of the original labels, requests a complete BVSE rerun, or alleges fabrication. The label audit and added BVlain calculations are corrections initiated by the authors during revision.")
 
 doc.add_heading("8. Molecular dynamics parameters and outputs", level=1)
 doc.add_paragraph("Reported CHGNet MD used a fixed-volume cell at 300 K, a 2 fs time step, Berendsen thermostat with 100 fs coupling, and a reported 50 ps equilibration. Six recovered production trajectories each contain 6,001 frames at 0.2 ps intervals (1.2 ns). Analysis used unwrapped coordinates and time-origin-averaged lithium MSD. The 3D self-diffusion coefficient is fitted MSD slope divided by six. Conductivity is estimated by Nernst–Einstein using Li⁺ number density; it omits cross-correlations between ions.")
@@ -271,7 +274,7 @@ make_table(doc, ["Earlier problem", "Correction", "Meaning"], [
     ("BVSE rerun had failures; manuscript status stale.", "Report 7,211 successes/795 failures and update status text.", "No complete full-set barrier labels."),
     ("Initial-count table arithmetic mismatch.", "Correct 896,068 initial records and 888,062 removed before 8,006 remain.", "Table now agrees with supplied export count."),
 ], size=8)
-doc.add_paragraph("The coherent account is: original distance-based screening and proxy-label ML; reviewer-triggered explicit BVlain follow-up; independent MD follow-up on the archived shortlist; and revised claims that distinguish these stages. The new calculations are not silently substituted for the original labels.")
+doc.add_paragraph("The coherent account is: original distance-based screening and proxy-label ML; reviewer-triggered explicit BVlain follow-up; reanalysis of existing MD trajectories from the archived shortlist; and revised claims that distinguish these stages. The new calculations are not silently substituted for the original labels.")
 
 doc.add_heading("11. What is in the project kit", level=1)
 make_table(doc, ["Folder", "Contents and limits"], [
@@ -280,7 +283,7 @@ make_table(doc, ["Folder", "Contents and limits"], [
     ("findings/01_code/", "BVlain runner, CHGNet runner/smoke code, MSD refit, audit, document builder and verifier."),
     ("git/novelelectrolyte/review_revision/", "Organized branch copy of manuscript, response, supplement, audit, code, data and BVSE run package."),
     ("class imbalance/ and tabpfn/", "Conventional ML code, class-balancing code, TabPFN pipeline/notebook and prepared 44-descriptor training input. The external checkpoint/token are not included."),
-    ("Initial raw export", "Not stored locally; dataset README links the shared spreadsheet."),
+    ("Initial raw export", "Stored in additional data/reference/initial_material_database_export.csv in the connected project. The Git dataset README links the shared spreadsheet."),
 ], size=8)
 doc.add_paragraph("The review branch currently contains the revision package. The TabPFN code is present, but no cloud checkpoint or valid external token is bundled, and the revision does not claim a new TabPFN run. The BVSE run package contains its runner, structures and current table; the 795 failures remain documented.")
 
@@ -303,5 +306,9 @@ doc.core_properties.title = "Research Workflow and Reviewer Revision Guide"
 doc.core_properties.subject = "Dataset, features, filters, machine learning, BVSE, MD and reviewer response"
 doc.core_properties.author = "Research project working document"
 OUT.parent.mkdir(parents=True, exist_ok=True)
-doc.save(OUT)
+try:
+    doc.save(OUT)
+except PermissionError:
+    OUT = OUT.with_stem(OUT.stem + "_Updated")
+    doc.save(OUT)
 print(OUT)
