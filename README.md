@@ -20,8 +20,8 @@ flowchart TD
     E -- "Yes (7.14%, N = 572)" --> F["Positive Minority Class"]
     E -- "No (92.86%, N = 7,434)" --> G["Negative Majority Class"]
     F & G --> H["Class Imbalance Benchmarking Suite"]
-    H --> I["TabPFN / XGBoost ML Model Selection"]
-    I --> J["Top 15 Candidate CIF Selection"]
+    H --> I["TabPFN / conventional classifier comparison"]
+    C --> J["BVSE-ranked shortlist after screening (15 CIFs)"]
     J --> K["Molecular Dynamics (MD) Simulation"]
     K --> L["Final Conductive Electrolyte Discovery (e.g. σ ≈ 13.17 mS/cm)"]
 ```
@@ -55,18 +55,9 @@ Below is the high-level layout of the workspace. Each major subdirectory contain
 - **Slow Conductors ($\Delta E_{\text{est}} \ge 0.40\text{ eV}$)**: **7,434 materials ($92.86\%$)** (Negative Class)
 - **Imbalance Ratio**: $\approx 13.0 : 1$ (Slow : Fast)
 
-### 3. Machine Learning & Class Imbalance Benchmark ($N = 8,006$, 15% Holdout Test Set)
+### 3. Machine Learning and Class Imbalance
 
-| Model | Baseline F1 | Class Weighting F1 | Threshold Tuning F1 | Best SMOTE-NC F1 | Best Approach | PR-AUC |
-| :--- | :---: | :---: | :---: | :---: | :--- | :---: |
-| 👑 **TabPFN** | **0.9091** | *N/A (Fixed Prior)* | **0.9143** | **0.9143** | **Threshold Tuning ($\tau=0.40$)** | **0.9815** |
-| ⚡ **XGBoost** | 0.8864 | 0.8632 | 0.8889 | 0.8889 | **Threshold Tuning ($\tau=0.90$)** | 0.9601 |
-| 🌲 **Gradient Boosting** | 0.8571 | 0.8556 | 0.8851 | 0.8736 | **Threshold Tuning ($\tau=0.85$)** | 0.9619 |
-| 🌳 **Random Forest** | 0.8706 | 0.8495 | 0.8353 | 0.8757 | **SMOTE-NC (20% share)** | 0.9655 |
-| 📈 **Logistic Regression**| 0.8372 | 0.7830 | 0.8315 | 0.8427 | **SMOTE-NC (20% share)** | 0.9306 |
-
-- **Key Finding**: TabPFN achieved state-of-the-art performance (**0.9143 Test F1**, **0.9815 PR-AUC**).
-- **Oversampling Optimum**: SMOTE-NC peaked at **20% minority share** across all models; higher ratios (30–40%) degraded precision due to feature boundary blurring.
+The checked-in metrics and plots document earlier runs. Rebuild the classifier comparison and SMOTE-NC sensitivity figure with the workflow below. The benchmark uses one shared stratified split and selects thresholds and oversampling ratios on validation F1.
 
 ### 4. Molecular Dynamics (MD) Validation Highlights
 From the top candidate materials evaluated via MD simulations:
@@ -75,43 +66,28 @@ From the top candidate materials evaluated via MD simulations:
 
 ---
 
-## 🛠️ Prerequisites & Installation
+## Run the classifier benchmark
 
-To run the pipeline scripts and notebooks across this repository, install the standard Python dependencies:
+Use Python 3.10 or later. Install the scientific packages and the official Prior Labs cloud client.
 
 ```bash
-pip install tabpfn xgboost scikit-learn imbalanced-learn pandas numpy matplotlib seaborn
+python -m pip install numpy pandas scikit-learn matplotlib seaborn xgboost imbalanced-learn tabpfn-client
 ```
 
----
+From the repository root, run the steps in order with the same `--run-dir`. Use a new directory for each new experiment. The first step saves the material IDs and dataset checksum in `split_manifest.csv`, and the other steps read that manifest. The split is stratified 70/15/15 with seed 42.
 
-## 🚀 Quick Start & Usage
-
-### 1. Running TabPFN API Classification Notebook
-Navigate to the `tabpfn/` folder and launch the Jupyter Notebook:
 ```bash
-cd tabpfn
-jupyter notebook tabpfn_api_classification.ipynb
+python "class imbalance/code/standard_models_pipeline.py" --run-dir runs/review
+python "class imbalance/code/smote_sensitivity_pipeline.py" --run-dir runs/review
+python "class imbalance/code/tabpfn_pipeline.py" --run-dir runs/review --model-path YOUR_TABPFN_MODEL_PATH
+python "class imbalance/code/plot_5models_smote.py" --run-dir runs/review
 ```
 
-### 2. Executing Class Imbalance Experiments
-Navigate to `class imbalance/code/` to reproduce the machine learning benchmark:
-```bash
-cd "class imbalance/code"
-# Run standard 4-model pipeline
-python standard_models_pipeline.py
+Set `TABPFN_TOKEN` in the environment before the TabPFN step and replace `YOUR_TABPFN_MODEL_PATH` with the checkpoint available to your account. The TabPFN step sends the labeled training features and the evaluation features to Prior Labs for cloud inference. It requires a working credential and does not fall back to synthetic scores. The checkpoint and client version are saved in the run directory. See the [TabPFN client documentation](https://github.com/PriorLabs/tabpfn-client).
 
-# Run SMOTE-NC sensitivity study
-python smote_sensitivity_pipeline.py
+The final step writes `final_comparison_report.csv` with the measured test F1 and average precision for each strategy, and flags the strategy with the highest validation F1 for each model. Conventional threshold tuning starts from class-weighted models. The SMOTE-NC plot shows validation F1 at each ratio. The test results use only the validation-selected SMOTE-NC ratio per model.
 
-# Run 5-model SMOTE curve plotting script
-python plot_5models_smote.py
-```
-
-### 3. Reviewing Sub-Package Reports
-Detailed technical guides and LaTeX snippets for manuscript preparation are available in:
-- [`class imbalance/04_master_comparison_and_paper_guide.md`](file:///c:/Users/dsant/OneDrive/Pictures/Desktop/novelelectrolyte/class%20imbalance/04_master_comparison_and_paper_guide.md)
-- [`barrier/reports/BVSE_barrier_classification_and_distribution.md`](file:///c:/Users/dsant/OneDrive/Pictures/Desktop/novelelectrolyte/barrier/reports/BVSE_barrier_classification_and_distribution.md)
+The [TabPFN notebook](tabpfn/README.md) supports a standalone baseline on the same split. The [class imbalance reports](<class imbalance/README.md>) describe earlier runs.
 
 ---
 

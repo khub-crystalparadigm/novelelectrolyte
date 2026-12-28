@@ -18,7 +18,6 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
 
-from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
 from sklearn.pipeline import Pipeline
 from sklearn.metrics import (
@@ -38,12 +37,7 @@ from xgboost import XGBClassifier
 from sklearn.ensemble import RandomForestClassifier, GradientBoostingClassifier
 from sklearn.linear_model import LogisticRegression
 
-# Optional TabPFN
-try:
-    from tabpfn import TabPFNClassifier
-    TABPFN_INSTALLED = True
-except ImportError:
-    TABPFN_INSTALLED = False
+from benchmark_data import RANDOM_STATE, load_and_split_data, run_parser
 
 # Suppress warnings for clean reporting
 warnings.filterwarnings("ignore")
@@ -56,7 +50,6 @@ if hasattr(sys.stdout, 'reconfigure'):
         pass
 
 # Set random seed
-RANDOM_STATE = 42
 np.random.seed(RANDOM_STATE)
 
 # Plotting aesthetic configuration
@@ -73,57 +66,6 @@ plt.rcParams['figure.titlesize'] = 14
 
 # ==============================================================================
 # 1. DATA LOADING AND STRATIFIED PARTITIONING
-# ==============================================================================
-def load_and_split_data(dataset_path="training_dataset (1).csv"):
-    """
-    Loads materials dataset and performs stratified 70/15/15 train/val/test split.
-    Preserves exact class ratio (~7.14% positive) across splits.
-    """
-    if not os.path.exists(dataset_path):
-        # Check alternative common names
-        alternatives = ["features_44_labeled.csv", "training_dataset.csv", "dataset.csv"]
-        for alt in alternatives:
-            if os.path.exists(alt):
-                dataset_path = alt
-                break
-        else:
-            raise FileNotFoundError(f"Dataset file '{dataset_path}' not found.")
-
-    df = pd.read_csv(dataset_path)
-    print(f"Loaded dataset '{dataset_path}' with shape: {df.shape}")
-
-    # Separate identifier columns from 44 physical/structural descriptors and binary target
-    non_feature_cols = [col for col in ['mv_id', 'Formula'] if col in df.columns]
-    target_col = 'label' if 'label' in df.columns else 'is_fast_conductor'
-    
-    if target_col not in df.columns:
-        target_col = df.columns[-1]
-
-    feature_cols = [c for c in df.columns if c not in non_feature_cols and c != target_col]
-    
-    X = df[feature_cols].copy()
-    y = df[target_col].astype(int).copy()
-
-    print(f"Features: {len(feature_cols)} descriptors")
-    print(f"Target distribution: Total={len(y)}, Class 0 (Slow)={sum(y==0)}, Class 1 (Fast)={sum(y==1)} ({y.mean()*100:.2f}%)")
-
-    # Stratified Split: 70% Train, 30% Temp -> then 15% Val, 15% Test
-    X_train, X_temp, y_train, y_temp = train_test_split(
-        X, y, test_size=0.30, random_state=RANDOM_STATE, stratify=y
-    )
-    X_val, X_test, y_val, y_test = train_test_split(
-        X_temp, y_temp, test_size=0.50, random_state=RANDOM_STATE, stratify=y_temp
-    )
-
-    print(f"Split sizes: Train={len(X_train)} ({y_train.mean()*100:.2f}% pos), "
-          f"Val={len(X_val)} ({y_val.mean()*100:.2f}% pos), "
-          f"Test={len(X_test)} ({y_test.mean()*100:.2f}% pos)")
-
-    return X_train, X_val, X_test, y_train, y_val, y_test, feature_cols
-
-
-# ==============================================================================
-# 2. METRIC COMPUTATION HELPER
 # ==============================================================================
 def compute_metrics(y_true, y_pred, y_prob):
     """
@@ -192,12 +134,6 @@ def build_and_train_models(X_train, y_train):
          The loss gradient for positive samples is magnified by w_1/w_0, shifting the 
          hyperplane decision boundary away from the minority class.
     
-    5. TabPFN:
-       - TabPFN is a pre-trained In-Context Prior-Data Transformer. Its architecture 
-         processes training points directly as key-value tokens in self-attention layers.
-       - Its .fit() API does not accept class_weight or sample_weight. Therefore, TabPFN 
-         is left unweighted during training, and class imbalance is handled exclusively 
-         via Task 2 (decision threshold tuning).
     """
     n_neg = int(np.sum(y_train == 0))
     n_pos = int(np.sum(y_train == 1))
@@ -266,23 +202,6 @@ def build_and_train_models(X_train, y_train):
         ('clf', LogisticRegression(max_iter=1000, class_weight='balanced', random_state=RANDOM_STATE))
     ])
 
-    # --- 5. TabPFN (Check availability and authentication) ---
-    tabpfn_available = False
-    if TABPFN_INSTALLED:
-        try:
-            tabpfn_model = TabPFNClassifier(random_state=RANDOM_STATE, ignore_pretraining_limits=True)
-            tabpfn_model.fit(X_train.iloc[:50], y_train.iloc[:50])
-            tabpfn_available = True
-            models["TabPFN (Unweighted)"] = TabPFNClassifier(
-                random_state=RANDOM_STATE,
-                ignore_pretraining_limits=True
-            )
-            print("TabPFN initialized successfully.")
-        except Exception as e:
-            print(f"TabPFN not active ({e}).")
-            print("Note: TabPFN v2 API requires TABPFN_TOKEN or interactive license acceptance.")
-            print("Continuing with standard models; TabPFN handling and documentation preserved.")
-
     # Train all models
     fitted_models = {}
     sample_weights_train = compute_sample_weight('balanced', y_train)
@@ -296,7 +215,7 @@ def build_and_train_models(X_train, y_train):
             model.fit(X_train, y_train)
         fitted_models[name] = model
 
-    return fitted_models, tabpfn_available
+    return fitted_models
 
 
 def evaluate_task1(fitted_models, X_train, y_train, X_val, y_val, X_test, y_test):
@@ -478,6 +397,8 @@ def tune_decision_thresholds(fitted_models, X_val, y_val, X_test, y_test, output
             "Model Variant Used": full_name,
             "Optimal Threshold (Val)": best_threshold,
             "Val F1 at tau*": best_val_f1,
+            "Val F1 at tau=0.5": f1_score(y_val, y_val_prob >= 0.5, zero_division=0),
+            "Test Average Precision": average_precision_score(y_test, y_test_prob),
             "Test Precision (tau=0.5)": test_p_def,
             "Test Recall (tau=0.5)": test_r_def,
             "Test F1 (tau=0.5)": test_f1_def,
@@ -646,18 +567,46 @@ def generate_task3_summary(df_task1, df_tuning):
 # ==============================================================================
 # 6. MAIN PIPELINE EXECUTION & EXPORTS
 # ==============================================================================
+def comparison_rows(metrics, tuned):
+    validation = metrics[metrics["Split"] == "Val"].set_index("Model")
+    test = metrics[metrics["Split"] == "Test"].set_index("Model")
+    rows = []
+    for name, test_row in test.iterrows():
+        model, variant = name.removesuffix(")").rsplit(" (", 1)
+        rows.append({
+            "Model": model,
+            "Strategy": {"Unweighted": "Unweighted", "Weighted": "Class weighting"}[variant],
+            "Validation F1": validation.loc[name, "F1"],
+            "Test F1": test_row["F1"],
+            "Test Average Precision": test_row["PR-AUC"],
+            "Threshold": 0.5,
+        })
+    for _, row in tuned.iterrows():
+        rows.append({
+            "Model": row["Base Model"],
+            "Strategy": "Class weighting + threshold tuning",
+            "Validation F1": row["Val F1 at tau*"],
+            "Test F1": row["Test F1 (tau*)"],
+            "Test Average Precision": row["Test Average Precision"],
+            "Threshold": row["Optimal Threshold (Val)"],
+        })
+    return pd.DataFrame(rows)
+
+
 def main():
     print("=" * 80)
     print("CLASS IMBALANCE HANDLING PIPELINE: SOLID-STATE ELECTROLYTE SCREENING")
     print("=" * 80)
 
-    output_dir = "."
+    run_dir = run_parser("Run the conventional classifier benchmark").parse_args().run_dir
+    output_dir = run_dir / "standard"
+    output_dir.mkdir(parents=True, exist_ok=True)
 
     # Step 1: Load and partition data
-    X_train, X_val, X_test, y_train, y_val, y_test, features = load_and_split_data("training_dataset (1).csv")
+    X_train, X_val, X_test, y_train, y_val, y_test, features = load_and_split_data(run_dir=run_dir)
 
     # Step 2: Build and train models (Task 1)
-    fitted_models, tabpfn_status = build_and_train_models(X_train, y_train)
+    fitted_models = build_and_train_models(X_train, y_train)
 
     # Step 3: Evaluate Task 1 (Train / Val / Test)
     df_task1 = evaluate_task1(fitted_models, X_train, y_train, X_val, y_val, X_test, y_test)
@@ -678,6 +627,8 @@ def main():
     df_comp.to_csv(os.path.join(output_dir, "metrics_task1_comparison.csv"), index=False)
     df_tuning.to_csv(os.path.join(output_dir, "task2_threshold_tuning_results.csv"), index=False)
     df_summary.to_csv(os.path.join(output_dir, "task3_summary_table.csv"), index=False)
+
+    comparison_rows(df_task1, df_tuning).to_csv(output_dir / "strategy_metrics.csv", index=False)
 
     # Supplementary JSON file for metadata
     supplementary_dict = {
