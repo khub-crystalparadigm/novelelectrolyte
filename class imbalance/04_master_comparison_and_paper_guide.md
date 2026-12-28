@@ -1,5 +1,7 @@
 # Master Comparison & Paper Writing Guide
 
+> **Archive interpretation:** the 8,006 labels used by these historical benchmark outputs came from the reciprocal-distance proxy `1 / min_distance`, not computed BVSE barriers. Phrases such as “fast conductor” refer only to the archived proxy-positive class. These metrics measure reproduction of those labels, not ionic transport or experimental conductivity.
+
 This document synthesizes the overarching conclusions of the class imbalance benchmark across all 5 models and 3 techniques, providing publication-ready LaTeX tables, drafted manuscript sections, and reviewer defense arguments for the research paper.
 
 ---

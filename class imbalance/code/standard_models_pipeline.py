@@ -255,7 +255,7 @@ def evaluate_task1(fitted_models, X_train, y_train, X_val, y_val, X_test, y_test
 def create_task1_comparison_table(df_task1):
     """
     Creates side-by-side comparison table for Test set metrics:
-    Unweighted vs Weighted (Recall, Precision, F1 for minority fast conductors).
+    Unweighted vs Weighted (Recall, Precision, F1 for minority proxy-positive samples).
     """
     test_df = df_task1[df_task1["Split"] == "Test"].copy()
     
@@ -512,7 +512,7 @@ def plot_composite_threshold_curves(curves_data, output_dir):
     for idx in range(n_models, len(axes)):
         fig.delaxes(axes[idx])
 
-    plt.suptitle('Validation Set Decision Threshold Sweeps for Fast Conductor Screening ($E_a < 0.4\\text{ eV}$)', 
+    plt.suptitle('Validation Set Decision Threshold Sweeps for Proxy-Label Screening ($E_a < 0.4\\text{ eV}$)',
                  fontsize=15, fontweight='bold', y=0.99)
     plt.tight_layout()
     composite_path = os.path.join(output_dir, "threshold_tuning_composite_paper.png")

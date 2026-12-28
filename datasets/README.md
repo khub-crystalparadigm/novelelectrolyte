@@ -1,5 +1,7 @@
 # Research Pipeline and Dataset
 
+> **Label note:** the archived `estimated_barrier` field is `1 / min_distance` in Å⁻¹. Stage 4–7 filters and the 572-record selection are distance-based archive outputs, not verified BVSE barrier classifications. The separate BVlain results and failure counts are in `../review_revision/data/`.
+
 This folder contains the datasets generated during the different stages of our research pipeline. 
 
 ## Folder Contents

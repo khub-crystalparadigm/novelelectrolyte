@@ -1,12 +1,14 @@
 # SMOTE-NC Sensitivity Test: F1-Score vs. Oversampling Ratio (All 5 Models)
 
-This report details the comprehensive empirical sensitivity analysis of **SMOTE-NC (Synthetic Minority Over-sampling Technique for Nominal and Continuous features)** across all five machine learning models evaluated on the solid-state electrolyte fast conductor screening benchmark.
+> **Archive interpretation:** the 8,006 labels used by these historical benchmark outputs came from the reciprocal-distance proxy `1 / min_distance`, not computed BVSE barriers. Phrases such as “fast conductor” refer only to the archived proxy-positive class. These metrics measure reproduction of those labels, not ionic transport or experimental conductivity.
+
+This report details the comprehensive empirical sensitivity analysis of **SMOTE-NC (Synthetic Minority Over-sampling Technique for Nominal and Continuous features)** across all five machine learning models evaluated on the solid-state electrolyte proxy-label benchmark.
 
 ---
 
 ## 1. Executive Summary & Master Visualization
 
-We tested three oversampling target ratios on the training split ($N_{\text{orig}} = 5,604$ samples; 400 positive fast conductors, 5,204 negative non-conductors):
+We tested three oversampling target ratios on the training split ($N_{\text{orig}} = 5,604$ samples; 400 proxy-positive cases, 5,204 proxy-negative cases):
 - **20% Minority Share** (`sampling_strategy = 0.25`): $N_{\text{train}} = 6,505$ (1,301 positive, 5,204 negative)
 - **30% Minority Share** (`sampling_strategy = 0.43`): $N_{\text{train}} = 7,441$ (2,237 positive, 5,204 negative)
 - **40% Minority Share** (`sampling_strategy = 0.67`): $N_{\text{train}} = 8,690$ (3,486 positive, 5,204 negative)

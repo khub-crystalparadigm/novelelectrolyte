@@ -1,0 +1,5 @@
+stage,criterion,interpretation,input_count,retained_count,retained_pct
+Stage 1: screened Stage 3 records,Li-containing Stage 3 export,"N=8,006",8006,8006,100.0
+Stage 2: archived proxy threshold,estimated_barrier = 1/min_distance < 0.40 Å^-1,proxy threshold only,8006,572,7.144641518860855
+Stage 3: non-metallic filter after proxy,Metal Prob. < 0.10 among proxy-retained records,archived filter,572,555,97.02797202797203
+Final archived combined pool,proxy threshold and further stability/metal filters,archived counts; not BVSE labels,8006,555,6.932300774419185

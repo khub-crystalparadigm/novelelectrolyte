@@ -241,8 +241,8 @@ def generate_smote_plots(df_metrics, output_dir):
             ax.annotate(f"{row['SMOTE Ratio']}", (row['Recall'], row['Precision']), textcoords="offset points", xytext=(5, 5), fontsize=8)
 
     ax.set_title("Validation Precision vs. Recall across SMOTE-NC Ratios (20%, 30%, 40%)", pad=12, fontweight='bold')
-    ax.set_xlabel("Validation Recall (Fast Conductors)", labelpad=8)
-    ax.set_ylabel("Validation Precision (Fast Conductors)", labelpad=8)
+    ax.set_xlabel("Validation Recall (Proxy-Positive Class)", labelpad=8)
+    ax.set_ylabel("Validation Precision (Proxy-Positive Class)", labelpad=8)
     ax.grid(True, linestyle='--', alpha=0.5)
     ax.legend(frameon=True, framealpha=0.95, loc='lower left')
     plt.tight_layout()

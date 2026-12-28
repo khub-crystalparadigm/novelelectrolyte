@@ -1,5 +1,7 @@
 # The 5 Machine Learning Models Evaluated
 
+> **Archive interpretation:** the 8,006 labels used by these historical benchmark outputs came from the reciprocal-distance proxy `1 / min_distance`, not computed BVSE barriers. Phrases such as “fast conductor” refer only to the archived proxy-positive class. These metrics measure reproduction of those labels, not ionic transport or experimental conductivity.
+
 To comprehensively evaluate class imbalance handling across diverse inductive biases, we benchmarked five distinct model families spanning foundation models, gradient-boosted ensembles, bagging ensembles, and linear baselines.
 
 ---
@@ -13,12 +15,12 @@ To comprehensively evaluate class imbalance handling across diverse inductive bi
 - **Context Limit**: Handles up to **10,000 samples** per context window. The entire training set (5,604 samples) and all SMOTE-augmented sets (up to 8,690 samples) fit without downsampling.
 
 ### 1.2 Performance & Imbalance Behavior
-- **Test Set F1**: **0.9143** (State-of-the-Art, highest in the benchmark).
+- **Test Set F1**: **0.9143** (highest archived proxy-label score in this benchmark).
 - **PR-AUC**: **0.9815** (Highest across all models).
 - **ROC-AUC**: **0.9976**.
 - **Imbalance Response**:
   - Class Weighting: *Not supported* by transformer attention architecture.
-  - Threshold Tuning ($\tau^* = 0.40$): Improves F1 from 0.9091 to **0.9143**, detecting 80 out of 86 true fast conductors with only 9 false alarms.
+  - Threshold Tuning ($\tau^* = 0.40$): Improves F1 from 0.9091 to **0.9143**, detecting 80 out of 86 proxy-positive samples with only 9 false alarms.
   - SMOTE-NC (20%): Matches threshold tuning at **0.9143 F1**, with PR-AUC of **0.9820**.
 
 ---

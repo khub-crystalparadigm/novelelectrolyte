@@ -81,7 +81,7 @@ def plot_smote_validation(df_all, output_path):
 
     ax.set_title("SMOTE-NC Sensitivity: Validation F1-Score vs. Oversampling Ratio (All 5 Models)", pad=14, fontweight='bold')
     ax.set_xlabel("Target Minority Class Share in Training Data", labelpad=10, fontweight='bold')
-    ax.set_ylabel("Validation F1-Score (Fast Conductor $E_a < 0.4\\text{ eV}$)", labelpad=10, fontweight='bold')
+    ax.set_ylabel("Validation F1-Score (Proxy-Positive Class)", labelpad=10, fontweight='bold')
     ax.margins(y=0.15)
     ax.grid(True, linestyle='--', alpha=0.55)
 

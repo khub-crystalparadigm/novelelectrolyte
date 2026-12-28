@@ -1,0 +1,6 @@
+outcome,count,note
+Computed,7211,"BVlain returned 1D, 2D and 3D barriers."
+Failed: promethium parameter unavailable,693,BVlain has no parameter for atomic number 61 (Pm).
+Failed: hydrogen parameter unavailable,40,BVlain has no parameter for atomic number 1 (H) in these structures.
+Failed: no standard charge-balanced oxidation guess,56,No oxidation-state assignment was available in the packaged guess set.
+Failed: other element/charge lookup errors,6,Other unsupported element/oxidation-state lookups; see per-row error field.

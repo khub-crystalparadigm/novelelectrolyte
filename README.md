@@ -1,80 +1,48 @@
-# 🔋 Novel Solid-State Electrolyte Discovery & Screening Suite
+# Novel Solid-State Electrolyte Discovery and Screening
 
-[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
-[![Machine Learning](https://img.shields.io/badge/ML-TabPFN%20%7C%20XGBoost%20%7C%20Scikit--Learn-green.svg)](https://github.com/tabpfn/tabpfn)
-[![Domain](https://img.shields.io/badge/Domain-Materials%20Science%20%26%20Solid--State%20Electrolytes-orange.svg)]()
-[![Status](https://img.shields.io/badge/Status-Research%20Pipeline%20Complete-brightgreen.svg)]()
+This repository contains the archived materials-screening workflow, classifier experiments, shortlisted CIF structures, and molecular-dynamics summaries. The `review_revision/` folder contains the current manuscript revision, reviewer replies, analysis code, and supporting results.
 
-A comprehensive, end-to-end computational materials science research suite for screening and discovering **fast lithium-ion solid-state electrolyte materials**. This repository integrates multi-stage dataset filtering, Bond Valence Site Energy (BVSE) migration barrier calculations, machine learning benchmarking for severe class imbalance (~7.14% positive minority share), prior-data fitted network classification (TabPFN), and Ab-Initio / Molecular Dynamics (MD) validation for top candidate materials.
+## Important status of the screening labels
 
----
+The archived Stage 3 field named `estimated_barrier` is the reciprocal of an interatomic distance, not a calculated BVSE migration barrier. The historical 572/8,006 cutoff and classifier labels therefore describe a distance-based proxy. They must not be described as a measured or computed BVSE fast/slow classification.
 
-## 🗺️ Research Pipeline Architecture
+A separate BVlain 0.25.1 run at 0.20 Å returned actual 1D, 2D, and 3D percolation barriers for 7,211 of 8,006 Stage 3 structures. The other 795 failed after retry because of unsupported species parameters or unavailable oxidation-state assignments. The 15 shortlisted CIFs have separate 0.10 Å calculations. The manuscript reports these limits and does not claim complete full-dataset BVSE labels.
+
+The checked-in classifier metrics are historical results on the distance-based labels. Their archived values were reconciled, but no new classifier was trained on the partial 7,211-material BVSE set and no verified TabPFN feature-importance result is claimed.
+
+## Archived workflow
 
 ```mermaid
 flowchart TD
-    A["Raw Dataset (N = 896,069)"] --> B["Stage 1-7 Filtering & Preprocessing"]
-    B --> C["Screened Electrolyte Dataset (N = 8,006)"]
-    C --> D["BVSE Migration Barrier Estimation"]
-    D --> E{"Fast Conductor? (ΔE_est < 0.40 eV)"}
-    E -- "Yes (7.14%, N = 572)" --> F["Positive Minority Class"]
-    E -- "No (92.86%, N = 7,434)" --> G["Negative Majority Class"]
-    F & G --> H["Class Imbalance Benchmarking Suite"]
-    H --> I["TabPFN / conventional classifier comparison"]
-    C --> J["BVSE-ranked shortlist after screening (15 CIFs)"]
-    J --> K["Molecular Dynamics (MD) Simulation"]
-    K --> L["Final Conductive Electrolyte Discovery (e.g. σ ≈ 13.17 mS/cm)"]
+    A[Initial export: 896,068 unique IDs] --> B[Stage 3: 8,006 structures]
+    B --> C[Historical reciprocal-distance cutoff: 572]
+    C --> D[Further archived filters: 346]
+    D --> E[Distance-selected shortlist: 15 CIFs]
+    E --> F[CHGNet MD trajectories]
+    B --> G[Separate BVlain run: 7,211 computed, 795 failed]
+    E --> H[Fine-grid BVlain: 15 structures]
 ```
 
----
+The repository README originally listed 896,069 initial entries. The supplied spreadsheet export contains 896,068 unique IDs; the one-entry discrepancy is documented in the revision audit.
 
-## 📁 Repository Structure
+## Repository contents
 
-Below is the high-level layout of the workspace. Each major subdirectory contains its own dedicated documentation and assets:
+- `datasets/` — archived Stage 1–7 tables and shortlisted CIFs.
+- `barrier/` — historical distribution figures and summaries. These reflect the reciprocal-distance proxy; see its README before using them.
+- `class imbalance/` — archived classifier metrics and a reproducible benchmark pipeline. The historical metrics use proxy labels.
+- `tabpfn/` — archived TabPFN workflow and outputs; no verified model-importance claim is made in the revision.
+- `MD results/` — archived conductivity summary for the 15 shortlisted structures.
+- `review_revision/` — revised manuscript, point-by-point responses, supplementary data, results, scripts, and run package.
 
-| Directory | Description | Link |
-| :--- | :--- | :---: |
-| 📂 [`datasets/`](file:///c:/Users/dsant/OneDrive/Pictures/Desktop/novelelectrolyte/datasets/README.md) | Multi-stage datasets (`STAGE-1` through `STAGE-7`), data attrition logs, Google Sheets link for raw data, and CIF structure files for top candidates (`top_15_cif/`). | [Read Documentation](file:///c:/Users/dsant/OneDrive/Pictures/Desktop/novelelectrolyte/datasets/README.md) |
-| 📂 [`barrier/`](file:///c:/Users/dsant/OneDrive/Pictures/Desktop/novelelectrolyte/barrier/README.md) | Estimated migration barrier ($\Delta E_{\text{est}}$) distribution statistics ($N = 8,006$), publication-quality graphics, and fast vs. slow kinetic screening summary metrics. | [Read Documentation](file:///c:/Users/dsant/OneDrive/Pictures/Desktop/novelelectrolyte/barrier/README.md) |
-| 📂 [`class imbalance/`](file:///c:/Users/dsant/OneDrive/Pictures/Desktop/novelelectrolyte/class%20imbalance/README.md) | Extensive empirical benchmark on handling severe class imbalance (~7.14% minority prevalence) across 5 ML models (TabPFN, XGBoost, Gradient Boosting, Random Forest, Logistic Regression) using 3 techniques (Weighting, Thresholding, SMOTE-NC). | [Read Documentation](file:///c:/Users/dsant/OneDrive/Pictures/Desktop/novelelectrolyte/class%20imbalance/README.md) |
-| 📂 [`tabpfn/`](file:///c:/Users/dsant/OneDrive/Pictures/Desktop/novelelectrolyte/tabpfn/README.md) | TabPFN Cloud API pipeline implementation, executable Jupyter notebook (`tabpfn_api_classification.ipynb`), evaluation metrics, and prediction outputs. | [Read Documentation](file:///c:/Users/dsant/OneDrive/Pictures/Desktop/novelelectrolyte/tabpfn/README.md) |
-| 📂 [`MD results/`](file:///c:/Users/dsant/OneDrive/Pictures/Desktop/novelelectrolyte/MD%20results/md_results.csv) | Molecular Dynamics simulation results (`md_results.csv`) for the top 15 candidate materials, including diffusion coefficients ($D$), ionic conductivity ($\sigma$), and fit quality ratings. | [View CSV Data](file:///c:/Users/dsant/OneDrive/Pictures/Desktop/novelelectrolyte/MD%20results/md_results.csv) |
+## Reproducing the classifier pipeline
 
----
-
-## 📊 Summary of Key Research Findings
-
-### 1. Data Processing & Screening Pipeline
-- **Raw Initial Database**: 896,069 entries (accessible via [Google Sheets](https://docs.google.com/spreadsheets/d/1twHcNdqzp9Y6izD97jlPyzK0T0b6Gt5vJCULKoWGcUg/edit?usp=drive_link)).
-- **Screened Analysis Subset**: 8,006 solid-state inorganic materials characterized by 44 compositional and crystal structure descriptors (MAGPIE atomic features + Matminer space group/centrosymmetry).
-- **Refined Final Candidates**: Progressive reduction down to Stage 7 ($N = 346$) and top 15 candidates extracted into CIF format.
-
-### 2. BVSE Migration Barrier Distribution ($N = 8,006$)
-- **Mean $\pm$ Std Dev**: $0.5691 \pm 0.1120\text{ eV}$ (Median: $0.5647\text{ eV}$, IQR: $0.0931\text{ eV}$)
-- **Fast Conductors ($\Delta E_{\text{est}} < 0.40\text{ eV}$)**: **572 materials ($7.14\%$)** (Positive Class)
-- **Slow Conductors ($\Delta E_{\text{est}} \ge 0.40\text{ eV}$)**: **7,434 materials ($92.86\%$)** (Negative Class)
-- **Imbalance Ratio**: $\approx 13.0 : 1$ (Slow : Fast)
-
-### 3. Machine Learning and Class Imbalance
-
-The checked-in metrics and plots document earlier runs. Rebuild the classifier comparison and SMOTE-NC sensitivity figure with the workflow below. The benchmark uses one shared stratified split and selects thresholds and oversampling ratios on validation F1.
-
-### 4. Molecular Dynamics (MD) Validation Highlights
-From the top candidate materials evaluated via MD simulations:
-- **Top Performer (`mv-24017966`)**: High diffusivity ($D = 6.17 \times 10^{-7}\text{ cm}^2/\text{s}$) yielding an ionic conductivity $\sigma = 13.17\text{ mS/cm}$ ($R^2 = 0.9996$, Reliable).
-- **Secondary Candidates**: `mv-24017972` ($\sigma = 8.82\text{ mS/cm}$) and `mv-24017957` ($\sigma = 7.02\text{ mS/cm}$).
-
----
-
-## Run the classifier benchmark
-
-Use Python 3.10 or later. Install the scientific packages and the official Prior Labs cloud client.
+Use Python 3.10 or later. Install the packages and Prior Labs client:
 
 ```bash
 python -m pip install numpy pandas scikit-learn matplotlib seaborn xgboost imbalanced-learn tabpfn-client
 ```
 
-From the repository root, run the steps in order with the same `--run-dir`. Use a new directory for each new experiment. The first step saves the material IDs and dataset checksum in `split_manifest.csv`, and the other steps read that manifest. The split is stratified 70/15/15 with seed 42.
+From the repository root, run each step with the same `--run-dir`. The first step records the IDs and dataset checksum in `split_manifest.csv`; subsequent steps use that manifest.
 
 ```bash
 python "class imbalance/code/standard_models_pipeline.py" --run-dir runs/review
@@ -83,17 +51,12 @@ python "class imbalance/code/tabpfn_pipeline.py" --run-dir runs/review --model-p
 python "class imbalance/code/plot_5models_smote.py" --run-dir runs/review
 ```
 
-Set `TABPFN_TOKEN` in the environment before the TabPFN step and replace `YOUR_TABPFN_MODEL_PATH` with the checkpoint available to your account. The TabPFN step sends the labeled training features and the evaluation features to Prior Labs for cloud inference. It requires a working credential and does not fall back to synthetic scores. The checkpoint and client version are saved in the run directory. See the [TabPFN client documentation](https://github.com/PriorLabs/tabpfn-client).
+Set `TABPFN_TOKEN` in the environment before the TabPFN step and replace `YOUR_TABPFN_MODEL_PATH` with a checkpoint available to your account. The TabPFN step sends labeled training and evaluation features to Prior Labs for cloud inference. These commands require valid labels as input. Running them on the archived proxy labels reproduces a proxy-label benchmark, not BVSE validation.
 
-The final step writes `final_comparison_report.csv` with the measured test F1 and average precision for each strategy, and flags the strategy with the highest validation F1 for each model. Conventional threshold tuning starts from class-weighted models. The SMOTE-NC plot shows validation F1 at each ratio. The test results use only the validation-selected SMOTE-NC ratio per model.
+## Molecular-dynamics interpretation
 
-The [TabPFN notebook](tabpfn/README.md) supports a standalone baseline on the same split. The [class imbalance reports](<class imbalance/README.md>) describe earlier runs.
+The recovered trajectories reproduce the archived material-specific MSD fits. LiCaTbBr₆ gives 13.17 mS/cm in the 20–720 ps window and changes by less than 0.31% across the tested windows of that same trajectory. This is a single-trajectory CHGNet MD prediction; it is not an independently replicated or experimental conductivity. The other five trajectories show differing sensitivity to a common fit window.
 
----
+## Data availability
 
-## 🔗 Data Availability Statement
-
-The complete raw initial dataset (`896069.csv`) is hosted on Google Sheets due to file size limits:  
-👉 [Access 896069 Dataset (Google Sheets)](https://docs.google.com/spreadsheets/d/1twHcNdqzp9Y6izD97jlPyzK0T0b6Gt5vJCULKoWGcUg/edit?usp=drive_link)
-
-All downstream datasets (`STAGE-1` through `STAGE-7`), feature matrices, and evaluation output files are fully accessible within this repository.
+The original 896,068-entry export is linked from the archived data documentation. Downstream tables and the current revision results are available in this repository, including the full Stage 3 BVSE table with computed/failed status under `review_revision/data/`.

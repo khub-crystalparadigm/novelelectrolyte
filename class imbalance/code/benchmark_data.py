@@ -29,7 +29,7 @@ def load_and_split_data(dataset_path=DATASET_PATH, run_dir=DEFAULT_RUN_DIR):
     if data.index.hasnans or not data.index.is_unique:
         raise ValueError("Expected one unique mv_id per feature row.")
     if set(data["label"]) != {0, 1}:
-        raise ValueError("Expected binary BVSE labels encoded as 0 and 1.")
+        raise ValueError("Expected binary labels encoded as 0 and 1.")
 
     run_dir = Path(run_dir)
     run_dir.mkdir(parents=True, exist_ok=True)
@@ -61,7 +61,7 @@ def load_and_split_data(dataset_path=DATASET_PATH, run_dir=DEFAULT_RUN_DIR):
     feature_cols = data.columns.drop(["Formula", "label"]).to_list()
     groups = [data.loc[manifest.loc[manifest["Split"] == split, "mv_id"]] for split in SPLITS]
     if any(set(group["label"]) != {0, 1} for group in groups):
-        raise ValueError("Every split must contain both BVSE classes.")
+        raise ValueError("Every split must contain both label classes.")
     return (
         *(group[feature_cols] for group in groups),
         *(group["label"] for group in groups),

@@ -1,6 +1,8 @@
 # The 3 Class Imbalance Handling Techniques
 
-In solid-state electrolyte screening, fast ionic conductors ($E_a < 0.4\text{ eV}$) represent only **7.14%** of the dataset (572 positive vs. 7,434 negative samples). Standard machine learning objectives optimize 0-1 loss or log-loss uniformly, leading models to bias predictions toward the dominant majority class ($E_a \ge 0.4\text{ eV}$), which severely compromises minority recall.
+> **Archive interpretation:** the 8,006 labels used by these historical benchmark outputs came from the reciprocal-distance proxy `1 / min_distance`, not computed BVSE barriers. Phrases such as “fast conductor” refer only to the archived proxy-positive class. These metrics measure reproduction of those labels, not ionic transport or experimental conductivity.
+
+The archived proxy-positive class represents **7.14%** of the dataset (572 positive vs. 7,434 negative samples). These labels were created from reciprocal distance, not calculated activation energies. The imbalance metrics below describe model performance on this proxy class only.
 
 We systematically benchmark three distinct paradigms for counteracting class imbalance:
 1. **Algorithmic Level**: Cost-Sensitive Loss Weighting (Class Weighting)
@@ -17,7 +19,7 @@ Class weighting modifies the standard empirical risk minimization objective by a
 $$\mathcal{L}_{\text{weighted}}(\theta) = -\frac{1}{N} \sum_{i=1}^N \left[ w_1 \cdot y_i \log(\hat{y}_i) + w_0 \cdot (1 - y_i) \log(1 - \hat{y}_i) \right]$$
 
 where:
-- $y_i \in \{0, 1\}$ is the ground truth fast conductor label.
+- $y_i \in \{0, 1\}$ is the ground truth proxy-positive label.
 - $\hat{y}_i = P(y_i = 1 | \mathbf{x}_i)$ is the model's predicted probability.
 - $w_0, w_1$ are inverse-frequency weights defined as:
   $$w_c = \frac{N}{2 \cdot N_c} \implies w_0 = \frac{5604}{2 \cdot 5204} \approx 0.538, \quad w_1 = \frac{5604}{2 \cdot 400} \approx 7.005$$
@@ -69,7 +71,7 @@ Logistic Regression (W) 0.90           0.8778          80.43%           86.05%  
 ### 2.3 Why Threshold Tuning Excels for Boosted Trees & TabPFN
 - **Non-destructive**: Does not perturb training features or inject synthetic variance into the dataset.
 - **Calibrates Skewed Priors**: Counteracts the 13:1 over-prediction penalty of weighted trees by raising the cutoff threshold ($\tau^* = 0.85 - 0.90$), effectively filtering out marginal false positives while retaining high-confidence true positives.
-- **TabPFN Synergy**: TabPFN natively outputs exceptionally sharp posterior probabilities. Lowering $\tau$ from 0.50 to 0.40 captures edge-case fast conductors without admitting false positives.
+- **TabPFN Synergy**: TabPFN natively outputs exceptionally sharp posterior probabilities. Lowering $\tau$ from 0.50 to 0.40 captures edge-case proxy-positive samples without admitting false positives.
 
 ---
 

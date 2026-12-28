@@ -1,8 +1,8 @@
 # Class Imbalance Strategies for Solid-State Electrolyte Screening
 
-The summaries, figures, and CSVs below are archived results. The current code uses a shared split manifest, genuine TabPFN inference, and validation-selected SMOTE-NC ratios. See the [current benchmark instructions](../README.md#run-the-classifier-benchmark) to regenerate the comparison and sensitivity figure.
+The summaries, figures, and CSVs below are archived results on labels generated from the reciprocal-distance proxy `1 / min_distance`; they are not verified BVSE or conductivity classes. The current benchmark code supports a shared split manifest and real TabPFN inference, but no new verified-label model result is included in this branch. See the [current benchmark instructions](../README.md#reproducing-the-classifier-pipeline) for the code workflow.
 
-This dedicated directory encapsulates the complete empirical benchmarking study on **handling severe class imbalance** (~7.14% positive minority prevalence) in machine learning models for materials science, specifically targeting **Fast Ion Conductor Screening** (activation energy $E_a < 0.4\text{ eV}$) from an 8,006 solid-state electrolyte crystal structure dataset.
+This dedicated directory encapsulates the complete empirical benchmarking study on **handling severe class imbalance** (~7.14% positive minority prevalence) in machine learning models for materials science, specifically targeting the **archived proxy-positive class** (historically labeled as activation energy $E_a < 0.4\text{ eV}$) from an 8,006 solid-state electrolyte crystal structure dataset.
 
 ---
 

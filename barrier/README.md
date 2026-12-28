@@ -1,42 +1,16 @@
-# Barrier: Estimated Migration Barrier Distribution & Classification Package
+# Barrier data: reciprocal-distance proxy and explicit BVSE results
 
-This dedicated package contains all dataset statistics, high-resolution figures, and reports focused exclusively on the **estimated migration barrier distribution across the dataset as a whole ($N = 8,006$)** and the **fast vs. slow kinetic classification**.
+The archived Stage 3 quantity `estimated_barrier` is `1 / min_distance` in Å⁻¹, not an energy barrier. Its historical cutoff of 0.40 Å⁻¹ retained 572 structures; that count is a proxy-label count, not a count of BVSE-confirmed fast conductors.
 
-All 1D, 2D, and 3D pathway references have been excluded.
+## Current files
 
----
+- `data/reciprocal_distance_proxy_statistics.csv` — distribution of the archived reciprocal-distance proxy over all 8,006 Stage 3 rows.
+- `data/reciprocal_distance_proxy_screening_summary.csv` — archived proxy and downstream filter counts, labeled as proxy workflow.
+- `figures/reciprocal_distance_proxy_distribution.png` — corrected plot with units of Å⁻¹ and no physical barrier interpretation.
+- `../review_revision/data/BVSE_stage3_020A.csv` — actual BVlain results at 0.20 Å: 7,211 computed and 795 failed.
+- `../review_revision/data/BVSE_stage3_failure_summary.csv` — retry failure categories.
+- `../review_revision/data/bvlain_shortlist_fine.csv` — separate 0.10 Å calculations for the 15 shortlisted structures.
 
-## Directory Structure
+BVlain 0.25.1 returned 1D, 2D and 3D values for 7,211 of the 8,006 exact Stage 3 IDs. The remaining rows were retried. BVlain lacks required parameters for 693 promethium-containing and 40 hydrogen-containing structures; 56 have no standard charge-balanced oxidation-state guess; 6 have other unsupported element or charge lookups. No barriers are assigned to those failed rows.
 
-```
-barrier/
-├── README.md                                  # Package guide and summary
-├── reports/
-│   └── BVSE_barrier_classification_and_distribution.md # Dedicated standalone report
-├── figures/
-│   ├── BVSE_barrier_distribution.png          # 300 DPI distribution figure (Full Dataset N=8,006)
-│   ├── BVSE_barrier_distribution_600dpi.png   # 600 DPI archival publication graphic
-│   └── BVSE_barrier_distribution.pdf          # Scalable vector graphics PDF
-└── data/
-    ├── BVSE_barrier_statistics.csv            # Summary metrics for full dataset (N=8,006)
-    └── BVSE_screening_summary.csv             # Kinetic screening retention counts (Fast vs. Slow)
-```
-
----
-
-## Key Results Summary (Dataset as a Whole, $N = 8,006$)
-
-### 1. Estimated Migration Barrier Distribution
-- **Total Compounds ($N$)**: $8,006$
-- **Mean $\pm$ Standard Deviation**: $0.5691 \pm 0.1120\text{ eV}$
-- **Median ($Q_2$)**: $0.5647\text{ eV}$
-- **25th Percentile ($Q_1$)**: $0.5134\text{ eV}$
-- **75th Percentile ($Q_3$)**: $0.6065\text{ eV}$
-- **Interquartile Range (IQR)**: $0.0931\text{ eV}$
-- **Minimum Value**: $0.3317\text{ eV}$
-- **Maximum Value**: $1.3162\text{ eV}$
-
-### 2. Fast vs. Slow Classification Breakdown
-- **Fast Conductors ($\Delta E_{\text{est}} < 0.40\text{ eV}$)**: **$572$ materials ($7.14\%$)**
-- **Slow Conductors / Kinetic Insulators ($\Delta E_{\text{est}} \ge 0.40\text{ eV}$)**: **$7,434$ materials ($92.86\%$)**
-- **Class Imbalance Ratio**: **$\approx 13.0 : 1$** (Slow : Fast)
+The archived files with prior `BVSE_*` names and the unverified 25-structure consistency CSV are in `legacy_archive/`. They are preserved for provenance but must not be used as evidence of full-set BVSE labels.
