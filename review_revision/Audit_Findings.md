@@ -1,8 +1,8 @@
 # Audit findings
 
-## Decision before revising the main scientific conclusions
+## Scope of the current revision
 
-The checked-in screening quantity is reciprocal distance, not a BVSE migration barrier. Confirmation and the remaining CIFs or genuine original BVSE outputs are required before adopting a new dataset-wide shortlist, labels or main conclusions. The Word deliverable is a marked draft.
+The revision preserves the original 8,006-material screening and historical classifier analysis as reciprocal-distance proxy work. It adds a separately labeled BVlain calculation: 7,211 full-set successes with 795 failures, plus 0.10 Å calculations on the 15 previously shortlisted structures. These datasets are not merged into replacement labels, and the historical classifier was not retrained. The revised manuscript and reviewer replies describe this sequence and its limits.
 
 The Stage 3 product residual is at most 4.44e-16. All 8,006 labels match the distance criterion. All 15 supplied CIF distances match the stored values to floating-point precision.
 
