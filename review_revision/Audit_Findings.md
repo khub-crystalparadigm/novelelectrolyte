@@ -16,6 +16,7 @@ BVlain 0.25.1 used explicit charge-balanced oxidation states, Li⁺, a 10 Å cut
 ## Completed checks and disclosed evidence limitations
 
 - BVSE: 7,211 of 8,006 structures computed at 0.20 Å; 795 remain failed after same-setting retry. The full output and failure categories are included. No labels were assigned to failures.
+- Manuscript consistency: corrected the stale “full BVSE run pending” sentence, changed Table 1 initial count to 896,068 and the Stage 3 removal arithmetic to 888,062, and updated data/code availability to point to the review branch.
 - Shortlist BVSE: 15 selected structures were evaluated at 0.10 Å. These calculations support the revised six-fit rank comparison, not a full-dataset ranking.
 - Classifiers: historical metrics were reconciled and identified as reciprocal-distance proxy-label results. No classifier was retrained on the partial BVSE table.
 - Figure 7 and feature importance: identified as archived XGBoost output; no verified TabPFN importance analysis is claimed.

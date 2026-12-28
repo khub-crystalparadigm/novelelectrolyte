@@ -178,7 +178,7 @@ def manuscript():
         36: ("TabPFN (Tabular Prior-Data Fitted Network) is a pretrained classifier for tabular data [21]. The archived experiments also used XGBoost, Gradient Boosting, Random Forest and Logistic Regression.", "§2.3", codes),
         37: ("The SPSE platform uses hierarchical ion-transport calculations for high-throughput screening [18]. Other studies have used ab initio MD to assess selected inorganic electrolytes [22].", "§2.4", "References 18 and 22"),
         38: ("Marcolongo and Marzari examined how ion-motion correlations can cause Nernst–Einstein estimates based on self-diffusion to differ from collective ionic conductivity [23].", "§2.4", "Reference 23"),
-        40: ("The following sections describe the archived dataset, the distance-based selection, and the molecular dynamics analysis. A full BVSE-based screening run remains pending.", "§3", q),
+        40: ("The following sections describe the archived dataset and distance-based selection, then distinguish the separate 0.20 Å BVlain run, the 0.10 Å shortlisted-structure calculations, and the molecular dynamics analysis.", "§3", q),
         42: ("The workflow used Matterverse structural and material descriptors [15]. The exported initial spreadsheet contains 896,068 unique material entries. The repository README reports 896,069, a one-entry discrepancy with the supplied export. The Stage 1–7 CSVs provide the available downstream filtering records. The data include formation energy, phase stability, band gap, bulk modulus (K), shear modulus (G), and metallic probability.", "§3.1", "initial_material_database_export.csv and repository README"),
         45: ("Figure 1. Structure counts in the available Stage 3–7 records. The initial entries and early-stage counts require source records.", "Figure 1", q),
         47: ("The retained structures and the filters used after Stage 3 are summarized in Figure 1 and Table 1.", "§3.1", q),
@@ -244,7 +244,7 @@ def manuscript():
         145: ("The archived screening retained 346 structures using the reciprocal-distance selection followed by further filters. The archived conventional-model table records unweighted test F1 of 0.8706 for Random Forest and 0.8372 for Logistic Regression. [PENDING: verify the full-dataset energy barriers, classifier comparisons and descriptor ranking before drawing conclusions about transport screening.]", "§6", f"{q}; {archive}"),
         146: ("Six of the 15 CHGNet MD trajectories met the selected linear-fit criterion. LiCaTbBr₆ gave the highest predicted conductivity in that set, 13.2 mS cm⁻¹ at 300 K, and varied by less than 0.31% across the three tested windows. In this six-material subset, the Spearman correlation between the calculated 3D BVSE barriers and predicted MD conductivities was −0.17 (exact two-sided permutation p = 0.75). This small subset does not show a positive BVSE-to-MD rank relationship. [PENDING: quantify between-run uncertainty and assess reproducibility with independent simulations.]", "§6", f"{refits}; bvlain_shortlist_fine.csv"),
         151: ("Competing Interests. The authors declare no financial or non-financial competing interests.", "Back matter", "Original declaration"),
-        152: ("Data and Code Availability. The GitHub repository https://github.com/khub-crystalparadigm/novelelectrolyte contains the downstream screening data, the shortlisted CIFs, classification code and archived metrics, and the MD summary. The six recovered trajectories, their fit results and the full feature matrix are available in the revision workspace. [PENDING: deposit the verified barriers, scripts and supporting data with the final revision.]", "Back matter", "Repository and revision-workspace inventory"),
+        152: ("Data and Code Availability. The GitHub repository https://github.com/khub-crystalparadigm/novelelectrolyte contains the downstream screening data, the shortlisted CIFs, classification code and archived metrics, and the MD summary. The review branch contains the manuscript, reviewer responses, scripts, 8,006-row BVSE output with computed and failed status, failure summary, CIF manifest, shortlist barriers and recovered MD fit data in review_revision/.", "Back matter", "Repository and revision-workspace inventory"),
     }
     pending_rewrites = {
         9: [
@@ -269,7 +269,7 @@ def manuscript():
         109: [("[PENDING: recompute all strategies on one split with verified labels and select them on validation F1.]", "The table reports historical distance-label results on different archived splits and is not a common-split energy-label benchmark.")],
         145: [("[PENDING: verify the full-dataset energy barriers, classifier comparisons and descriptor ranking before drawing conclusions about transport screening.]", "The 7,211 computed barriers and 795 failures do not establish a complete energy-based screening or classifier result; conclusions are limited to the archived distance screen and the explicit shortlist.")],
         146: [("[PENDING: quantify between-run uncertainty and assess reproducibility with independent simulations.]", "Within-trajectory block comparison is descriptive; between-run uncertainty and independent-run reproducibility were not measured.")],
-        152: [("[PENDING: deposit the verified barriers, scripts and supporting data with the final revision.]", "The revision workspace includes the 8,006-row BVSE output with per-row status, retry output, CIF manifest, scripts, and supplementary shortlist table; these revision files are not yet in the public repository.")],
+        152: [("[PENDING: deposit the verified barriers, scripts and supporting data with the final revision.]", "The review branch now contains the revised manuscript, reviewer response, scripts, 8,006-row BVSE table with computed and failed status, retry output, CIF manifest, fine-grid shortlist results and recovered MD data under review_revision/.")],
     }
     for idx, replacements in pending_rewrites.items():
         text, location, source = specs[idx]
@@ -338,7 +338,7 @@ def manuscript():
     record("Reference 34", "", patent, "Cite the primary experimental comparison", "CN112397779A")
 
     table1, table2, table3, t4, t5 = doc.tables[2:]
-    for row, col, value in [(3, 0, "Distance screening"), (3, 1, "Reciprocal distance < 0.40 Å⁻¹"),
+    for row, col, value in [(1, 2, "896,068"), (2, 3, "888,062"), (3, 0, "Distance screening"), (3, 1, "Reciprocal distance < 0.40 Å⁻¹"),
                             (5, 0, "Prior reporting check"), (5, 1, "Review in progress"),
                             (5, 2, "—"), (5, 3, "—")]:
         table_edit(table1, row, col, value, "Table 1", q)

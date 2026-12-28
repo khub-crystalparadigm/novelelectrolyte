@@ -33,3 +33,5 @@ The archived classifier scores are corrected and described as historical results
 ## Reproduction
 
 Use `code/requirements.txt` for the document scripts and the run package README for BVlain setup. Rendering the Word files requires Microsoft Word. The verification report is `Word_Verification.json`.
+
+- `manuscript/Research_Workflow_and_Reviewer_Revision_Guide.docx` — detailed workflow, 44 classifier inputs, filters, model and BVSE/MD settings, limitations, and comment-by-comment revision summary.
