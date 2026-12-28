@@ -1,5 +1,7 @@
 # Reviewer revision package
 
+Use the [final revision set](final/) for author review. It includes the [yellow-highlighted manuscript](final/Manuscript_Highlighted.docx), [clean manuscript](final/Manuscript_Clean.docx), [point-by-point reviewer letter](final/Response_to_Reviewers_Final.docx) and [supplement](final/Supplementary_Information.docx). Files under `manuscript/` are the earlier drafts used to prepare this set.
+
 This folder gathers the revised manuscript and reviewer response, supporting calculations, code, and the BVSE run package. The files are a revision draft, not a claim that every full-dataset calculation succeeded.
 
 ## Deliverables
