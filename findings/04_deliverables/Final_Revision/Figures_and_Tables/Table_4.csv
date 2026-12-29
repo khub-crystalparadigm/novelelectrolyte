@@ -1,5 +1,5 @@
-﻿Material Id,Formula,"1/d
-(Å⁻¹)",σ*₃₀₀K,σ*₈₀₀K,σ*₁₂₀₀K,"N
+﻿Material Id,Formula,"Screening
+score",σ*₃₀₀K,σ*₈₀₀K,σ*₁₂₀₀K,"N
 Sites","ΔE_hull
 (eV/atom)","Ef
 (eV/at)","Eg

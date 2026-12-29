@@ -67,9 +67,9 @@
     "Supplementary_Information": 2
   },
   "sha256": {
-    "findings/04_deliverables/Final_Revision/Manuscript_Highlighted.docx": "cd69e0435cb33beadf67931474f3111a5f57a6dd809b681bb643b95d551ca587",
-    "findings/04_deliverables/Final_Revision/Manuscript_Clean.docx": "3e0b306c2d84be8e2d6c2eaffd490e2ea01b30333659ae65c8d338f316a1a4dc",
-    "findings/04_deliverables/Final_Revision/Response_to_Reviewers_Final.docx": "9d4a64ccd0b0e7f92ae162e432f75806da6e51f258647f6b761b502cc6b4f4fe",
+    "findings/04_deliverables/Final_Revision/Manuscript_Highlighted.docx": "d534893f963c9cfeff25ad18cba52623fe4cc51714c8a235fa3f9feebe049c82",
+    "findings/04_deliverables/Final_Revision/Manuscript_Clean.docx": "1e2657df8b3e9934b29b9968632ef6b3ba6f18fcfdca0f2b28b712b7a6773807",
+    "findings/04_deliverables/Final_Revision/Response_to_Reviewers_Final.docx": "88019b32435b102bbbf130f9fe78a21bad3fb84537aa701c27ba865d1fd472e9",
     "findings/04_deliverables/Final_Revision/Supplementary_Information.docx": "db932cef6929a2c6c3f91d203b17d5ba858f6c572cd49738f0cae30ff529f575",
     "findings/04_deliverables/Final_Revision/Figures_and_Tables/Figure_3_descriptor_correlations.png": "313274d7cafe5e85cc24812a13deef7a785023db12c07e1825587c202da1993b",
     "findings/04_deliverables/Final_Revision/Figures_and_Tables/Figure_6_SMOTE_sensitivity.png": "bef38c749b31404b5e4a0e42cc2b92c036a3006f868e4636bac3c9a8a7c317e4",
@@ -77,7 +77,7 @@
     "findings/04_deliverables/Final_Revision/Figures_and_Tables/Figure_8_Original_MSD_Fit.png": "3d876aeb47399e872c1511456b5f3a8576a0c4834741cec7c29ee4b680f65144",
     "findings/04_deliverables/Final_Revision/Figures_and_Tables/Figure_S1_Six_MSD_Curves.png": "75b746dfcffff2d69438bb248b9aa85cd168777fadb9efca57b2e82be7678667",
     "findings/04_deliverables/Final_Revision/Figures_and_Tables/Spearman_Rank_Comparison.png": "9cb7dffb4d457507ea8850774e90d17c06479e53a86bd645fef270fc7b4fe11c",
-    "findings/04_deliverables/Final_Revision/Figures_and_Tables/Table_4.png": "e9577a63364138ab89a2034663a0f711647a78d02862fa3d2705002b73fe9fbc",
+    "findings/04_deliverables/Final_Revision/Figures_and_Tables/Table_4.png": "f62f9e6f16f6d4947acd334c3eed1f2294336111ba6f505c962111f412b8bc63",
     "findings/04_deliverables/Final_Revision/Figures_and_Tables/Table_5.png": "cbf53e9b1fda47316ef1dfc1b142500a70dbec8febfc1fec19dcc00e96666e6e",
     "findings/05_internal_bvse_benchmark/tabpfn-v2-classifier-v2_default.ckpt": "cf8c519c01eaf1613ee91239006d57b1c806ff5f23ac1aeb1315ba1015210e49",
     "findings/05_internal_bvse_benchmark/tabpfn-v2-regressor-v2_default.ckpt": "2ab5a07d5c41dfe6db9aa7ae106fc6de898326c2765be66505a07e2868c10736"

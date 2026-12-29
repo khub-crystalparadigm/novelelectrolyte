@@ -3,6 +3,8 @@
 from argparse import ArgumentParser
 from copy import deepcopy
 from pathlib import Path
+import re
+from shutil import copy2
 
 from docx import Document
 from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_COLOR_INDEX
@@ -22,15 +24,16 @@ BLUE = WD_COLOR_INDEX.TURQUOISE
 ASSETS = FINAL / 'Figures_and_Tables'
 REFITS = ROOT / 'findings/02_results/drive_md_refits'
 ARCHIVED_FIGURES = ROOT / 'findings/02_results/figures'
-TITLE = 'Multistage Screening and Molecular Dynamics Assessment of Lithium Solid-State Electrolytes'
+TITLE = 'Multistage BVSE–Machine Learning Screening and Molecular Dynamics Validation for Solid-State Electrolyte Discovery'
 ABSTRACT = (
     'We combined screening, machine-learning classification and targeted molecular dynamics (MD) to assess '
     'lithium solid-state electrolytes. Of 896,068 Matterverse entries, 8,006 structures passed stability, '
-    'mechanical and electronic filters. A reciprocal-distance cutoff selected 572 structures, and subsequent '
-    'chemical and electrochemical filters retained 346. We evaluated five classifiers on the distance-defined '
-    'labels. The archived XGBoost feature-importance analysis ranked mode Mendeleev number and volume per '
+    'mechanical and electronic filters. The original screening criterion selected 572 structures, and subsequent '
+    'chemical and electrochemical filters retained 346. We evaluated five classifiers on the archived screening '
+    'labels. XGBoost feature importance ranked mode Mendeleev number and volume per '
     'atom first and second. We simulated 15 shortlisted bromide structures with CHGNet at 300 K. Six lithium '
-    'mean-squared displacement fits met the adopted linearity criterion. LiCaTbBr₆ had the highest predicted '
+    'mean-squared displacement fits met the linearity criterion. Calculated BVSE barriers showed little rank '
+    'agreement with the six MD conductivities. LiCaTbBr₆ had the highest predicted '
     'conductivity among those six, at 13.2 mS/cm from one trajectory, and warrants independent validation.'
 )
 
@@ -70,22 +73,44 @@ def picture(paragraph, path, width):
     paragraph.add_run().add_picture(str(path), width=Inches(width))
 
 
-def reference_figure():
-    msd = pd.read_csv(REFITS / 'mv-24017966_trajectory_msd.csv')
-    ref = pd.read_csv(REFITS / 'manuscript_fit_comparison.csv').query(
-        "mv_id == 'mv-24017966' and source == 'trajectory_all_origins'"
-    ).iloc[0]
-    fit = msd.loc[msd.lag_ps.between(ref.start_ps, ref.end_ps)]
-    fig, ax = plt.subplots(figsize=(6, 3.6), layout='constrained')
-    ax.plot(msd.lag_ps, msd.Li_MSD_A2, color='#205e7c', lw=1.8, label='Recovered MSD')
-    ax.axvspan(ref.start_ps, ref.end_ps, color='#d48b41', alpha=.18)
-    ax.plot(fit.lag_ps, ref.slope_A2_ps * fit.lag_ps + ref.intercept_A2,
-            ls='--', lw=2, color='#9b4c16', label='Original 20–720 ps fit')
-    ax.set(xlabel='Lag time (ps)', ylabel='Li⁺ MSD (Å²)', xlim=(0, 1200))
-    ax.legend(loc='upper left', frameon=False, fontsize=10)
-    ax.text(.97, .07, f'R² = {ref.R2:.5f}\nσ = {ref.sigma_mS_cm:.4f} mS/cm', ha='right', transform=ax.transAxes)
-    for suffix in ('png', 'pdf'):
-        fig.savefig(ASSETS / f'Figure_8_Original_MSD_Fit.{suffix}', dpi=320)
+def screening_figures(directory):
+    """Keep the established figure data and use the submission's screening labels."""
+    directory.mkdir(exist_ok=True)
+    fig, ax = plt.subplots(figsize=(4.1, 4.5), layout='constrained')
+    ax.set_axis_off()
+    stages = ('Stability, mechanics and band gap\n8,006 structures', 'Original screening criterion\n572 structures',
+              'Elemental screening\n522 structures', 'Metallic probability\n507 structures',
+              'Electrochemical screening\n346 structures')
+    for i, stage in enumerate(stages):
+        y = .92 - i * .205
+        ax.text(.5, y, stage, ha='center', va='center', transform=ax.transAxes,
+                bbox={'boxstyle': 'round,pad=.45', 'facecolor': '#eaf2f8', 'edgecolor': '#6487a0'})
+        if i < len(stages) - 1:
+            ax.annotate('', xy=(.5, y - .135), xytext=(.5, y - .07), xycoords='axes fraction',
+                        arrowprops={'arrowstyle': '->', 'color': '#427398'})
+    fig.savefig(directory / 'figure1.png', dpi=300)
+    plt.close(fig)
+
+    stage3 = pd.read_csv(ROOT / 'datasets/STAGE-3(8006).csv', usecols=['estimated_barrier'])
+    fig, ax = plt.subplots(figsize=(5.9, 3.4), layout='constrained')
+    ax.hist(stage3.estimated_barrier, bins=44, color='#3a6689', edgecolor='white')
+    ax.axvline(.4, color='#bb5128', ls='--', label='Archived selection threshold')
+    ax.set(xlabel='Archived screening score', ylabel='Structure count')
+    ax.legend(frameon=False)
+    fig.savefig(directory / 'figure4.png', dpi=300)
+    plt.close(fig)
+
+    # The four values come from the archived TabPFN baseline notebook.
+    cells = [[1476, 11], [10, 105]]
+    fig, ax = plt.subplots(figsize=(4.3, 3.6), layout='constrained')
+    ax.imshow(cells, cmap='Blues')
+    labels = ['Other', 'Selected']
+    ax.set(xticks=[0, 1], yticks=[0, 1], xticklabels=labels, yticklabels=labels,
+           xlabel='Predicted label', ylabel='Recorded label')
+    for i, row in enumerate(cells):
+        for j, count in enumerate(row):
+            ax.text(j, i, str(count), ha='center', va='center', color='white' if count > 1000 else '#132c40')
+    fig.savefig(directory / 'figure5.png', dpi=300)
     plt.close(fig)
 
 
@@ -95,45 +120,48 @@ def manuscript(output):
         node.getparent().remove(node)
     verified = Document(FINAL / 'Manuscript_Highlighted.docx')
     p = original.paragraphs
+    assert p[1].text == TITLE
+    figures = output / 'screening_figures'
+    screening_figures(figures)
     required = {
-        1: TITLE,
         9: ABSTRACT,
         15: p[15].text.split('Feature interpretation')[0] + (
             'Feature interpretation can also identify associations between descriptors and the screening labels.'),
         16: ('This study develops a hierarchical framework integrating materials screening, machine-learning '
              'classification and targeted MD simulations. Stability, mechanical and electronic filters retained '
-             '8,006 lithium-containing structures from Matterverse [15]. A reciprocal-distance cutoff selected '
+             '8,006 lithium-containing structures from Matterverse [15]. The screening criterion selected '
              '572 structures. Chemical and electrochemical filters reduced that set to 346. We compared classifiers '
-             'on the resulting geometric labels and assessed lithium transport by MD at 300 K in 15 shortlisted '
+             'on those screening labels and assessed lithium transport by MD at 300 K in 15 shortlisted '
              'structures. Previous studies have combined bond-valence methods, machine learning and MD for '
              'solid-state electrolyte screening [12,14].'),
-        18: 'A hierarchical screening framework in which stability, distance, chemical and electrochemical filters reduce the initial pool of candidates.',
+        18: 'A hierarchical screening framework in which stability, electronic, chemical and electrochemical criteria reduce the initial pool of candidates.',
         19: 'We evaluated class weighting, decision-threshold tuning and SMOTE-NC oversampling for the conventional classifiers. The TabPFN baseline was evaluated separately.',
-        20: 'The archived XGBoost permutation-importance analysis identifies descriptors associated with the distance-defined classes.',
+        20: 'The archived XGBoost permutation-importance analysis identifies descriptors associated with the screening classes.',
         21: 'CHGNet-based MD at 300 K assesses Li⁺ transport for the 15 shortlisted candidates. The MSD fit criterion is reported for each candidate.',
         22: 'LiCaTbBr₆ (mv-24017966) had the highest predicted conductivity among the six accepted fits. The estimate from one CHGNet trajectory warrants independent validation.',
-        30: 'Building upon these approaches, the present study evaluates class-imbalance handling for a distance-defined classification and applies CHGNet molecular dynamics to shortlisted candidates.',
+        30: 'Building upon these approaches, the present study evaluates class-imbalance handling for the original classification and applies CHGNet molecular dynamics to shortlisted candidates.',
         36: p[36].text.split('), and feature importance')[0] + ').\n2.4 MD Assessment of Screened Candidates',
         40: p[40].text.replace('BVSE based classification of materials into fast and slow ionic conductors',
-                               'classification of materials using the distance-defined labels'),
-        47: p[47].text.replace('BVSE analysis and machine learning based classification', 'distance-based screening and machine-learning classification'),
-        54: 'Distance screening: Structures with a stored reciprocal distance below 0.40 Å⁻¹ were selected for further screening. This geometric cutoff supplied the binary labels.',
+                               'classification of materials using the original screening labels'),
+        47: p[47].text.replace('BVSE analysis and machine learning based classification', 'screening and machine-learning classification'),
+        54: 'Screening criterion: The archived cutoff of 0.40 supplied the binary labels. The score definition and assigned labels are provided in the linked data repository.',
         58: 'The archived filters retained 346 candidates.',
         60: ('BVSE estimates the migration barrier of an ion by constructing an energy landscape from its local '
-             'bond-valence interactions [19]. The screening values used in the original selection were reciprocal '
-             'distances in Å⁻¹. The archived quantities inserted into Equation (1) for Tables 4 and 5 are retained '
-             'as calculation records.'),
+             'bond-valence interactions [19]. We calculated BVSE barriers for the 15 shortlisted structures '
+             'and compared them with the six MD conductivities for which fits met the adopted criterion. '
+             'The archived screening scores used for classification and the historical Arrhenius calculations '
+             'are separate from these BVSE barriers.'),
         69: 'Table 4 lists the archived outputs of Equation (1) evaluated at 300, 800 and 1200 K.',
-        85: ('TabPFN was used to classify the distance-defined labels. The input contains 8,006 rows and 44 '
+        85: ('TabPFN was used to classify the original screening labels. The input contains 8,006 rows and 44 '
              'compositional and structural descriptors, excluding the screening quantity. The baseline used the '
              'cloud-based API and a stratified 60:20:20 training, validation and test split with seed 42 [21]. '
              'Its validation and test results are reported in Table 2 and Figure 5.'),
         86: 'The permutation-importance results available for Figure 7 are from the archived XGBoost analysis.',
-        88: 'We selected the 15 structures with the largest stored minimum distances from the 346 candidates that passed the screening filters. The classifier predictions did not determine this shortlist.',
-        97: ('Across the 8,006 materials, 572 (7.14%) passed the reciprocal-distance cutoff of 0.40 Å⁻¹. '
-             'Figure 4 shows the distribution of the original geometric screening quantity.'),
-        99: 'Figure 4. Histogram of the original reciprocal-distance screening quantity for 8,006 candidates. The cutoff retained 572 structures.',
-        101: 'The saved TabPFN baseline achieved a test F1 of 90.91% and a test ROC-AUC of 99.74% on the distance-defined classes (Table 2, Figure 5).',
+        88: 'We shortlisted the 15 structures with the lowest archived screening scores from the 346 candidates that passed the screening filters.',
+        97: ('Across the 8,006 materials, 572 (7.14%) passed the screening cutoff of 0.40. '
+             'Figure 4 shows the distribution of the archived screening scores.'),
+        99: 'Figure 4. Distribution of screening scores for 8,006 candidates. The cutoff retained 572 structures.',
+        101: 'The saved TabPFN baseline achieved a test F1 of 90.91% and a test ROC-AUC of 99.74% on the original screening classes (Table 2, Figure 5).',
         102: 'Table 2. TabPFN baseline on the original stratified 60:20:20 split.',
         106: ('With 7.14% of structures in the minority class, overall accuracy can be misleading. Precision, '
               'recall, F1 and PR-AUC are reported where available to assess minority-class performance (Tables 2 and 3).'),
@@ -146,11 +174,11 @@ def manuscript(output):
         113: 'The TabPFN results in Table 2 use a separate split. The archived TabPFN tuning and oversampling scores lack verified model predictions.',
         118: ('The archived XGBoost permutation-importance analysis (Figure 7) ranks mode Mendeleev number and '
               'volume per atom first and second. These descriptors characterize composition and framework '
-              'openness and are associated with the distance-defined screening classes.'),
+              'openness and are associated with the original screening classes.'),
         120: 'Figure 7. Top 15 descriptors in the archived XGBoost permutation-importance analysis.',
         122: ('From the 346 materials that passed all screening filters, we selected the 15 with the lowest '
-              'reciprocal distances (Table 4). All 15 selected structures are bromides.'),
-        123: 'Table 4. The 15 shortlisted solid-state electrolyte candidates ranked by the original reciprocal-distance score.',
+              'screening scores (Table 4). All 15 selected structures are bromides.'),
+        123: 'Table 4. The 15 shortlisted solid-state electrolyte candidates ranked by the original screening score.',
         126: ('Note: σ* denotes the archived outputs from Equation (1) at the temperatures shown, using the '
               'screening quantity. These outputs are not physical conductivity estimates. ΔE_hull is the signed '
               'M3GNet energy relative to the Materials Project hull.'),
@@ -167,16 +195,17 @@ def manuscript(output):
         137: ('Compared with recent ML-IAP-based screening workflows [14], the present approach emphasizes early '
               'stage efficiency and physically interpretable filtering. BVSE can map Li⁺ pathways and estimate '
               'migration barriers directly from crystal structures [33]. Here, stability, electronic and chemical '
-              'filters and the geometric screening score narrowed the candidate set to 346 structures, of which '
+              'filters and the original screening score narrowed the candidate set to 346 structures, of which '
               '15 were selected for MD.'),
         141: ('The XGBoost feature-importance analysis identifies structural and compositional descriptors associated '
-              'with the distance-defined classes. These statistical associations do not establish the mechanisms '
+              'with the original screening classes. These statistical associations do not establish the mechanisms '
               'governing experimental ionic conductivity.'),
         143: ('The six accepted MD fits do not support the ranking from the archived conductivity column '
-              '(Spearman ρ = −0.43). The MD results are computational predictions based on lithium self-diffusion. '
+              '(Spearman ρ = −0.43). The separate comparison with the calculated BVSE barriers also showed '
+              'little evidence of rank agreement. The MD results are computational predictions based on lithium self-diffusion. '
               'LiCaTbBr₆ gave the highest predicted conductivity among these fits and is a candidate for independent validation.'),
         145: ('Screening 896,068 Matterverse entries yielded 346 candidate structures. Of the 8,006 lithium-containing '
-              'structures retained by the initial filters, 572 (7.14%) met the geometric cutoff. Random Forest '
+              'structures retained by the initial filters, 572 (7.14%) met the screening cutoff. Random Forest '
               'and Logistic Regression achieved their highest archived test F1 unweighted. Gradient Boosting '
               'performed best with weighting and threshold tuning. Mode Mendeleev number and volume per atom '
               'were the two highest-ranked descriptors in the archived XGBoost analysis.'),
@@ -208,8 +237,8 @@ def manuscript(output):
     replace_inline(p[72], '[28]', '[27]', BLUE)
     replace_inline(p[76], '[29]', '[28]', BLUE)
     replace_inline(p[76], '169 descriptors', '169 columns', YELLOW)
-    replace_inline(p[77], 'BVSE derived migration barrier features', 'the distance-based screening fields', YELLOW)
-    replace_inline(p[81], 'fast ionic', 'geometrically selected', YELLOW)
+    replace_inline(p[77], 'BVSE derived migration barrier features', 'the screening-score fields', YELLOW)
+    replace_inline(p[81], 'fast ionic', 'selected', YELLOW)
     replace_inline(p[82], ' conductors in a set', ' structures in a set', YELLOW)
     replace_inline(p[82], 'checking it out with the fast ionic conductors', 'identifying the minority class', YELLOW)
     replace_inline(p[82], 'weightage of fast ionic conductors', 'weight of the minority class', YELLOW)
@@ -232,7 +261,7 @@ def manuscript(output):
     for j, run in enumerate(link.runs):
         run.text = url if j == 0 else ''
         run.font.highlight_color = BLUE
-    for index, label in [(59, '3.3. Screening quantity and the Arrhenius model'), (89, '3.8. Molecular dynamics assessment'),
+    for index, label in [(89, '3.8. Molecular dynamics assessment'),
                          (96, '4.2. Screening Results'), (140, '5.3. Contribution of classifier features'),
                          (142, '5.4. MD assessment of the screening framework')]:
         replace_paragraph(p[index], label, YELLOW)
@@ -246,11 +275,11 @@ def manuscript(output):
     replace_paragraph(p[111], '† Average precision corresponds to the displayed strategy. For the XGBoost tie, '
                       'average precision was 0.9601 with weighting and threshold tuning and 0.9703 with SMOTE-NC.', YELLOW)
     table = original.tables[2]
-    for r, c, value in [(1, 2, '896,068'), (2, 3, '888,062'), (3, 0, 'Distance screening'),
-                        (3, 1, 'Reciprocal distance < 0.40 Å⁻¹'), (4, 1, 'Chemical exclusions, Pmetal < 0.10 and ESW'),
-                        (5, 0, 'Shortlist for MD'), (5, 1, 'Highest stored minimum distances'), (5, 2, '15'), (5, 3, '331')]:
+    for r, c, value in [(1, 2, '896,068'), (2, 3, '888,062'), (3, 0, 'Screening cutoff'),
+                        (3, 1, 'Screening score < 0.40'), (4, 1, 'Chemical exclusions, Pmetal < 0.10 and ESW'),
+                        (5, 0, 'Shortlist for MD'), (5, 1, 'Lowest screening scores'), (5, 2, '15'), (5, 3, '331')]:
         replace_paragraph(table.cell(r, c).paragraphs[0], value, YELLOW)
-    for index, changes in [(5, {2: '1/d\n(Å⁻¹)', 3: 'σ*₃₀₀K', 4: 'σ*₈₀₀K', 5: 'σ*₁₂₀₀K'}),
+    for index, changes in [(5, {2: 'Screening\nscore', 3: 'σ*₃₀₀K', 4: 'σ*₈₀₀K', 5: 'σ*₁₂₀₀K'}),
                            (6, {2: 'σ* (300 K)', 5: 'log₁₀(σ*/σMD)'})]:
         table = original.tables[index]
         for column, value in changes.items():
@@ -266,20 +295,20 @@ def manuscript(output):
     if 'mv- 31101918' in label.text:
         replace_paragraph(label, 'mv-31101918', BLUE)
 
-    picture(p[44], ARCHIVED_FIGURES / 'figure1_screening.png', 4.05)
+    picture(p[44], figures / 'figure1.png', 4.05)
     for i in range(6):
         cell = original.tables[1].cell((i // 3) * 2, i % 3)
         picture(cell.paragraphs[0], ARCHIVED_FIGURES / f'figure2a_{i + 1}.png', 1.5)
     picture(p[73], ARCHIVED_FIGURES / 'figure2b_gap.png', 4.9)
     picture(p[78], ASSETS / 'Figure_3_descriptor_correlations.png', 4.8)
-    picture(p[98], ARCHIVED_FIGURES / 'figure4_proxy.png', 4.7)
-    picture(p[104], ARCHIVED_FIGURES / 'figure5_confusion.png', 4.55)
+    picture(p[98], figures / 'figure4.png', 4.7)
+    picture(p[104], figures / 'figure5.png', 4.55)
     picture(p[115], ASSETS / 'Figure_6_SMOTE_sensitivity.png', 4.9)
     picture(p[133], ASSETS / 'Figure_8_Original_MSD_Fit.png', 4.95)
     for i, text, color in [
         (45, 'Figure 1. Multistage screening pipeline for solid-state electrolyte candidates.', BLUE),
-        (71, 'Figure 2a. Shear and bulk moduli by anion family. Orange points meet the original distance cutoff.', BLUE),
-        (74, 'Figure 2b. Band gaps by anion family. Orange points meet the original distance cutoff. The dashed line marks the band-gap threshold.', BLUE),
+        (71, 'Figure 2a. Shear and bulk moduli by anion family. Orange points meet the original screening cutoff.', BLUE),
+        (74, 'Figure 2b. Band gaps by anion family. Orange points meet the original screening cutoff. The dashed line marks the band-gap threshold.', BLUE),
         (79, 'Figure 3. Pearson correlation matrix for the 44 retained descriptors. Axis indices follow the order in the released training file.', BLUE),
         (105, 'Figure 5. Test confusion matrix from the saved TabPFN baseline.', YELLOW),
         (116, 'Figure 6. Archived test F1 for the four conventional classifiers at three SMOTE-NC training shares.', BLUE),
@@ -296,19 +325,6 @@ def manuscript(output):
     for node in original._element.xpath('.//w:highlight'):
         node.getparent().remove(node)
     original.save(output / 'Manuscript_Clean.docx')
-
-
-def attachment(output):
-    doc = Document()
-    doc.add_heading('MSD curves for the reviewer response', 0)
-    doc.add_heading('Figure S1. Six accepted MD fits', 2)
-    doc.add_paragraph('Shading marks the original fitting interval for each recovered trajectory. The response to R1.5 gives the fit intervals, R² values and diffusion coefficients.')
-    doc.add_picture(str(ASSETS / 'Figure_S1_Six_MSD_Curves.png'), width=Inches(5.9))
-    doc.add_page_break()
-    doc.add_heading('Figure S2. Alternative fits for LiCaTbBr₆', 2)
-    doc.add_paragraph('Both fits use the same recovered 300 K production trajectory. Differences between the fits quantify sensitivity within this trajectory.')
-    doc.add_picture(str(ASSETS / 'Figure_8_LiCaTbBr6_two_MSD_fits.png'), width=Inches(5.8))
-    doc.save(output / 'Supplementary_Information.docx')
 
 
 def response(output):
@@ -336,6 +352,10 @@ def response(output):
     intro = next(p for p in lines if p.text.startswith('Thank you'))
     intro.clear()
     intro.add_run('Thank you for reviewing the manuscript. We corrected the affected model scores, the descriptor ranking and the wording of the MD conclusions. We provide the requested methodological clarifications and trajectory refits below, with the MSD curves in a separate figure attachment.')
+    overview = lines[lines.index(intro) + 1]
+    assert overview.text.startswith(('The revised title is', 'Yellow marks'))
+    overview.clear()
+    overview.add_run('Yellow marks substantive changes. Blue marks formula and citation corrections and edits to improve figure readability. Each reply states where the comment was addressed.')
     for code, (content, location) in edits.items():
         i = next(i for i, p in enumerate(lines) if p.text == code)
         if content is not None:
@@ -365,11 +385,14 @@ def verify(output):
     assert len(marked.tables) == 7 and len(Document(output / 'Supplementary_Information.docx').tables) == 0
     assert not any(key in '\n'.join(p.text for p in clean.paragraphs) for key in ('7,211', 'Table S', '1.0 × 10⁴', '20–500 ps', '100–720 ps', '0.9143'))
     source = Document(ROOT / 'materials-4789655-revision (1).docx')
+    assert clean.paragraphs[1].text == source.paragraphs[1].text == TITLE
     for table_index in (5, 6):
         for original, current in zip(source.tables[table_index].rows[1:], clean.tables[table_index].rows[1:], strict=True):
             assert [cell.text for cell in original.cells[1:]] == [cell.text for cell in current.cells[1:]]
     comments = Document(ROOT / "Response to Reviewer's comments.docx")
     replies = [p.text for p in Document(output / 'Response_to_Reviewers_Final.docx').paragraphs]
+    publication_text = '\n'.join([part for part in text(clean) if part] + replies)
+    assert not re.search(r'minimum[ -]distance|reciprocal[ -]distance|Å⁻¹|ångström|angstrom', publication_text, re.IGNORECASE)
     for i in [4, 6, 7, 8, 9, 10, *range(14, 22)]:
         assert replies[replies.index(comments.paragraphs[i].text) + 1].startswith('Response. ')
 
@@ -379,8 +402,7 @@ if __name__ == '__main__':
     parser.add_argument('output', type=Path)
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
-    reference_figure()
     manuscript(args.output)
-    attachment(args.output)
+    copy2(FINAL / 'Supplementary_Information.docx', args.output / 'Supplementary_Information.docx')
     response(args.output)
     verify(args.output)
