@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_K3Li(SiS3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.03172082
+_cell_length_b   7.03172176
+_cell_length_c   8.49779062
+_cell_angle_alpha   89.99994886
+_cell_angle_beta   90.00009112
+_cell_angle_gamma   120.00001379
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K3Li(SiS3)2
+_chemical_formula_sum   'K3 Li1 Si2 S6'
+_cell_volume   363.88143170
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.00000001  0.00000000  0.50000000  1
+  K  K1  1  0.00000001  0.00000001  0.00000001  1
+  K  K2  1  0.66666660  0.33333334  0.34468951  1
+  K  K3  1  0.33333345  0.66666665  0.65531049  1
+  Si  Si4  1  0.66666664  0.33333334  0.73452644  1
+  Si  Si5  1  0.33333336  0.66666666  0.26547356  1
+  S  S6  1  0.83340554  0.66681121  0.71008793  1
+  S  S7  1  0.83340555  0.16659444  0.71008787  1
+  S  S8  1  0.33318863  0.16659432  0.71008804  1
+  S  S9  1  0.16659442  0.33318877  0.28991206  1
+  S  S10  1  0.16659445  0.83340558  0.28991212  1
+  S  S11  1  0.66681137  0.83340570  0.28991195  1

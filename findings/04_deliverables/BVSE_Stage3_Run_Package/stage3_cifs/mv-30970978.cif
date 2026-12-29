@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Li2Se(ClO)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.38206290
+_cell_length_b   9.20805520
+_cell_length_c   7.59001453
+_cell_angle_alpha   37.27788324
+_cell_angle_beta   56.48391055
+_cell_angle_gamma   62.92587782
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2Se(ClO)2
+_chemical_formula_sum   'Li4 Se2 Cl4 O4'
+_cell_volume   295.67826214
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.73630399  0.14131330  0.38607747  1
+  Li  Li1  1  0.26369601  0.85868672  0.61392253  1
+  Li  Li2  1  0.60270973  0.63113208  0.16345026  1
+  Li  Li3  1  0.39729027  0.36886792  0.83654974  1
+  Se  Se4  1  0.85859360  0.64563343  0.63718016  1
+  Se  Se5  1  0.14140641  0.35436658  0.36281983  1
+  Cl  Cl6  1  0.58407843  0.68996402  0.53048371  1
+  Cl  Cl7  1  0.19547031  0.68996442  0.53048445  1
+  Cl  Cl8  1  0.41592157  0.31003598  0.46951630  1
+  Cl  Cl9  1  0.80452966  0.31003559  0.46951556  1
+  O  O10  1  0.73473729  0.78284621  0.74768037  1
+  O  O11  1  0.26526272  0.21715377  0.25231962  1
+  O  O12  1  0.84835386  0.35013924  0.95315322  1
+  O  O13  1  0.15164614  0.64986075  0.04684678  1

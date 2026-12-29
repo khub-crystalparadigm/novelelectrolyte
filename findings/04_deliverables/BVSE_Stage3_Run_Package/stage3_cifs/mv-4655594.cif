@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Li3TmPbF8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.97743080
+_cell_length_b   9.66591284
+_cell_length_c   6.90587646
+_cell_angle_alpha   89.99999248
+_cell_angle_beta   89.99999800
+_cell_angle_gamma   89.99998826
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li3TmPbF8
+_chemical_formula_sum   'Li6 Tm2 Pb2 F16'
+_cell_volume   399.00306979
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.50000001  0.19818364  0.54421304  1
+  Li  Li1  1  -0.00000001  0.80181636  0.04421304  1
+  Li  Li2  1  0.26305590  0.70875169  0.34648720  1
+  Li  Li3  1  0.73694416  0.70875176  0.34648724  1
+  Li  Li4  1  0.23694409  0.29124830  0.84648720  1
+  Li  Li5  1  0.76305585  0.29124824  0.84648725  1
+  Pb  Pb6  1  0.00000002  0.00658216  0.44924809  1
+  Pb  Pb7  1  0.49999997  0.99341785  -0.05075192  1
+  Tm  Tm8  1  0.50000003  0.61999655  0.83998715  1
+  Tm  Tm9  1  -0.00000003  0.38000345  0.33998716  1
+  F  F10  1  -0.00000004  0.31593590  0.03957936  1
+  F  F11  1  0.50000004  0.68406410  0.53957936  1
+  F  F12  1  0.23340620  0.75249877  0.87582573  1
+  F  F13  1  0.76659377  0.75249880  0.87582575  1
+  F  F14  1  0.26659380  0.24750121  0.37582572  1
+  F  F15  1  0.73340623  0.24750120  0.37582576  1
+  F  F16  1  0.49999999  0.41141185  0.73810965  1
+  F  F17  1  0.00000002  0.58858813  0.23810966  1
+  F  F18  1  0.50000001  0.60640428  0.15385583  1
+  F  F19  1  -0.00000001  0.39359572  0.65385583  1
+  F  F20  1  0.23761395  0.89383864  0.21050277  1
+  F  F21  1  0.76238599  0.89383870  0.21050283  1
+  F  F22  1  0.26238605  0.10616135  0.71050278  1
+  F  F23  1  0.73761400  0.10616131  0.71050283  1
+  F  F24  1  0.49999996  0.22499268  1.00057534  1
+  F  F25  1  0.00000003  0.77500733  0.50057535  1

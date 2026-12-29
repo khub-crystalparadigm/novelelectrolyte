@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_LiNd(MoO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.18443490
+_cell_length_b   7.04925559
+_cell_length_c   9.84305069
+_cell_angle_alpha   97.38975474
+_cell_angle_beta   102.71684123
+_cell_angle_gamma   110.23615766
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiNd(MoO4)2
+_chemical_formula_sum   'Li2 Nd2 Mo4 O16'
+_cell_volume   320.89931248
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.58297315  0.96717539  0.68620234  1
+  Li  Li1  1  0.41702685  0.03282461  0.31379767  1
+  Nd  Nd2  1  0.98840779  0.58777122  0.81729807  1
+  Nd  Nd3  1  0.01159221  0.41222878  0.18270193  1
+  Mo  Mo4  1  0.77953771  0.66836776  0.46696356  1
+  Mo  Mo5  1  0.22046228  0.33163224  0.53303643  1
+  Mo  Mo6  1  0.67306431  0.79371312  0.09097989  1
+  Mo  Mo7  1  0.32693569  0.20628690  0.90902009  1
+  O  O8  1  0.59049893  0.23195904  0.81004301  1
+  O  O9  1  0.40950107  0.76804097  0.18995699  1
+  O  O10  1  0.59898093  0.55020270  0.62785313  1
+  O  O11  1  0.40101908  0.44979730  0.37214687  1
+  O  O12  1  0.71029725  0.89220155  0.50490510  1
+  O  O13  1  0.28970276  0.10779844  0.49509489  1
+  O  O14  1  0.87631963  0.67109855  0.29739689  1
+  O  O15  1  0.12368037  0.32890145  0.70260312  1
+  O  O16  1  0.80148641  0.59295520  0.02099669  1
+  O  O17  1  0.19851359  0.40704481  0.97900331  1
+  O  O18  1  0.51255794  0.18721921  0.08058670  1
+  O  O19  1  0.48744207  0.81278078  0.91941332  1
+  O  O20  1  0.02947972  -0.03569634  0.83455906  1
+  O  O21  1  0.97052026  1.03569632  0.16544094  1
+  O  O22  1  0.88395454  0.30395327  0.40634027  1
+  O  O23  1  0.11604546  0.69604674  0.59365973  1

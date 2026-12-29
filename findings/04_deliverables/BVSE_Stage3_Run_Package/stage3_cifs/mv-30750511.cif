@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_LiAsPbO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.07485539
+_cell_length_b   5.07485447
+_cell_length_c   8.94192833
+_cell_angle_alpha   90.00001130
+_cell_angle_beta   89.99999632
+_cell_angle_gamma   116.81441627
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiAsPbO4
+_chemical_formula_sum   'Li2 As2 Pb2 O8'
+_cell_volume   205.52905050
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  As  As0  1  0.76870565  0.35941257  0.24999999  1
+  As  As1  1  0.35941254  0.76870563  0.75000002  1
+  Pb  Pb2  1  0.07121579  0.07121579  -0.00000000  1
+  Pb  Pb3  1  0.07121579  0.07121578  0.49999999  1
+  Li  Li4  1  0.77435438  0.44684813  0.75000000  1
+  Li  Li5  1  0.44684812  0.77435437  0.25000000  1
+  O  O6  1  0.58369687  0.14307400  0.09810451  1
+  O  O7  1  0.14307401  0.58369688  0.90189547  1
+  O  O8  1  0.58369686  0.14307400  0.40189550  1
+  O  O9  1  0.14307401  0.58369689  0.59810451  1
+  O  O10  1  0.80460265  0.71232316  0.25000000  1
+  O  O11  1  0.71232315  0.80460265  0.75000000  1
+  O  O12  1  0.38259893  0.12094123  0.75000000  1
+  O  O13  1  0.12094124  0.38259893  0.25000000  1

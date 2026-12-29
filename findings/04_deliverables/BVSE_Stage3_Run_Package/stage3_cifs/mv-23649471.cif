@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_LiGeBrO5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.03877323
+_cell_length_b   5.47011844
+_cell_length_c   6.68334625
+_cell_angle_alpha   114.94298129
+_cell_angle_beta   70.29566959
+_cell_angle_gamma   99.20904594
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiGeBrO5
+_chemical_formula_sum   'Li2 Ge2 Br2 O10'
+_cell_volume   250.81729715
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ge  Ge0  1  0.53406817  0.77177516  1.02488693  1
+  Ge  Ge1  1  0.46593184  0.22822484  -0.02488693  1
+  Li  Li2  1  0.87143332  0.77034120  0.47334924  1
+  Li  Li3  1  0.12856667  0.22965880  0.52665076  1
+  Br  Br4  1  0.25967918  0.80517608  0.62451558  1
+  Br  Br5  1  0.74032082  0.19482392  0.37548442  1
+  O  O6  1  0.58876601  0.89752930  0.79142968  1
+  O  O7  1  0.41123400  0.10247068  0.20857033  1
+  O  O8  1  0.62280886  0.42594572  0.82431874  1
+  O  O9  1  0.37719114  0.57405428  0.17568125  1
+  O  O10  1  0.15988382  0.60192145  0.75856663  1
+  O  O11  1  0.84011618  0.39807854  0.24143338  1
+  O  O12  1  0.72220867  0.86920361  0.16250048  1
+  O  O13  1  0.27779133  0.13079640  0.83749953  1
+  O  O14  1  0.10253484  0.87434663  0.54109523  1
+  O  O15  1  0.89746514  0.12565337  0.45890476  1

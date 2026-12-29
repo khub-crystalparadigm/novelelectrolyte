@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_SrLi2SnO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.81317832
+_cell_length_b   5.33498661
+_cell_length_c   5.31996020
+_cell_angle_alpha   89.99999725
+_cell_angle_beta   89.99999982
+_cell_angle_gamma   90.00000446
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrLi2SnO4
+_chemical_formula_sum   'Sr2 Li4 Sn2 O8'
+_cell_volume   221.75297419
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.74979136  0.81769514  0.02194863  1
+  Li  Li1  1  0.25020864  0.81769513  0.02194863  1
+  Li  Li2  1  0.75020864  0.18230486  0.52194863  1
+  Li  Li3  1  0.24979136  0.18230486  0.52194863  1
+  Sn  Sn4  1  0.49999999  0.71110803  0.52000138  1
+  Sn  Sn5  1  0.00000001  0.28889197  0.02000138  1
+  Sr  Sr6  1  0.50000000  0.25806977  0.03304284  1
+  Sr  Sr7  1  0.00000001  0.74193023  0.53304284  1
+  O  O8  1  0.71188536  0.84957119  0.66436100  1
+  O  O9  1  0.28811464  0.84957119  0.66436100  1
+  O  O10  1  0.78811462  0.15042881  0.16436100  1
+  O  O11  1  0.21188536  0.15042881  0.16436100  1
+  O  O12  1  0.50000000  0.73328574  0.14359826  1
+  O  O13  1  0.00000000  0.26671426  0.64359825  1
+  O  O14  1  0.50000000  0.33841998  0.56573827  1
+  O  O15  1  0.00000000  0.66158002  0.06573826  1

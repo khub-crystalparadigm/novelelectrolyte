@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Li2TeO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.48216410
+_cell_length_b   5.48216416
+_cell_length_c   13.55946690
+_cell_angle_alpha   87.83100784
+_cell_angle_beta   87.83100722
+_cell_angle_gamma   123.30876582
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2TeO3
+_chemical_formula_sum   'Li4 Te2 O6'
+_cell_volume   339.48846249
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.95400057  0.63935359  0.06812969  1
+  Li  Li1  1  0.63935359  0.95400057  0.06812969  1
+  Li  Li2  1  0.36064640  0.04599942  0.93187030  1
+  Li  Li3  1  0.04599942  0.36064640  0.93187030  1
+  Te  Te4  1  0.27060391  0.27060391  0.16094065  1
+  Te  Te5  1  0.72939609  0.72939609  0.83905936  1
+  O  O6  1  0.36956005  0.36956005  0.86404034  1
+  O  O7  1  0.63043995  0.63043995  0.13595966  1
+  O  O8  1  0.32778817  0.02885913  0.08065262  1
+  O  O9  1  0.97114087  0.67221183  0.91934738  1
+  O  O10  1  0.02885913  0.32778818  0.08065262  1
+  O  O11  1  0.67221184  0.97114087  0.91934738  1

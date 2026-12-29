@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_LiVCdO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.45930555
+_cell_length_b   5.45930648
+_cell_length_c   6.60727703
+_cell_angle_alpha   90.00000157
+_cell_angle_beta   89.99999581
+_cell_angle_gamma   112.49536086
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiVCdO4
+_chemical_formula_sum   'Li2 V2 Cd2 O8'
+_cell_volume   181.93962855
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cd  Cd0  1  -0.00000000  -0.00000002  0.50000000  1
+  Cd  Cd1  1  0.00000001  -0.00000001  0.00000000  1
+  Li  Li2  1  0.33603117  0.66396882  0.75000000  1
+  Li  Li3  1  0.66396882  0.33603118  0.25000000  1
+  O  O4  1  0.74931729  0.25068270  0.53247687  1
+  O  O5  1  0.25068271  0.74931729  0.46752312  1
+  O  O6  1  0.74931730  0.25068271  0.96752312  1
+  O  O7  1  0.25068269  0.74931730  0.03247687  1
+  O  O8  1  0.74895273  0.70664704  0.75000001  1
+  O  O9  1  0.70664701  0.74895272  0.25000000  1
+  O  O10  1  0.25104728  0.29335298  0.25000000  1
+  O  O11  1  0.29335298  0.25104728  0.75000000  1
+  V  V12  1  0.64384401  0.35615600  0.75000000  1
+  V  V13  1  0.35615600  0.64384400  0.25000001  1

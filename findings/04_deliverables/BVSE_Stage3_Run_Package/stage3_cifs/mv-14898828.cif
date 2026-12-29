@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_NaLi3TiO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.61935728
+_cell_length_b   5.52167317
+_cell_length_c   5.88089592
+_cell_angle_alpha   86.18487505
+_cell_angle_beta   106.63573422
+_cell_angle_gamma   109.45769863
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaLi3TiO4
+_chemical_formula_sum   'Na2 Li6 Ti2 O8'
+_cell_volume   194.08842741
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.73975824  0.01829800  0.48716033  1
+  Na  Na1  1  0.26024176  0.98170199  0.51283967  1
+  Li  Li2  1  0.84054280  0.53469813  0.31309680  1
+  Li  Li3  1  0.15945720  0.46530186  0.68690321  1
+  Li  Li4  1  0.90611534  0.13345351  0.04649727  1
+  Li  Li5  1  0.09388467  0.86654648  0.95350272  1
+  Li  Li6  1  0.54566533  0.83043456  0.92972186  1
+  Li  Li7  1  0.45433467  0.16956543  0.07027813  1
+  Ti  Ti8  1  0.69500286  0.52603887  0.74241249  1
+  Ti  Ti9  1  0.30499713  0.47396114  0.25758750  1
+  O  O10  1  0.45404122  0.65219293  0.62545646  1
+  O  O11  1  0.54595878  0.34780707  0.37454353  1
+  O  O12  1  0.63555639  0.19727611  0.85723397  1
+  O  O13  1  0.36444361  0.80272389  0.14276604  1
+  O  O14  1  0.95166412  0.68340763  0.64195258  1
+  O  O15  1  0.04833589  0.31659238  0.35804743  1
+  O  O16  1  0.81128979  0.73761062  0.02634691  1
+  O  O17  1  0.18871020  0.26238939  0.97365309  1

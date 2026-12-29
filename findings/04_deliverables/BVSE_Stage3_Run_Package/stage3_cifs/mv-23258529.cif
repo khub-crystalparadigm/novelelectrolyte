@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_SrLiTmF6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.36713261
+_cell_length_b   5.88263217
+_cell_length_c   6.65094599
+_cell_angle_alpha   90.00000617
+_cell_angle_beta   127.86578839
+_cell_angle_gamma   89.99999688
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrLiTmF6
+_chemical_formula_sum   'Sr2 Li2 Tm2 F12'
+_cell_volume   258.43825573
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.90163035  0.25000002  0.25351384  1
+  Li  Li1  1  0.09836965  0.74999998  0.74648618  1
+  Tm  Tm2  1  0.14164942  0.24999999  -0.01631841  1
+  Tm  Tm3  1  0.85835059  0.74999999  1.01631841  1
+  Sr  Sr4  1  0.39473996  0.24999993  0.68815468  1
+  Sr  Sr5  1  0.60526002  0.75000007  0.31184530  1
+  F  F6  1  0.06512807  0.25000000  0.59915241  1
+  F  F7  1  0.93487193  0.75000001  0.40084760  1
+  F  F8  1  0.43566907  0.24999995  0.36140010  1
+  F  F9  1  0.56433093  0.75000003  0.63859989  1
+  F  F10  1  0.31379054  0.52349356  -0.03696318  1
+  F  F11  1  0.68620949  0.02349359  1.03696326  1
+  F  F12  1  0.68620946  0.47650643  1.03696318  1
+  F  F13  1  0.31379050  0.97650640  -0.03696327  1
+  F  F14  1  0.09211109  0.46995328  0.23210804  1
+  F  F15  1  0.90788886  0.96995334  0.76789194  1
+  F  F16  1  0.90788892  0.53004672  0.76789197  1
+  F  F17  1  0.09211113  0.03004667  0.23210806  1

@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Na2LiMnPCO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.18142631
+_cell_length_b   8.89786418
+_cell_length_c   6.79578525
+_cell_angle_alpha   92.41294034
+_cell_angle_beta   89.79468950
+_cell_angle_gamma   88.46624173
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2LiMnPCO7
+_chemical_formula_sum   'Na4 Li2 Mn2 P2 C2 O14'
+_cell_volume   312.91692391
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.75612783  0.08694342  0.27051064  1
+  Na  Na1  1  0.25464135  0.24474885  0.98447634  1
+  Na  Na2  1  0.74639100  0.74642056  0.51077415  1
+  Na  Na3  1  0.74982053  0.74781127  0.00062805  1
+  Li  Li4  1  0.22746665  0.29061025  0.45149463  1
+  Li  Li5  1  0.23511777  0.89524634  0.73641801  1
+  Mn  Mn6  1  0.22611687  0.64436386  0.25442674  1
+  Mn  Mn7  1  0.78562668  0.36106946  0.74134524  1
+  P  P8  1  0.72224263  0.41416714  0.24822343  1
+  P  P9  1  0.29491830  0.58672529  0.74827552  1
+  C  C10  1  0.71645476  0.04550928  0.75220517  1
+  C  C11  1  0.26750243  0.94923146  0.26492793  1
+  O  O12  1  0.28872278  0.09428692  0.26679268  1
+  O  O13  1  0.96520704  0.06006520  0.75869509  1
+  O  O14  1  0.56273919  0.16239363  0.73252917  1
+  O  O15  1  0.79871823  0.32146556  0.05758753  1
+  O  O16  1  0.83588940  0.32589235  0.42295763  1
+  O  O17  1  0.41977968  0.42557652  0.26676371  1
+  O  O18  1  0.18464155  0.42556526  0.72842154  1
+  O  O19  1  0.82615126  0.57577498  0.24911911  1
+  O  O20  1  0.59531490  0.57146553  0.74657685  1
+  O  O21  1  0.20704737  0.68761846  0.57644303  1
+  O  O22  1  0.20397019  0.67433122  0.93944919  1
+  O  O23  1  0.47300881  0.86073516  0.26241839  1
+  O  O24  1  0.04240221  0.88769124  0.26499658  1
+  O  O25  1  0.61397861  0.91429580  0.76354264  1

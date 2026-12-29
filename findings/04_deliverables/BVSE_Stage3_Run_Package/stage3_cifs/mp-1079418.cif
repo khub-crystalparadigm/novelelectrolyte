@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_LiH2N
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.73639423
+_cell_length_b   3.73639427
+_cell_length_c   4.34989624
+_cell_angle_alpha   89.99999473
+_cell_angle_beta   90.00000378
+_cell_angle_gamma   89.99999690
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiH2N
+_chemical_formula_sum   'Li2 H4 N2'
+_cell_volume   60.72734417
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.50000000  0.50000000  0.00000000  1
+  Li  Li1  1  -0.00000000  0.00000000  0.00000000  1
+  H  H2  1  0.14756961  0.64756961  0.59281227  1
+  H  H3  1  0.35243039  0.14756961  0.40718772  1
+  H  H4  1  0.85243040  0.35243040  0.59281228  1
+  H  H5  1  0.64756960  0.85243040  0.40718771  1
+  N  N6  1  -0.00000001  0.49999999  0.74931432  1
+  N  N7  1  0.50000000  -0.00000000  0.25068569  1

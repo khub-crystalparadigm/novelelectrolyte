@@ -1,0 +1,64 @@
+{
+  "checks_stage_3_to_7": [
+    {
+      "stage": 3,
+      "n": 8006,
+      "max_abs_product_error": 4.440892098500626e-16,
+      "label_distance_disagreements": 0
+    },
+    {
+      "stage": 4,
+      "n": 572,
+      "max_abs_product_error": 4.440892098500626e-16,
+      "label_distance_disagreements": 0
+    },
+    {
+      "stage": 5,
+      "n": 522,
+      "max_abs_product_error": 4.440892098500626e-16,
+      "label_distance_disagreements": 0
+    },
+    {
+      "stage": 6,
+      "n": 507,
+      "max_abs_product_error": 4.440892098500626e-16,
+      "label_distance_disagreements": 0
+    },
+    {
+      "stage": 7,
+      "n": 346,
+      "max_abs_product_error": 4.440892098500626e-16,
+      "label_distance_disagreements": 0
+    }
+  ],
+  "labels_checked": 8006,
+  "positive_labels": 572,
+  "label_disagreements": 0,
+  "stage_4_exact_positive_set": true,
+  "literal_formula_count": 3572,
+  "canonical_composition_count": 3572,
+  "test_rows_with_train_composition": 1028,
+  "split_counts": {
+    "train": [
+      4803,
+      343
+    ],
+    "validation": [
+      1601,
+      114
+    ],
+    "test": [
+      1602,
+      115
+    ]
+  },
+  "distinct_Vred": 5,
+  "distinct_Vox": 8,
+  "shortlist_count": 15,
+  "distance_cif_max_abs_difference_A": 4.440892098500626e-16,
+  "rho_legacy_conductivity_vs_md": -0.4285714285714286,
+  "p_two_sided_exact": 0.41944444444444445,
+  "permutations": 720,
+  "n_reliable": 6,
+  "max_accepted_sigma_error_pct": 0.06122511946455855
+}

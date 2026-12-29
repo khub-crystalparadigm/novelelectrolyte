@@ -1,0 +1,11 @@
+{
+  "train": 4327,
+  "validation": 1442,
+  "test": 1442,
+  "features": 64,
+  "same_train_IDs_in_order": true,
+  "same_test_IDs": true,
+  "checkpoint_sha256": "cf8c519c01eaf1613ee91239006d57b1c806ff5f23ac1aeb1315ba1015210e49",
+  "estimators": 1,
+  "local_cpu_threads": 6
+}

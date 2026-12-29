@@ -1,0 +1,13 @@
+{
+  "source_rows": 8006,
+  "binary_positives": 572,
+  "held_out_rows": 1600,
+  "all_rows_conventional_scores_verified": true,
+  "group_overlap": false,
+  "classification_models": 5,
+  "numeric_models": 6,
+  "tabpfn_completed": {
+    "classification": true,
+    "regression": true
+  }
+}

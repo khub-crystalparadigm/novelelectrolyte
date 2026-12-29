@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_LiZnInF6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.85132834
+_cell_length_b   4.85132852
+_cell_length_c   9.64669319
+_cell_angle_alpha   89.99999716
+_cell_angle_beta   90.00000236
+_cell_angle_gamma   90.00000154
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiZnInF6
+_chemical_formula_sum   'Li2 Zn2 In2 F12'
+_cell_volume   227.03866306
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.50000000  0.50000000  0.83446195  1
+  Li  Li1  1  -0.00000000  0.00000000  0.33446194  1
+  Zn  Zn2  1  0.50000001  0.49999999  0.50029091  1
+  Zn  Zn3  1  -0.00000000  0.00000001  0.00029091  1
+  In  In4  1  0.49999999  0.49999999  0.16488847  1
+  In  In5  1  0.00000000  0.00000001  0.66488849  1
+  F  F6  1  0.20160880  0.79839120  0.49983505  1
+  F  F7  1  0.79839119  0.20160880  0.49983505  1
+  F  F8  1  0.70160879  0.70160879  -0.00016494  1
+  F  F9  1  0.29839121  0.29839121  -0.00016494  1
+  F  F10  1  0.19707946  0.80292054  0.83423104  1
+  F  F11  1  0.80292054  0.19707947  0.83423104  1
+  F  F12  1  0.69707946  0.69707947  0.33423105  1
+  F  F13  1  0.30292054  0.30292054  0.33423104  1
+  F  F14  1  0.80681021  0.19318979  0.16416323  1
+  F  F15  1  0.19318979  0.80681021  0.16416323  1
+  F  F16  1  0.30681022  0.30681022  0.66416323  1
+  F  F17  1  0.69318978  0.69318978  0.66416323  1

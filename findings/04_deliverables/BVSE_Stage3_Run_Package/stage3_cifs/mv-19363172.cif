@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_Li2Be(SiS3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.83166290
+_cell_length_b   6.83793478
+_cell_length_c   10.94945176
+_cell_angle_alpha   85.12215687
+_cell_angle_beta   80.19942259
+_cell_angle_gamma   60.03034561
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2Be(SiS3)2
+_chemical_formula_sum   'Li4 Be2 Si4 S12'
+_cell_volume   436.63886625
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Be  Be0  1  0.34768085  0.49628489  0.71519851  1
+  Be  Be1  1  0.84396575  0.50371511  0.21519851  1
+  Si  Si2  1  0.76955595  0.04322143  0.24726946  1
+  Si  Si3  1  0.81277738  0.95677856  0.74726946  1
+  Si  Si4  1  0.82773808  0.28396397  0.49854797  1
+  Si  Si5  1  0.11170203  0.71603604  0.99854797  1
+  Li  Li6  1  0.83563651  0.40727460  0.87761325  1
+  Li  Li7  1  0.24291111  0.59272540  0.37761326  1
+  Li  Li8  1  0.41882529  0.02594302  0.01946966  1
+  Li  Li9  1  0.44476831  0.97405698  0.51946967  1
+  S  S10  1  0.60949690  0.38466609  0.20019094  1
+  S  S11  1  0.99416298  0.61533392  0.70019094  1
+  S  S12  1  0.04639056  0.34808583  0.36153631  1
+  S  S13  1  0.39447641  0.65191417  0.86153630  1
+  S  S14  1  0.99099135  0.13553754  0.66217554  1
+  S  S15  1  0.12652888  0.86446247  0.16217555  1
+  S  S16  1  0.06670161  0.43129685  0.04100403  1
+  S  S17  1  0.49799847  0.56870315  0.54100403  1
+  S  S18  1  0.46222068  0.13958238  0.73187185  1
+  S  S19  1  0.60180306  0.86041762  0.23187184  1
+  S  S20  1  0.81881851  -0.01166917  0.44169248  1
+  S  S21  1  0.80714935  1.01166916  0.94169248  1

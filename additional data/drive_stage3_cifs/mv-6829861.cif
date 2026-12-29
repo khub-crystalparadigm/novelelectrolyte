@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_SrLiGaO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.32488127
+_cell_length_b   6.32488183
+_cell_length_c   7.17947311
+_cell_angle_alpha   107.37718625
+_cell_angle_beta   107.37718367
+_cell_angle_gamma   129.35931124
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrLiGaO3
+_chemical_formula_sum   'Sr2 Li2 Ga2 O6'
+_cell_volume   158.94894699
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.96685552  -0.02591801  0.79449883  1
+  Li  Li1  1  -0.02591800  0.96685552  0.29449883  1
+  Ga  Ga2  1  0.66627988  0.33314069  0.81228452  1
+  Ga  Ga3  1  0.33314068  0.66627988  0.31228453  1
+  Sr  Sr4  1  0.61311403  0.33081629  0.29179280  1
+  Sr  Sr5  1  0.33081629  0.61311404  0.79179281  1
+  O  O6  1  0.50166435  0.41579832  0.95626500  1
+  O  O7  1  0.41579832  0.50166435  0.45626500  1
+  O  O8  1  0.24639517  0.88350051  0.46127730  1
+  O  O9  1  0.88350053  0.24639517  0.96127731  1
+  O  O10  1  0.02660939  0.72294383  0.85148154  1
+  O  O11  1  0.72294382  0.02660939  0.35148153  1

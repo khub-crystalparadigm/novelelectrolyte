@@ -1,0 +1,54 @@
+# generated using pymatgen
+data_LiHo3Br10
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   10.74266891
+_cell_length_b   10.84346958
+_cell_length_c   11.87254538
+_cell_angle_alpha   77.04972066
+_cell_angle_beta   63.10117824
+_cell_angle_gamma   60.30703294
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiHo3Br10
+_chemical_formula_sum   'Li2 Ho6 Br20'
+_cell_volume   1071.42326970
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Br  Br0  1  0.62393225  0.51381270  0.71240383  1
+  Br  Br1  1  0.85014879  0.48618730  0.28759618  1
+  Br  Br2  1  0.88774497  0.98618729  0.21240382  1
+  Br  Br3  1  0.08633609  0.01381271  0.78759616  1
+  Br  Br4  1  0.52293944  0.91954884  0.50875450  1
+  Br  Br5  1  0.95124281  0.08045115  0.49124550  1
+  Br  Br6  1  0.19248831  0.58045115  1.00875449  1
+  Br  Br7  1  0.78169394  0.41954884  -0.00875450  1
+  Br  Br8  1  0.18603111  0.19371021  1.00488846  1
+  Br  Br9  1  0.38462980  0.80628979  -0.00488846  1
+  Br  Br10  1  0.12974134  0.30628979  0.50488846  1
+  Br  Br11  1  0.94091961  0.69371019  0.49511154  1
+  Br  Br12  1  0.12226088  0.49235482  0.76052947  1
+  Br  Br13  1  0.37514518  0.50764518  0.23947052  1
+  Br  Br14  1  0.36461569  0.00764518  0.26052948  1
+  Br  Br15  1  0.63279036  0.99235482  0.73947051  1
+  Br  Br16  1  0.56580165  0.21573553  0.99018308  1
+  Br  Br17  1  0.77172026  0.78426447  0.00981692  1
+  Br  Br18  1  0.53153716  0.28426449  0.49018308  1
+  Br  Br19  1  0.30598474  0.71573551  0.50981692  1
+  Ho  Ho20  1  0.24022880  0.50000001  0.50000001  1
+  Ho  Ho21  1  0.49022881  -0.00000000  0.00000001  1
+  Ho  Ho22  1  0.50114048  0.50601283  0.96783999  1
+  Ho  Ho23  1  -0.02500668  0.49398718  0.03216001  1
+  Ho  Ho24  1  0.75715332  0.99398717  0.46784000  1
+  Ho  Ho25  1  0.21898050  0.00601282  0.53216001  1
+  Li  Li26  1  0.83698519  0.50000001  0.50000000  1
+  Li  Li27  1  0.08698519  -0.00000000  0.00000001  1

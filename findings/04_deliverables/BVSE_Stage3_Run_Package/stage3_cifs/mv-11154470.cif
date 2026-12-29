@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Li5HoCl8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.45904424
+_cell_length_b   6.45904437
+_cell_length_c   7.47386162
+_cell_angle_alpha   89.99999439
+_cell_angle_beta   89.99999789
+_cell_angle_gamma   109.97919452
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li5HoCl8
+_chemical_formula_sum   'Li5 Ho1 Cl8'
+_cell_volume   293.03855406
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cl  Cl0  1  0.74389337  0.74389337  0.24787987  1
+  Cl  Cl1  1  0.25610663  0.25610663  0.24787987  1
+  Cl  Cl2  1  0.25610663  0.25610663  0.75212013  1
+  Cl  Cl3  1  0.74389338  0.74389338  0.75212014  1
+  Cl  Cl4  1  0.25115883  0.74884117  0.50000000  1
+  Cl  Cl5  1  0.74884118  0.25115883  0.50000000  1
+  Cl  Cl6  1  0.26075902  0.73924098  1.00000000  1
+  Cl  Cl7  1  0.73924098  0.26075902  0.00000000  1
+  Ho  Ho8  1  0.50000000  0.50000000  0.50000000  1
+  Li  Li9  1  1.00000000  0.50000000  0.22669975  1
+  Li  Li10  1  0.50000000  -0.00000000  0.77330024  1
+  Li  Li11  1  1.00000000  0.50000000  0.77330025  1
+  Li  Li12  1  0.50000000  -0.00000000  0.22669975  1
+  Li  Li13  1  0.50000000  0.50000000  0.00000000  1

@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_LiAlPHO5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.08540467
+_cell_length_b   5.26031943
+_cell_length_c   7.14237755
+_cell_angle_alpha   106.82568616
+_cell_angle_beta   109.34567709
+_cell_angle_gamma   97.74232977
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiAlPHO5
+_chemical_formula_sum   'Li2 Al2 P2 H2 O10'
+_cell_volume   166.83895151
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.74991203  0.39351730  0.31321338  1
+  Li  Li1  1  0.25008797  0.60648270  0.68678662  1
+  Al  Al2  1  -0.00000001  -0.00000001  -0.00000000  1
+  Al  Al3  1  -0.00000000  -0.00000000  0.50000000  1
+  P  P4  1  0.32654348  0.64317683  0.26494054  1
+  P  P5  1  0.67345652  0.35682317  0.73505948  1
+  H  H6  1  0.33766614  0.07042315  0.84731236  1
+  H  H7  1  0.66233387  0.92957685  0.15268764  1
+  O  O8  1  0.69826417  0.66562832  0.84131985  1
+  O  O9  1  0.30173584  0.33437168  0.15868015  1
+  O  O10  1  0.35511870  0.24055745  0.57683599  1
+  O  O11  1  0.64488130  0.75944255  0.42316400  1
+  O  O12  1  0.87426550  0.32319135  0.60996380  1
+  O  O13  1  0.12573450  0.67680865  0.39003620  1
+  O  O14  1  0.26393133  0.79248673  0.10406309  1
+  O  O15  1  0.73606866  0.20751328  0.89593690  1
+  O  O16  1  0.13629997  0.95825300  0.77416231  1
+  O  O17  1  0.86370002  0.04174700  0.22583769  1

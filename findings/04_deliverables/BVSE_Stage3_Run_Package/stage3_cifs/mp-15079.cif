@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Cs4KLiGa2F12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   11.04581871
+_cell_length_b   11.04581842
+_cell_length_c   11.04581879
+_cell_angle_alpha   33.86201216
+_cell_angle_beta   33.86201136
+_cell_angle_gamma   33.86201138
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs4KLiGa2F12
+_chemical_formula_sum   'Cs4 K1 Li1 Ga2 F12'
+_cell_volume   372.87999188
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.28554330  0.28554330  0.28554330  1
+  Cs  Cs1  1  0.71445670  0.71445670  0.71445670  1
+  Cs  Cs2  1  0.86698514  0.86698514  0.86698514  1
+  Cs  Cs3  1  0.13301486  0.13301486  0.13301486  1
+  K  K4  1  0.00000000  0.00000000  0.00000000  1
+  Li  Li5  1  0.50000000  0.50000000  0.50000000  1
+  Ga  Ga6  1  0.41570170  0.41570170  0.41570171  1
+  Ga  Ga7  1  0.58429829  0.58429829  0.58429830  1
+  F  F8  1  0.33239217  0.76116472  0.76116472  1
+  F  F9  1  0.23883528  0.66760783  0.23883528  1
+  F  F10  1  0.76116472  0.33239217  0.76116472  1
+  F  F11  1  0.76116473  0.76116473  0.33239217  1
+  F  F12  1  0.23883528  0.23883528  0.66760783  1
+  F  F13  1  0.66760783  0.23883528  0.23883528  1
+  F  F14  1  0.40813967  0.40813967  0.81799084  1
+  F  F15  1  0.18200915  0.59186033  0.59186033  1
+  F  F16  1  0.59186034  0.59186034  0.18200915  1
+  F  F17  1  0.59186033  0.18200915  0.59186033  1
+  F  F18  1  0.40813967  0.81799084  0.40813967  1
+  F  F19  1  0.81799084  0.40813967  0.40813967  1

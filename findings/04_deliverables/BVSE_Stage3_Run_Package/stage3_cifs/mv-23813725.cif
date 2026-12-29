@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_LiP2IO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.93118940
+_cell_length_b   5.93118963
+_cell_length_c   5.41825814
+_cell_angle_alpha   81.07210332
+_cell_angle_beta   81.07211376
+_cell_angle_gamma   96.41976158
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiP2IO7
+_chemical_formula_sum   'Li1 P2 I1 O7'
+_cell_volume   184.20593949
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  I  I0  1  0.53173326  0.46826673  0.50000004  1
+  Li  Li1  1  0.08766539  0.91233455  1.00000000  1
+  P  P2  1  0.69458028  0.97058266  0.40675517  1
+  P  P3  1  0.02941736  0.30541974  0.59324481  1
+  O  O4  1  0.78524039  0.83113469  0.20804759  1
+  O  O5  1  0.16886534  0.21475962  0.79195242  1
+  O  O6  1  0.53589833  0.80994956  0.63635588  1
+  O  O7  1  0.19005039  0.46410173  0.36364410  1
+  O  O8  1  0.57758578  0.17485316  0.30018943  1
+  O  O9  1  0.82514686  0.42241425  0.69981054  1
+  O  O10  1  0.92416664  0.07583334  0.50000002  1

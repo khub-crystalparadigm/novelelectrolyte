@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_KLiTiO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.44970160
+_cell_length_b   5.52998964
+_cell_length_c   5.89175460
+_cell_angle_alpha   117.98880278
+_cell_angle_beta   92.82295830
+_cell_angle_gamma   83.97607621
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KLiTiO3
+_chemical_formula_sum   'K2 Li2 Ti2 O6'
+_cell_volume   155.92544256
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.25000001  0.26633693  0.53267387  1
+  K  K1  1  0.75000000  0.73366306  0.46732612  1
+  Li  Li2  1  0.25000000  0.57182192  0.14364383  1
+  Li  Li3  1  0.74999999  0.42817809  0.85635617  1
+  O  O4  1  0.25000001  0.77333332  0.54666664  1
+  O  O5  1  0.74999999  0.22666668  0.45333336  1
+  O  O6  1  0.49765300  0.78934998  0.04104496  1
+  O  O7  1  0.00234702  0.25169498  0.04104496  1
+  O  O8  1  0.50234701  0.21065003  0.95895504  1
+  O  O9  1  0.99765295  0.74830502  0.95895505  1
+  Ti  Ti10  1  0.25000000  0.94352463  0.88704927  1
+  Ti  Ti11  1  0.75000000  0.05647535  0.11295072  1

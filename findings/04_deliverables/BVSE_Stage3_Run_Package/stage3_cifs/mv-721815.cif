@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Li4MgSi2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.52522645
+_cell_length_b   5.30801753
+_cell_length_c   6.78703021
+_cell_angle_alpha   99.25909314
+_cell_angle_beta   90.00000080
+_cell_angle_gamma   115.23065309
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li4MgSi2O7
+_chemical_formula_sum   'Li4 Mg1 Si2 O7'
+_cell_volume   145.12014517
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.12951963  0.29237978  0.43782983  1
+  Li  Li1  1  0.83713985  0.70762022  0.56217017  1
+  Li  Li2  1  0.70800095  0.42393936  0.14609217  1
+  Li  Li3  1  0.28406160  0.57606066  0.85390784  1
+  Si  Si4  1  0.43445197  0.85008743  0.28832019  1
+  Si  Si5  1  0.58436452  0.14991255  0.71167982  1
+  Mg  Mg6  1  0.00096348  0.00000000  -0.00000000  1
+  O  O7  1  0.31530320  -0.00000000  0.50000000  1
+  O  O8  1  0.76747006  0.10215973  0.22474295  1
+  O  O9  1  0.66531033  0.89784028  0.77525704  1
+  O  O10  1  0.49956637  0.59041073  0.34229723  1
+  O  O11  1  0.90915564  0.40958927  0.65770278  1
+  O  O12  1  0.13824837  0.73680436  0.10911000  1
+  O  O13  1  0.40144401  0.26319563  0.89088998  1

@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Li3GdZnF8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.78628209
+_cell_length_b   5.42615151
+_cell_length_c   9.06121531
+_cell_angle_alpha   89.99998965
+_cell_angle_beta   90.00000258
+_cell_angle_gamma   89.99999596
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li3GdZnF8
+_chemical_formula_sum   'Li6 Gd2 Zn2 F16'
+_cell_volume   333.66470905
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.50000000  0.22889350  0.47640812  1
+  Li  Li1  1  0.00000001  0.77110650  -0.02359188  1
+  Li  Li2  1  0.25712062  0.68854646  0.42730131  1
+  Li  Li3  1  0.74287935  0.68854647  0.42730131  1
+  Li  Li4  1  0.24287938  0.31145354  0.92730133  1
+  Li  Li5  1  0.75712065  0.31145353  0.92730131  1
+  Zn  Zn6  1  0.00000002  0.10096882  0.64685888  1
+  Zn  Zn7  1  0.49999998  0.89903119  0.14685891  1
+  Gd  Gd8  1  0.50000001  0.77998063  0.77673603  1
+  Gd  Gd9  1  -0.00000001  0.22001937  0.27673603  1
+  F  F10  1  0.00000001  0.13405939  0.01944079  1
+  F  F11  1  0.49999999  0.86594060  0.51944080  1
+  F  F12  1  0.20305491  0.63001066  0.85117242  1
+  F  F13  1  0.79694507  0.63001068  0.85117242  1
+  F  F14  1  0.29694510  0.36998934  0.35117241  1
+  F  F15  1  0.70305493  0.36998933  0.35117243  1
+  F  F16  1  0.50000001  0.43531556  0.64863678  1
+  F  F17  1  -0.00000000  0.56468444  0.14863679  1
+  F  F18  1  0.49999997  0.61058482  0.02316261  1
+  F  F19  1  0.00000002  0.38941518  0.52316263  1
+  F  F20  1  0.25869548  0.91635763  0.25482621  1
+  F  F21  1  0.74130452  0.91635763  0.25482622  1
+  F  F22  1  0.24130454  0.08364236  0.75482622  1
+  F  F23  1  0.75869548  0.08364236  0.75482621  1
+  F  F24  1  0.50000002  0.11637225  0.97335685  1
+  F  F25  1  -0.00000002  0.88362775  0.47335686  1

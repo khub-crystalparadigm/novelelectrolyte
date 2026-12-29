@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_Li2Mg(SeO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.11570980
+_cell_length_b   5.11571032
+_cell_length_c   16.27166429
+_cell_angle_alpha   87.00274371
+_cell_angle_beta   87.00277214
+_cell_angle_gamma   138.12123372
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2Mg(SeO3)2
+_chemical_formula_sum   'Li4 Mg2 Se4 O12'
+_cell_volume   281.21155821
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.55221652  0.26495567  0.94473143  1
+  Li  Li1  1  0.68671226  0.43238287  0.54014371  1
+  Li  Li2  1  0.43238243  0.68671177  0.04014367  1
+  Li  Li3  1  0.26495542  0.55221592  0.44473134  1
+  O  O4  1  0.08186988  0.07806650  0.51892383  1
+  O  O5  1  0.07806606  0.08186984  0.01892386  1
+  O  O6  1  0.10971902  0.75177765  0.26468544  1
+  O  O7  1  0.75177783  0.10971907  0.76468544  1
+  O  O8  1  0.55512117  0.18137557  0.10940871  1
+  O  O9  1  0.83595110  0.48974950  0.42177445  1
+  O  O10  1  0.48974935  0.83595087  0.92177440  1
+  O  O11  1  0.18137538  0.55512124  0.60940875  1
+  O  O12  1  0.81530216  0.65675314  0.83460867  1
+  O  O13  1  0.37608145  0.20228849  0.65927835  1
+  O  O14  1  0.20228848  0.37608153  0.15927835  1
+  O  O15  1  0.65675331  0.81530220  0.33460866  1
+  Se  Se16  1  0.88771441  1.03752337  0.85382598  1
+  Se  Se17  1  -0.00449120  0.09939956  0.62138814  1
+  Se  Se18  1  0.09939942  -0.00449113  0.12138817  1
+  Se  Se19  1  1.03752359  0.88771443  0.35382598  1
+  Mg  Mg20  1  0.73070266  0.17882924  0.23123133  1
+  Mg  Mg21  1  0.17882929  0.73070272  0.73123133  1

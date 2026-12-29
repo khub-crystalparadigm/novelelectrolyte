@@ -1,0 +1,47 @@
+# generated using pymatgen
+data_Li6Fe(B2O5)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.38461762
+_cell_length_b   6.75917627
+_cell_length_c   9.45896276
+_cell_angle_alpha   79.11759444
+_cell_angle_beta   90.46602718
+_cell_angle_gamma   85.96803933
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li6Fe(B2O5)2
+_chemical_formula_sum   'Li6 Fe1 B4 O10'
+_cell_volume   211.92677641
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.42732075  0.78865013  0.53135495  1
+  Li  Li1  1  0.57267926  0.21134987  0.46864504  1
+  Li  Li2  1  0.97149859  0.52016505  0.64560585  1
+  Li  Li3  1  0.02850142  0.47983495  0.35439414  1
+  Li  Li4  1  0.51593686  0.35074581  0.87298708  1
+  Li  Li5  1  0.48406315  0.64925419  0.12701293  1
+  Fe  Fe6  1  -0.00000000  -0.00000001  0.00000002  1
+  B  B7  1  0.39252773  0.77920407  0.78859154  1
+  B  B8  1  0.60747225  0.22079595  0.21140845  1
+  B  B9  1  0.12791921  0.15092321  0.68375603  1
+  B  B10  1  0.87208079  0.84907678  0.31624398  1
+  O  O11  1  0.38109667  0.78959968  0.93028641  1
+  O  O12  1  0.61890334  0.21040031  0.06971361  1
+  O  O13  1  0.03075516  0.21021786  0.81040332  1
+  O  O14  1  0.96924484  0.78978215  0.18959669  1
+  O  O15  1  0.32150795  0.95865434  0.67850514  1
+  O  O16  1  0.67849206  0.04134566  0.32149484  1
+  O  O17  1  0.46819362  0.60820261  0.73213287  1
+  O  O18  1  0.53180639  0.39179737  0.26786713  1
+  O  O19  1  0.06292337  0.27826663  0.55328063  1
+  O  O20  1  0.93707662  0.72173339  0.44671934  1

@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_Li3TcSO8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.58467782
+_cell_length_b   5.58467795
+_cell_length_c   6.43092394
+_cell_angle_alpha   64.26520563
+_cell_angle_beta   64.26520883
+_cell_angle_gamma   59.99999391
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li3TcSO8
+_chemical_formula_sum   'Li3 Tc1 S1 O8'
+_cell_volume   150.29029943
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  S  S0  1  0.10337191  0.10337188  0.68988405  1
+  Li  Li1  1  0.31937844  0.31937844  0.04186516  1
+  Li  Li2  1  0.48393707  0.48393710  0.54818870  1
+  Li  Li3  1  0.67907967  0.67907968  0.96276165  1
+  Tc  Tc4  1  0.89687589  0.89687582  0.30937241  1
+  O  O5  1  0.79381503  0.79381504  0.61855478  1
+  O  O6  1  0.75873124  0.75873125  0.21038129  1
+  O  O7  1  0.27215640  0.75873151  0.21038079  1
+  O  O8  1  0.75873148  0.27215642  0.21038080  1
+  O  O9  1  0.19235882  0.19235881  0.42292358  1
+  O  O10  1  0.22107068  0.22107064  0.77843536  1
+  O  O11  1  0.77942288  0.22107051  0.77843572  1
+  O  O12  1  0.22107051  0.77942291  0.77843571  1

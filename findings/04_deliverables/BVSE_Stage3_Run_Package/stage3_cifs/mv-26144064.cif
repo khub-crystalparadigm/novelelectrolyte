@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_LiHo(MoO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.76402323
+_cell_length_b   10.41453512
+_cell_length_c   5.26598803
+_cell_angle_alpha   100.19268657
+_cell_angle_beta   113.47971889
+_cell_angle_gamma   71.82675013
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiHo(MoO4)2
+_chemical_formula_sum   'Li2 Ho2 Mo4 O16'
+_cell_volume   322.67957866
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.61261547  0.12515590  0.94776311  1
+  Li  Li1  1  0.38738453  0.87484410  0.05223688  1
+  Ho  Ho2  1  0.77238280  0.56143679  0.15120952  1
+  Ho  Ho3  1  0.22761721  0.43856321  0.84879049  1
+  Mo  Mo4  1  0.69971577  0.31971677  0.53675974  1
+  Mo  Mo5  1  0.30028422  0.68028322  0.46324025  1
+  Mo  Mo6  1  0.84639900  0.79837803  0.75695844  1
+  Mo  Mo7  1  0.15360102  0.20162197  0.24304158  1
+  O  O8  1  0.56375268  0.43214683  0.77086213  1
+  O  O9  1  0.43624732  0.56785317  0.22913787  1
+  O  O10  1  0.88588177  0.40998584  0.50009567  1
+  O  O11  1  0.11411824  0.59001416  0.49990432  1
+  O  O12  1  0.68297890  0.92875354  0.90787737  1
+  O  O13  1  0.31702110  0.07124646  0.09212263  1
+  O  O14  1  0.49817311  0.29446025  0.19455433  1
+  O  O15  1  0.50182688  0.70553976  0.80544566  1
+  O  O16  1  0.82023206  0.16538387  0.68536951  1
+  O  O17  1  0.17976795  0.83461612  0.31463050  1
+  O  O18  1  0.95952119  0.63551750  0.94327533  1
+  O  O19  1  0.04047881  0.36448250  0.05672466  1
+  O  O20  1  0.67607850  0.76627925  0.39275855  1
+  O  O21  1  0.32392149  0.23372075  0.60724144  1
+  O  O22  1  0.06900769  0.85332977  0.76230522  1
+  O  O23  1  0.93099231  0.14667023  0.23769479  1

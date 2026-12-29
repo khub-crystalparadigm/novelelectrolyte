@@ -1,0 +1,16 @@
+comparison,method,n,coefficient,two_sided_count,permutations,exact_p
+Original Table 4 conductivity against archived MD,Spearman,6,-0.42857142857142855,302,720,0.41944444444444445
+Original Table 4 conductivity against archived MD,Pearson (raw MD),6,0.008940124616861098,712,720,0.9888888888888889
+Original Table 4 conductivity against archived MD,Pearson (log10 MD),6,0.14954881688845179,596,720,0.8277777777777777
+Original geometric quantity against re-fitted MD,Spearman,6,0.42857142857142855,302,720,0.41944444444444445
+Original geometric quantity against re-fitted MD,Pearson (raw MD),6,-0.013794367251959122,706,720,0.9805555555555555
+Original geometric quantity against re-fitted MD,Pearson (log10 MD),6,-0.147177067097585,590,720,0.8194444444444444
+Fine E_1D barrier against re-fitted MD,Spearman,6,-0.30425553170226594,432,720,0.6
+Fine E_1D barrier against re-fitted MD,Pearson (raw MD),6,-0.20027886595387248,480,720,0.6666666666666666
+Fine E_1D barrier against re-fitted MD,Pearson (log10 MD),6,-0.3372233924543662,432,720,0.6
+Fine E_2D barrier against re-fitted MD,Spearman,6,-0.30425553170226594,432,720,0.6
+Fine E_2D barrier against re-fitted MD,Pearson (raw MD),6,-0.23528152972830255,480,720,0.6666666666666666
+Fine E_2D barrier against re-fitted MD,Pearson (log10 MD),6,-0.35807867169454494,432,720,0.6
+Fine E_3D barrier against re-fitted MD,Spearman,6,-0.1739313106957345,540,720,0.75
+Fine E_3D barrier against re-fitted MD,Pearson (raw MD),6,-0.14274824550646112,538,720,0.7472222222222222
+Fine E_3D barrier against re-fitted MD,Pearson (log10 MD),6,-0.3434164181260268,418,720,0.5805555555555556

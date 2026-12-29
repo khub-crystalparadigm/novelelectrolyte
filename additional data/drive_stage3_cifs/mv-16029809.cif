@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_K3LiMgCl6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.40498027
+_cell_length_b   7.87183061
+_cell_length_c   7.87183048
+_cell_angle_alpha   112.93334948
+_cell_angle_beta   105.73684245
+_cell_angle_gamma   105.73684340
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K3LiMgCl6
+_chemical_formula_sum   'K3 Li1 Mg1 Cl6'
+_cell_volume   318.43236151
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cl  Cl0  1  0.81904146  1.00000000  0.26493179  1
+  Cl  Cl1  1  0.81904146  0.26493180  1.00000000  1
+  Cl  Cl2  1  0.55410967  0.73506821  0.73506820  1
+  Cl  Cl3  1  0.18095854  1.00000000  0.73506821  1
+  Cl  Cl4  1  0.18095853  0.73506822  0.00000001  1
+  Cl  Cl5  1  0.44589033  0.26493180  0.26493180  1
+  Mg  Mg6  1  0.50000000  0.99999999  0.99999999  1
+  K  K7  1  0.50000000  0.50000000  1.00000000  1
+  K  K8  1  0.00000001  0.50000001  0.50000001  1
+  K  K9  1  0.50000000  0.99999999  0.50000000  1
+  Li  Li10  1  -0.00000000  -0.00000001  0.00000000  1

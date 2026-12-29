@@ -1,0 +1,112 @@
+{
+  "seed": 42,
+  "features": [
+    "spacegroup_num",
+    "crystal_system_int",
+    "is_centrosymmetric",
+    "nsites",
+    "E_hull-m (eV/atom)",
+    "Form. Energy E_f (eV/atom)",
+    "Band Gap E_g (eV)",
+    "Bulk Modulus K (GPa)",
+    "Metal Prob.",
+    "density",
+    "vpa",
+    "packing fraction",
+    "n_symmetry_ops",
+    "mean absolute deviation in relative bond length",
+    "max relative bond length",
+    "min relative bond length",
+    "minimum neighbor distance variation",
+    "maximum neighbor distance variation",
+    "avg_dev neighbor distance variation",
+    "MagpieData minimum Number",
+    "MagpieData maximum Number",
+    "MagpieData mean Number",
+    "MagpieData maximum MendeleevNumber",
+    "MagpieData mean MendeleevNumber",
+    "MagpieData mode MendeleevNumber",
+    "MagpieData mode AtomicWeight",
+    "MagpieData minimum MeltingT",
+    "MagpieData maximum MeltingT",
+    "MagpieData avg_dev Column",
+    "MagpieData avg_dev Row",
+    "MagpieData maximum CovalentRadius",
+    "MagpieData mean CovalentRadius",
+    "MagpieData avg_dev CovalentRadius",
+    "MagpieData minimum Electronegativity",
+    "MagpieData maximum Electronegativity",
+    "MagpieData mean Electronegativity",
+    "MagpieData avg_dev Electronegativity",
+    "MagpieData mode Electronegativity",
+    "MagpieData mean NsValence",
+    "MagpieData avg_dev NpValence",
+    "MagpieData maximum NdValence",
+    "MagpieData mean NdValence",
+    "MagpieData mean NfValence",
+    "MagpieData maximum NValence",
+    "MagpieData avg_dev NValence",
+    "MagpieData mode NsUnfilled",
+    "MagpieData maximum NpUnfilled",
+    "MagpieData mean NpUnfilled",
+    "MagpieData avg_dev NpUnfilled",
+    "MagpieData mode NpUnfilled",
+    "MagpieData maximum NdUnfilled",
+    "MagpieData maximum NfUnfilled",
+    "MagpieData minimum NUnfilled",
+    "MagpieData maximum NUnfilled",
+    "MagpieData mean NUnfilled",
+    "MagpieData maximum GSbandgap",
+    "MagpieData mean GSbandgap",
+    "MagpieData maximum GSmagmom",
+    "MagpieData avg_dev SpaceGroupNumber",
+    "MagpieData mode SpaceGroupNumber",
+    "minimum CN_VoronoiNN",
+    "maximum CN_VoronoiNN",
+    "mean CN_VoronoiNN",
+    "avg_dev CN_VoronoiNN"
+  ],
+  "excluded_source_columns": [
+    "Formula",
+    "crystal_system",
+    "estimated_barrier",
+    "min_distance",
+    "mv_id",
+    "ratio",
+    "sigma_1200K",
+    "sigma_800K"
+  ],
+  "source_sha256": {
+    "final_8k_169_features.csv": "0f94766bdd8a98379674649f67c473ebedab9e9aaf96079dce4740d54f8e5b2c",
+    "BVSE_stage3_020A.csv": "26c82fcbb751c56023c1d4c4aa0cf72e662de442f40b1cb84d1d54c481fdd372"
+  },
+  "partitions": {
+    "train": {
+      "size": 4327,
+      "BVSE_3D_positive": 222,
+      "distance_proxy_positive": 331
+    },
+    "validation": {
+      "size": 1442,
+      "BVSE_3D_positive": 73,
+      "distance_proxy_positive": 110
+    },
+    "test": {
+      "size": 1442,
+      "BVSE_3D_positive": 73,
+      "distance_proxy_positive": 110
+    }
+  },
+  "versions": {
+    "scikit-learn": "1.8.0",
+    "imbalanced-learn": "0.14.2",
+    "xgboost": "3.2.0",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "pymatgen": "2025.10.7",
+    "joblib": "1.5.2"
+  }
+}
+TabPFN context fitted with all 4327 training rows. Scoring validation.
+TabPFN validation scored, scoring held-out test
+{'target': 'BVSE_3D', 'model': 'TabPFN-v2', 'strategy': 'Full training context + threshold tuning', 'threshold': 0.31, 'validation_F1': 0.688, 'F1': 0.6504065040650406, 'precision': 0.8, 'recall': 0.547945205479452, 'average_precision': 0.7426681976138471, 'ROC_AUC': 0.963286870728559, 'TN': 1359, 'FP': 10, 'FN': 33, 'TP': 40}

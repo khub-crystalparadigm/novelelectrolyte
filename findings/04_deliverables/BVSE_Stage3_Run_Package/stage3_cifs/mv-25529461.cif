@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Li2TiCdO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.30344571
+_cell_length_b   5.82852090
+_cell_length_c   6.61422652
+_cell_angle_alpha   90.00000335
+_cell_angle_beta   89.95121506
+_cell_angle_gamma   89.99999840
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2TiCdO4
+_chemical_formula_sum   'Li4 Ti2 Cd2 O8'
+_cell_volume   204.45389686
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cd  Cd0  1  0.71490669  0.66834452  0.31718577  1
+  Cd  Cd1  1  0.21490669  0.33165548  0.81718578  1
+  Ti  Ti2  1  0.72008110  0.17209312  0.07563756  1
+  Ti  Ti3  1  0.22008110  0.82790688  0.57563756  1
+  Li  Li4  1  0.72186581  0.67956747  0.82665517  1
+  Li  Li5  1  0.22186581  0.32043253  0.32665517  1
+  Li  Li6  1  0.21862132  0.84631273  0.07638316  1
+  Li  Li7  1  0.71862132  0.15368727  0.57638315  1
+  O  O8  1  0.59632340  0.87908007  0.05800493  1
+  O  O9  1  0.09632340  0.12091993  0.55800492  1
+  O  O10  1  0.63558123  0.33338384  0.84335752  1
+  O  O11  1  0.13558123  0.66661616  0.34335752  1
+  O  O12  1  0.56477564  0.83501075  0.59083668  1
+  O  O13  1  0.06477565  0.16498925  0.09083668  1
+  O  O14  1  0.09766480  0.69445797  0.80853921  1
+  O  O15  1  0.59766481  0.30554203  0.30853922  1

@@ -1,0 +1,17 @@
+{
+  "reviewer_comments": 14,
+  "supplementary_tables": 8,
+  "abstract_words": 155,
+  "matching_marked_and_clean_text": true,
+  "highlight_colors": [
+    "cyan",
+    "yellow"
+  ],
+  "complete_model_table_cells": true,
+  "word_pdf_pages": {
+    "Manuscript_Highlighted.pdf": 19,
+    "Manuscript_Clean.pdf": 19,
+    "Response_to_Reviewers_Final.pdf": 6,
+    "Supplementary_Information.pdf": 7
+  }
+}

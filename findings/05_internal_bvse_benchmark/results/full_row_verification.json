@@ -1,0 +1,14 @@
+{
+  "tabpfn_training_rows_confirmed": 4327,
+  "tabpfn_scored_rows": {
+    "validation": 1442,
+    "test": 1442
+  },
+  "tabpfn_test_metrics_recomputed": [
+    "F1",
+    "average_precision"
+  ],
+  "conventional_prediction_rows": 8006,
+  "conventional_models": 8,
+  "failed_calculations_without_reference_label": 795
+}

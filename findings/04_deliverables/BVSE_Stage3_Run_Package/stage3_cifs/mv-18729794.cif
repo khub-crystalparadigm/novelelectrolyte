@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Li2Ni(SeO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.49786446
+_cell_length_b   5.49786504
+_cell_length_c   6.13885294
+_cell_angle_alpha   103.64714274
+_cell_angle_beta   102.15270025
+_cell_angle_gamma   120.09852726
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2Ni(SeO3)2
+_chemical_formula_sum   'Li2 Ni1 Se2 O6'
+_cell_volume   143.57599921
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Se  Se0  1  0.28697931  0.61708652  0.90406580  1
+  Se  Se1  1  0.71302067  0.38291347  0.09593420  1
+  Li  Li2  1  0.23159320  0.24609670  0.47768986  1
+  Li  Li3  1  0.76840683  0.75390331  0.52231015  1
+  Ni  Ni4  1  -0.00000000  -0.00000001  -0.00000002  1
+  O  O5  1  1.05883818  0.71368345  0.77252172  1
+  O  O6  1  -0.05883819  0.28631653  0.22747829  1
+  O  O7  1  0.06083997  0.21726400  0.75158244  1
+  O  O8  1  0.53431843  0.69074252  0.75158242  1
+  O  O9  1  0.93916005  0.78273601  0.24841758  1
+  O  O10  1  0.46568157  0.30925748  0.24841756  1

@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_LiHf2ZnF11
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.57985979
+_cell_length_b   5.57985975
+_cell_length_c   7.80203866
+_cell_angle_alpha   69.20202786
+_cell_angle_beta   69.20202879
+_cell_angle_gamma   73.43511731
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiHf2ZnF11
+_chemical_formula_sum   'Li1 Hf2 Zn1 F11'
+_cell_volume   208.74488700
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  F  F0  1  0.50000000  0.50000000  0.50000000  1
+  F  F1  1  0.32539230  0.67460769  1.00000000  1
+  F  F2  1  0.67460769  0.32539231  0.99999999  1
+  F  F3  1  0.74814225  0.74814225  0.64844543  1
+  F  F4  1  0.25185775  0.25185775  0.35155456  1
+  F  F5  1  0.74727347  0.74727347  0.10473392  1
+  F  F6  1  0.25272653  0.25272652  0.89526609  1
+  F  F7  1  0.19372910  0.78218285  0.30811592  1
+  F  F8  1  0.78218285  0.19372909  0.30811592  1
+  F  F9  1  0.80627090  0.21781715  0.69188408  1
+  F  F10  1  0.21781715  0.80627090  0.69188408  1
+  Hf  Hf11  1  0.50170701  0.50170701  0.23115592  1
+  Hf  Hf12  1  0.49829299  0.49829299  0.76884409  1
+  Li  Li13  1  0.00000000  -0.00000000  0.00000000  1
+  Zn  Zn14  1  -0.00000000  -0.00000000  0.50000000  1

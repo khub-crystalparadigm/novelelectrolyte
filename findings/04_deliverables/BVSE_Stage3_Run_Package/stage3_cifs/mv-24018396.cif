@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_LiPmNiF6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.94930605
+_cell_length_b   4.94930588
+_cell_length_c   9.80299072
+_cell_angle_alpha   89.99999864
+_cell_angle_beta   90.00000371
+_cell_angle_gamma   90.00000088
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiPmNiF6
+_chemical_formula_sum   'Li2 Pm2 Ni2 F12'
+_cell_volume   240.13042885
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.50000000  0.50000000  0.82997001  1
+  Li  Li1  1  0.00000000  -0.00000000  0.32997001  1
+  Ni  Ni2  1  0.50000000  0.50000000  0.49796927  1
+  Ni  Ni3  1  -0.00000001  -0.00000001  -0.00203073  1
+  Pm  Pm4  1  0.50000000  0.50000001  0.16547483  1
+  Pm  Pm5  1  0.00000001  0.00000001  0.66547484  1
+  F  F6  1  0.21136261  0.78863740  0.49230882  1
+  F  F7  1  0.78863739  0.21136261  0.49230882  1
+  F  F8  1  0.71136260  0.71136260  -0.00769117  1
+  F  F9  1  0.28863740  0.28863740  -0.00769117  1
+  F  F10  1  0.20469280  0.79530720  0.84619937  1
+  F  F11  1  0.79530720  0.20469280  0.84619937  1
+  F  F12  1  0.70469280  0.70469280  0.34619937  1
+  F  F13  1  0.29530720  0.29530720  0.34619937  1
+  F  F14  1  0.81855795  0.18144206  0.16283475  1
+  F  F15  1  0.18144205  0.81855794  0.16283475  1
+  F  F16  1  0.31855794  0.31855793  0.66283474  1
+  F  F17  1  0.68144206  0.68144206  0.66283474  1

@@ -1,0 +1,5 @@
+ase==3.26.0
+bvlain==0.25.1
+numpy==2.2.6
+pandas==2.2.3
+pymatgen==2025.10.7

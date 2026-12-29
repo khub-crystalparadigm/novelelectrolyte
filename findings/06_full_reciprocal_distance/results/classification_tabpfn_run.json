@@ -1,0 +1,9 @@
+{
+  "checkpoint_sha256": "cf8c519c01eaf1613ee91239006d57b1c806ff5f23ac1aeb1315ba1015210e49",
+  "training_rows": 4806,
+  "validation_rows": 1600,
+  "test_rows": 1600,
+  "row_subsampling": false,
+  "local_cpu_threads": 6,
+  "estimators": 1
+}

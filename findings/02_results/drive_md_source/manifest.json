@@ -1,0 +1,293 @@
+[
+  {
+    "file": "mv-24017966/msd.csv",
+    "id": "1UpC8U5qne2l6nimTkeoj5oXUZyNgYL69",
+    "bytes": 172527,
+    "sha256": "369edb8330132e7a1f2fe42e6ce8af2baa7cb75625d70969ed93f7ccebdb26ec",
+    "name": "attachment; filename=\"mv-24017966_supercell_2x2x1_MSD_data.csv\""
+  },
+  {
+    "file": "mv-24017972/msd.csv",
+    "id": "1iIytzdcJRFXJKS_vlxODjCbaUa3mBSMW",
+    "bytes": 173079,
+    "sha256": "a17fe17b84a79195f1d0bf0c414ce833b815a1347886586036d9e8cda725705e",
+    "name": "attachment; filename=\"mv-24017972_supercell_2x2x1_MSD_data.csv\""
+  },
+  {
+    "file": "mv-24017957/msd.csv",
+    "id": "1OuqL7IF6zMi--x4TWbm1LLpExz02rCUQ",
+    "bytes": 85923,
+    "sha256": "020af0d49e64b04ebae4df4d6573df6f467985a74c0e4239e67cc021c8b20967",
+    "name": "attachment; filename=\"mv-24017957_supercell_2x2x1_MSD.csv\""
+  },
+  {
+    "file": "mv-24017969/msd.csv",
+    "id": "1ULvlFypFEqXmSAXIwsECgruFZhUvPmPB",
+    "bytes": 174618,
+    "sha256": "f28e1678a3f2b4b4268e8a84b65ac7a4ab8a42871cf0719ce195a3e3c063186b",
+    "name": "attachment; filename=\"mv-24017969_supercell_2x2x1_MSD_data.csv\""
+  },
+  {
+    "file": "mv-24017951/msd.csv",
+    "id": "1gXY4Nj5PnOJRD_IK8RiQfvKk5CQI_wAi",
+    "bytes": 87306,
+    "sha256": "a47f411b2aa207e39b4a957e22ddd0f111281289560c08a0f3759c0353043fd1",
+    "name": "attachment; filename=\"mv-24017951_supercell_2x2x1_MSD.csv\""
+  },
+  {
+    "file": "mv-24017966/fit_window_stability.txt",
+    "id": "1ZNvM3FVU704HpIPp397ubLZ5tqsRiHMj",
+    "bytes": 646,
+    "sha256": "2c1bbdee716688f78b904f19c7f6de1bb8e6e97e534d707e7ae96111c770cc7a",
+    "name": "attachment; filename=\"mv-24017966_supercell_2x2x1_fit_window_stability.txt\""
+  },
+  {
+    "file": "mv-24017966/ionic_conductivity.txt",
+    "id": "1hpjSYURhrG9T1O3U-rd0ZfS9WDy51Ccb",
+    "bytes": 555,
+    "sha256": "fbfc032fc9a473ad6e80c02252ca2abfa737bbcf43bc4b707ea50e5a67105196",
+    "name": "attachment; filename=\"mv-24017966_supercell_2x2x1_ionic_conductivity.txt\""
+  },
+  {
+    "file": "mv-24017951/ionic_conductivity.csv",
+    "id": "1CYEbqNq5C6MYh8U_FPPA0S6at9KTcwn1",
+    "bytes": 290,
+    "sha256": "1de682e0a170efbdedf92edc297c70bc7c19c48ef83cb2c8f2833ee7dd820618",
+    "name": "attachment; filename=\"mv-24017951_supercell_2x2x1_ionic_conductivity.csv\""
+  },
+  {
+    "file": "mv-24017951/MSD_fit_verification.csv",
+    "id": "1PEaZjQ2Va1xp-COH0yL9bqdjKMUgH4CW",
+    "bytes": 886,
+    "sha256": "56af1f9c11c2bb5ea78166741871216ae5e9b0e2f3f850a3b14390ae592fa0ca",
+    "name": "attachment; filename=\"mv-24017951_supercell_2x2x1_MSD_fit_verification.csv\""
+  },
+  {
+    "file": "mv-24017957/ionic_conductivity.csv",
+    "id": "1z6mRu580S_jFPUhvrSTxpJowVW4oJggH",
+    "bytes": 352,
+    "sha256": "168e0d6d241afcbb944952a432357770a04357595f95ebfacc9a275d4797ada6",
+    "name": "attachment; filename=\"mv-24017957_supercell_2x2x1_ionic_conductivity.csv\""
+  },
+  {
+    "file": "mv-31101918/md.log",
+    "id": "1rlPdfXkipnenJ0R1N6fMflnHx33x3Zp4",
+    "bytes": 33139,
+    "sha256": "a92454e67704589d5bf70852ec61bc9c017fed7792806f101ad02eb1eca25c1a",
+    "name": "attachment; filename=\"mv-31101918_supercell_3x2x2_md.log\""
+  },
+  {
+    "file": "mv-24017951/md.log",
+    "id": "1qwUyUuV7BDfHZ3m1GvFRoX9Eyc8uukPJ",
+    "bytes": 33138,
+    "sha256": "1bb8a12e310dfe08287785b0502d4a72d57359df2228aad3709d65efee61a266",
+    "name": "attachment; filename=\"mv-24017951_supercell_2x2x1_md.log\""
+  },
+  {
+    "file": "mv-24017957/md.log",
+    "id": "1Mvjn8MHKCN9VWtbJfePkI4_tmBNra28R",
+    "bytes": 33834,
+    "sha256": "37daaaee57895ba0b272003dec7997ec7f1d06e362333b0ddfd41c11c0966285",
+    "name": "attachment; filename=\"mv-24017957_supercell_2x2x1_md.log\""
+  },
+  {
+    "file": "ionic_conductivity_r2filtered_summary.csv",
+    "id": "1TuWhpVUqYlEuSA0hstHt-riuXEybDs6O",
+    "bytes": 687,
+    "sha256": "77aef05894a0a42570ac2a10dc507948c312fb2eb579c54e6ae0b45c10a3b235",
+    "name": "attachment; filename=\"ionic_conductivity_r2filtered_summary.csv\""
+  },
+  {
+    "file": "ionic_conductivity_stability_summary.csv",
+    "id": "1ZYggVqyvFfLdJQTQLS6mFwwdxzRzfQQi",
+    "bytes": 969,
+    "sha256": "d1b0268fcf2283e5da6025d465b82b3d74a55fea450c617f96145f611e68b029",
+    "name": "attachment; filename=\"ionic_conductivity_stability_summary.csv\""
+  },
+  {
+    "file": "ionic_conductivity_summary_paper_method.csv",
+    "id": "13rj0fbPuKUsQWq9cUz0B8K4PpI2ty-Uz",
+    "bytes": 602,
+    "sha256": "ac1cb2c02da0ed1e1d602154961b17b6f965dcf64a912899f3ca22b8b36c6d0e",
+    "name": "attachment; filename=\"ionic_conductivity_summary_paper_method.csv\""
+  },
+  {
+    "file": "mv-24017966/md.traj",
+    "id": "1tR8WBkp8iBT818TfLscCwGIDKYe53_YA",
+    "bytes": 48184501,
+    "sha256": "516edebea24e94be286f250086a270526922fe478d823feff88719868de49e9d",
+    "name": "attachment; filename=\"mv-24017966_supercell_2x2x1_md.traj\""
+  },
+  {
+    "file": "mv-24017972/final.traj",
+    "id": "17Km3f-7ThPUjsyKWl57MQtlo1Do9BZQd",
+    "bytes": 39292437,
+    "sha256": "9914870866747678ea2a12f33be9c291465377536f04bf007b162b4214a8ce26",
+    "name": "attachment; filename=\"mv-24017972_supercell_2x2x1_final.traj\""
+  },
+  {
+    "file": "mv-24017957/md.traj",
+    "id": "1PZP3PxsVkQ0TBhUAhO3LR8W389TYG0qA",
+    "bytes": 39462903,
+    "sha256": "c8a4663799afe14c122f45cbe072943849f3394a4a7f6f35c79e48a111fdf9b2",
+    "name": "attachment; filename=\"mv-24017957_supercell_2x2x1_md.traj\""
+  },
+  {
+    "file": "mv-31101918/md.traj",
+    "id": "1aUPUNAmvgq--NgmMAI40a5uCWwwgf1rR",
+    "bytes": 55277035,
+    "sha256": "10cb0400305b7b6aad36db652053dc5832830b9738e18ab08894fe600ef475fc",
+    "name": "attachment; filename=\"mv-31101918_supercell_3x2x2_md.traj\""
+  },
+  {
+    "file": "mv-24017969/md.traj",
+    "id": "1F44an6fcaKVKclTZ8fpELxnDLcmPhaK-",
+    "bytes": 52957110,
+    "sha256": "0a39a8c9b49797eb7e28aa4f092abb521a4da7636bb07f79f249e634527d2e1f",
+    "name": "attachment; filename=\"mv-24017969_supercell_2x2x1_md.traj\""
+  },
+  {
+    "file": "mv-24017951/md.traj",
+    "id": "1rxRqcYOFn2YzCh9V15MT-e0064M77z2i",
+    "bytes": 39456900,
+    "sha256": "9418158e3555e003ae848fcf880371e49b6791cdec9d6edfb670fc70be66dca8",
+    "name": "attachment; filename=\"mv-24017951_supercell_2x2x1_md.traj\""
+  },
+  {
+    "file": "mv-24017969/final.traj",
+    "id": "1A8yPdYLtYqDkALtC1x08JpDueWm17TiV",
+    "bytes": 48205430,
+    "sha256": "5a00605240400f215477cdb22dc703bc1f7e82f5986df82b5744acd4b722d1c8",
+    "name": "attachment; filename=\"mv-24017969_supercell_2x2x1_final.traj\""
+  },
+  {
+    "file": "mv-24017966/md_state.json",
+    "id": "11kgIWzyjs4HWRWGY5CoUAHOQh9re7jhz",
+    "bytes": 235,
+    "sha256": "14b065cbed0ac5613cdb58d0caa679072d39b61ef75137ac3a7bb87c4728c039",
+    "fields": [
+      "material",
+      "temperature_K",
+      "timestep_fs",
+      "total_steps",
+      "completed_steps",
+      "trajectory_interval",
+      "chunk_interval",
+      "thermostat_tau_fs"
+    ],
+    "timing_fields": {
+      "total_steps": 600000
+    }
+  },
+  {
+    "file": "mv-24017972/md_state.json",
+    "id": "1kaZ6zXrBZIaM_mZxRwxuilII7D5cSjb4",
+    "bytes": 318,
+    "sha256": "ddd1eca8a80ec302c7a252c79a8c41bd6c5ab87223e087eedf4621ca455acdfe",
+    "fields": [
+      "material",
+      "input_structure",
+      "temperature_K",
+      "timestep_fs",
+      "total_steps",
+      "completed_steps",
+      "trajectory_interval",
+      "chunk_steps",
+      "thermostat_tau_fs",
+      "latest_chunk"
+    ],
+    "timing_fields": {
+      "total_steps": 600000
+    }
+  },
+  {
+    "file": "mv-24017957/md_state.json",
+    "id": "1G43EHxR3zIk-VL1O1GBRwDccHqRRZw3K",
+    "bytes": 585,
+    "sha256": "462128a42fd3682823a68b1014b211649b78fb1cce3f6f2cc71ca4e3635b89b2",
+    "fields": [
+      "material",
+      "cif",
+      "supercell",
+      "atoms",
+      "li_atoms",
+      "temperature_K",
+      "timestep_fs",
+      "total_steps",
+      "trajectory_interval",
+      "checkpoint_interval",
+      "completed_steps",
+      "trajectory_frames",
+      "status",
+      "final_trajectory",
+      "trajectory_chunks"
+    ],
+    "timing_fields": {
+      "total_steps": 600000
+    }
+  },
+  {
+    "file": "mv-24017969/md_state.json",
+    "id": "1Ae2WBDHOqEaC9tRLZNogyeehaZC_98Aq",
+    "bytes": 271,
+    "sha256": "7cdaf4b11b591751f5042e36c5ed278e53e04d2783e1534851e2bb2e59e78d41",
+    "fields": [
+      "material",
+      "temperature_K",
+      "timestep_fs",
+      "total_steps",
+      "completed_steps",
+      "trajectory_interval",
+      "chunk_steps",
+      "thermostat_tau_fs",
+      "latest_chunk"
+    ],
+    "timing_fields": {
+      "total_steps": 600000
+    }
+  },
+  {
+    "file": "mv-24017951/md_state.json",
+    "id": "1PRoHcp4tOL0oATw5Cg9gizVtQw6O2BAw",
+    "bytes": 316,
+    "sha256": "e7b027462e54af3d2b41a414faf0f1d84aa580c92b8e4a2b079b71edde29eea7",
+    "fields": [
+      "material",
+      "supercell",
+      "atoms",
+      "Li_atoms",
+      "temperature_K",
+      "timestep_fs",
+      "total_steps",
+      "trajectory_interval",
+      "checkpoint_interval",
+      "completed_steps",
+      "trajectory_frames",
+      "status"
+    ],
+    "timing_fields": {
+      "total_steps": 600000
+    }
+  },
+  {
+    "file": "mv-31101918/md_state.json",
+    "id": "1saWxRfo_KdI-ZgxUOvPPa4pCGGkaxmrI",
+    "bytes": 298,
+    "sha256": "6203062923d2f6125518dc2479abd551cf41069435b5897c1ab8c64732565a02",
+    "fields": [
+      "material",
+      "cif",
+      "temperature_K",
+      "timestep_fs",
+      "total_steps",
+      "trajectory_interval",
+      "checkpoint_interval",
+      "completed_steps",
+      "trajectory_frames",
+      "status"
+    ],
+    "timing_fields": {
+      "total_steps": 600000
+    }
+  }
+]

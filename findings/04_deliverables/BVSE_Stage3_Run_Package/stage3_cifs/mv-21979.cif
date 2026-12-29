@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Li5Se2BrO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.75267939
+_cell_length_b   5.75597572
+_cell_length_c   16.67834153
+_cell_angle_alpha   123.72762355
+_cell_angle_beta   40.02037106
+_cell_angle_gamma   106.85981790
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li5Se2BrO6
+_chemical_formula_sum   'Li5 Se2 Br1 O6'
+_cell_volume   236.09396957
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.15513074  0.08339284  0.30700914  1
+  Li  Li1  1  0.84492189  0.91654813  0.69306423  1
+  Li  Li2  1  0.27985383  0.61702095  0.00236771  1
+  Li  Li3  1  0.71996368  0.38374551  0.99789179  1
+  Li  Li4  1  0.00053607  0.00014986  -0.00024798  1
+  Se  Se5  1  0.39758705  0.42273379  0.75781913  1
+  Se  Se6  1  0.60245010  0.57708317  0.24219167  1
+  Br  Br7  1  0.49943876  -0.00015274  0.49992130  1
+  O  O8  1  0.25831734  0.35169398  0.25856548  1
+  O  O9  1  0.74186765  0.64804436  0.74140961  1
+  O  O10  1  0.14706527  0.34237539  0.06924941  1
+  O  O11  1  0.85320096  0.65774981  0.93075011  1
+  O  O12  1  0.60620803  0.75102271  0.18133274  1
+  O  O13  1  0.39345862  0.24859225  0.81867566  1

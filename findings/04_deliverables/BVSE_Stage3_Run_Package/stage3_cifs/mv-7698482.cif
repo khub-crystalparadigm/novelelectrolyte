@@ -1,0 +1,54 @@
+# generated using pymatgen
+data_LiTb3Cl10
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   10.06300330
+_cell_length_b   10.16169747
+_cell_length_c   11.17535714
+_cell_angle_alpha   77.11884419
+_cell_angle_beta   63.24144320
+_cell_angle_gamma   60.32076671
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiTb3Cl10
+_chemical_formula_sum   'Li2 Tb6 Cl20'
+_cell_volume   886.52122223
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cl  Cl0  1  0.62602511  0.50946428  0.70941651  1
+  Cl  Cl1  1  0.84490590  0.49053572  0.29058350  1
+  Cl  Cl2  1  0.88548939  0.99053572  0.20941651  1
+  Cl  Cl3  1  0.08544162  0.00946428  0.79058349  1
+  Cl  Cl4  1  0.53198402  0.90669574  0.50738356  1
+  Cl  Cl5  1  0.94606330  0.09330426  0.49261644  1
+  Cl  Cl6  1  0.18867975  0.59330426  1.00738356  1
+  Cl  Cl7  1  0.78936758  0.40669574  -0.00738356  1
+  Cl  Cl8  1  0.18137830  0.18809713  1.00350389  1
+  Cl  Cl9  1  0.37297933  0.81190287  -0.00350389  1
+  Cl  Cl10  1  0.11947544  0.31190286  0.50350389  1
+  Cl  Cl11  1  0.93488221  0.68809713  0.49649611  1
+  Cl  Cl12  1  0.12499936  0.49015721  0.76167394  1
+  Cl  Cl13  1  0.37683051  0.50984279  0.23832606  1
+  Cl  Cl14  1  0.36515658  0.00984278  0.26167393  1
+  Cl  Cl15  1  0.63667330  0.99015722  0.73832607  1
+  Cl  Cl16  1  0.56940375  0.21384974  0.99283012  1
+  Cl  Cl17  1  0.77608360  0.78615026  0.00716989  1
+  Cl  Cl18  1  0.53325351  0.28615024  0.49283012  1
+  Cl  Cl19  1  0.31223385  0.71384977  0.50716988  1
+  Tb  Tb20  1  0.24076362  0.50000002  0.50000000  1
+  Tb  Tb21  1  0.49076363  -0.00000002  0.00000000  1
+  Tb  Tb22  1  0.50436537  0.50512862  0.96606544  1
+  Tb  Tb23  1  -0.02444056  0.49487139  0.03393454  1
+  Tb  Tb24  1  0.75949399  0.99487138  0.46606545  1
+  Tb  Tb25  1  0.22043082  0.00512860  0.53393454  1
+  Li  Li26  1  0.83585834  0.50000000  0.50000000  1
+  Li  Li27  1  0.08585834  -0.00000000  0.00000001  1

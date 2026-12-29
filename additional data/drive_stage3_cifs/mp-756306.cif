@@ -1,0 +1,51 @@
+# generated using pymatgen
+data_Li5Zn4(BO3)4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.09640319
+_cell_length_b   5.10086077
+_cell_length_c   11.58473943
+_cell_angle_alpha   89.11429020
+_cell_angle_beta   89.54667579
+_cell_angle_gamma   60.27578751
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li5Zn4(BO3)4
+_chemical_formula_sum   'Li5 Zn4 B4 O12'
+_cell_volume   261.50045881
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.02644194  0.65945734  0.83800640  1
+  Li  Li1  1  0.02089507  0.63796985  0.47049774  1
+  Li  Li2  1  0.97188950  0.66236137  0.28566811  1
+  Li  Li3  1  0.01866429  0.31478654  0.66773335  1
+  Li  Li4  1  0.01252591  0.33843747  0.07962638  1
+  Zn  Zn5  1  0.65527311  0.01495741  0.64378933  1
+  Zn  Zn6  1  0.67199218  0.31404927  0.88697214  1
+  Zn  Zn7  1  0.32786358  0.99465345  0.37043425  1
+  Zn  Zn8  1  0.33023673  0.69153316  0.09588157  1
+  B  B9  1  0.34215466  0.99163252  0.87109125  1
+  B  B10  1  0.66196743  0.32776210  0.37694755  1
+  B  B11  1  0.34164314  0.67243348  0.63246703  1
+  B  B12  1  0.65948596  0.01170290  0.11597713  1
+  O  O13  1  0.61258582  0.97782914  0.83949537  1
+  O  O14  1  0.37388006  0.58474727  0.36654888  1
+  O  O15  1  0.07076901  0.66097651  0.63768742  1
+  O  O16  1  0.92788769  0.73749264  0.12406196  1
+  O  O17  1  0.32800621  0.94324965  0.60428884  1
+  O  O18  1  0.66587972  0.26985138  0.07763848  1
+  O  O19  1  0.33362004  0.73321212  0.90596683  1
+  O  O20  1  0.69104898  0.03963397  0.38767569  1
+  O  O21  1  0.07647565  0.26796070  0.86815173  1
+  O  O22  1  0.92060017  0.35776862  0.37652115  1
+  O  O23  1  0.61088701  0.41338030  0.65635260  1
+  O  O24  1  0.38852614  0.02426284  0.14511682  1

@@ -1,0 +1,170 @@
+column,status,strongest_earlier_column,earlier_column_also_retained,max_absolute_pearson
+mv_id,Identifier,,,
+Formula,"Identifier, redundant text field or target-derived output",,,
+nsites,Retained,,,0.0
+E_hull-m (eV/atom),Retained,nsites,True,0.02788483431327923
+Final M3GNet energy (eV),Pearson pruning,nsites,True,0.9272947165145005
+Form. Energy E_f (eV/atom),Retained,Final M3GNet energy (eV),False,0.20411796919069275
+Band Gap E_g (eV),Retained,Form. Energy E_f (eV/atom),True,0.5560066982492009
+Bulk Modulus K (GPa),Retained,Form. Energy E_f (eV/atom),True,0.5247170781829751
+Shear Modulus G (GPa),Pearson pruning,Bulk Modulus K (GPa),True,0.9124217122360381
+Metal Prob.,Retained,Band Gap E_g (eV),True,0.03342702813577848
+density,Retained,Bulk Modulus K (GPa),True,0.5089108798909108
+vpa,Retained,Bulk Modulus K (GPa),True,0.618800058593542
+packing fraction,Retained,Shear Modulus G (GPa),False,0.41782596694810176
+spacegroup_num,Retained,vpa,True,0.1545764964622493
+crystal_system,"Identifier, redundant text field or target-derived output",,,
+crystal_system_int,Pearson pruning,spacegroup_num,True,0.962535638180799
+is_centrosymmetric,Retained,crystal_system_int,False,0.2612721504633553
+n_symmetry_ops,Pearson pruning,spacegroup_num,True,0.7589094386991888
+mean absolute deviation in relative bond length,Retained,Shear Modulus G (GPa),False,0.3332490697191808
+max relative bond length,Retained,mean absolute deviation in relative bond length,True,0.5603221457241558
+min relative bond length,Pearson pruning,mean absolute deviation in relative bond length,True,0.7733329647122908
+minimum neighbor distance variation,Retained,Form. Energy E_f (eV/atom),True,0.3353495270486492
+maximum neighbor distance variation,Retained,max relative bond length,True,0.33629211563202993
+range neighbor distance variation,Pearson pruning,maximum neighbor distance variation,True,0.8549728945702987
+mean neighbor distance variation,Pearson pruning,maximum neighbor distance variation,True,0.8912900993444713
+avg_dev neighbor distance variation,Retained,range neighbor distance variation,False,0.7048333555594399
+mean absolute deviation in relative cell size,Pearson pruning,mean absolute deviation in relative bond length,True,0.9355024012628761
+MagpieData minimum Number,Retained,density,True,0.20958357564248292
+MagpieData maximum Number,Retained,density,True,0.6770607821893664
+MagpieData range Number,Pearson pruning,MagpieData maximum Number,True,0.9998901352623137
+MagpieData mean Number,Pearson pruning,vpa,True,0.7552827510719798
+MagpieData avg_dev Number,Pearson pruning,density,True,0.8217397278517828
+MagpieData mode Number,Pearson pruning,vpa,True,0.8163354822377857
+MagpieData minimum MendeleevNumber,Zero variance,,,
+MagpieData maximum MendeleevNumber,Retained,Bulk Modulus K (GPa),True,0.5769339553182428
+MagpieData range MendeleevNumber,Pearson pruning,MagpieData maximum MendeleevNumber,True,1.0
+MagpieData mean MendeleevNumber,Pearson pruning,packing fraction,True,0.7986959596158908
+MagpieData avg_dev MendeleevNumber,Pearson pruning,MagpieData mean MendeleevNumber,False,0.8481051122731246
+MagpieData mode MendeleevNumber,Retained,MagpieData mode Number,False,0.30994666615933947
+MagpieData minimum AtomicWeight,Pearson pruning,MagpieData minimum Number,True,0.9999999999999989
+MagpieData maximum AtomicWeight,Pearson pruning,MagpieData maximum Number,True,0.9992381572842345
+MagpieData range AtomicWeight,Pearson pruning,MagpieData maximum AtomicWeight,False,0.9998579853202815
+MagpieData mean AtomicWeight,Pearson pruning,MagpieData mean Number,False,0.9983534674760366
+MagpieData avg_dev AtomicWeight,Pearson pruning,MagpieData avg_dev Number,False,0.9981894693319655
+MagpieData mode AtomicWeight,Pearson pruning,MagpieData mode Number,False,0.9987056135869042
+MagpieData minimum MeltingT,Pearson pruning,MagpieData mode Number,False,0.786225940710406
+MagpieData maximum MeltingT,Retained,MagpieData maximum MendeleevNumber,True,0.34479982891389466
+MagpieData range MeltingT,Pearson pruning,MagpieData maximum MeltingT,True,0.9962212250322824
+MagpieData mean MeltingT,Pearson pruning,MagpieData maximum MeltingT,True,0.8152610122939618
+MagpieData avg_dev MeltingT,Pearson pruning,MagpieData mean MeltingT,False,0.9214149858876732
+MagpieData mode MeltingT,Pearson pruning,MagpieData minimum MeltingT,False,0.9604506098014163
+MagpieData minimum Column,Zero variance,,,
+MagpieData maximum Column,Pearson pruning,MagpieData maximum MendeleevNumber,True,0.8505744701116654
+MagpieData range Column,Pearson pruning,MagpieData maximum Column,False,0.9999999999999984
+MagpieData mean Column,Pearson pruning,MagpieData mean MendeleevNumber,False,0.8766292614490916
+MagpieData avg_dev Column,Pearson pruning,MagpieData avg_dev MendeleevNumber,False,0.9151114412173618
+MagpieData mode Column,Pearson pruning,MagpieData mode MendeleevNumber,True,0.8020147757323283
+MagpieData minimum Row,Pearson pruning,MagpieData minimum Number,True,1.0
+MagpieData maximum Row,Pearson pruning,MagpieData maximum Number,True,0.9362185692502084
+MagpieData range Row,Pearson pruning,MagpieData maximum Row,False,0.9899933974803107
+MagpieData mean Row,Pearson pruning,MagpieData mean Number,False,0.9508262798562743
+MagpieData avg_dev Row,Pearson pruning,MagpieData avg_dev Number,False,0.9212395578203302
+MagpieData mode Row,Pearson pruning,MagpieData mode Number,False,0.9723083433828684
+MagpieData minimum CovalentRadius,Pearson pruning,MagpieData mode Row,False,0.9306296601430395
+MagpieData maximum CovalentRadius,Retained,MagpieData maximum Row,False,0.6617251451142331
+MagpieData range CovalentRadius,Pearson pruning,MagpieData maximum CovalentRadius,True,0.8424064142062232
+MagpieData mean CovalentRadius,Pearson pruning,MagpieData mean Row,False,0.849109566187681
+MagpieData avg_dev CovalentRadius,Pearson pruning,MagpieData range CovalentRadius,False,0.7718860623631503
+MagpieData mode CovalentRadius,Pearson pruning,MagpieData minimum CovalentRadius,False,0.9545808373061295
+MagpieData minimum Electronegativity,Retained,packing fraction,True,0.663977899995804
+MagpieData maximum Electronegativity,Retained,MagpieData mode CovalentRadius,False,0.7243786432324075
+MagpieData range Electronegativity,Pearson pruning,MagpieData maximum Electronegativity,True,0.9830434916089229
+MagpieData mean Electronegativity,Pearson pruning,MagpieData mean Column,False,0.7723560993124113
+MagpieData avg_dev Electronegativity,Pearson pruning,Form. Energy E_f (eV/atom),True,0.7612150086634824
+MagpieData mode Electronegativity,Pearson pruning,MagpieData maximum Electronegativity,True,0.7932735117129363
+MagpieData minimum NsValence,Retained,MagpieData mode Column,False,0.10684464059407356
+MagpieData maximum NsValence,Zero variance,,,
+MagpieData range NsValence,Pearson pruning,MagpieData minimum NsValence,True,1.0
+MagpieData mean NsValence,Pearson pruning,MagpieData mean Column,False,0.8218985795441226
+MagpieData avg_dev NsValence,Pearson pruning,MagpieData mean NsValence,False,0.9322559084266093
+MagpieData mode NsValence,Pearson pruning,MagpieData mode Column,False,0.9774617907452489
+MagpieData minimum NpValence,Zero variance,,,
+MagpieData maximum NpValence,Pearson pruning,MagpieData maximum Column,False,0.9729030068985726
+MagpieData range NpValence,Pearson pruning,MagpieData maximum NpValence,False,1.0
+MagpieData mean NpValence,Pearson pruning,MagpieData mean Column,False,0.8704209353178318
+MagpieData avg_dev NpValence,Pearson pruning,MagpieData avg_dev Column,False,0.7985090464888933
+MagpieData mode NpValence,Pearson pruning,MagpieData mode Column,False,0.9048942316717654
+MagpieData minimum NdValence,Zero variance,,,
+MagpieData maximum NdValence,Retained,Form. Energy E_f (eV/atom),True,0.4352183971984834
+MagpieData range NdValence,Pearson pruning,MagpieData maximum NdValence,True,1.0
+MagpieData mean NdValence,Retained,MagpieData mode AtomicWeight,False,0.7359402313945334
+MagpieData avg_dev NdValence,Pearson pruning,MagpieData maximum NdValence,True,0.8989735116213334
+MagpieData mode NdValence,Pearson pruning,MagpieData mode AtomicWeight,False,0.9202206147964049
+MagpieData minimum NfValence,Zero variance,,,
+MagpieData maximum NfValence,Pearson pruning,MagpieData range AtomicWeight,False,0.8484064492521648
+MagpieData range NfValence,Pearson pruning,MagpieData maximum NfValence,False,1.0
+MagpieData mean NfValence,Pearson pruning,MagpieData maximum NfValence,False,0.8736667313152361
+MagpieData avg_dev NfValence,Pearson pruning,MagpieData mean NfValence,False,0.9948935486414654
+MagpieData mode NfValence,Zero variance,,,
+MagpieData minimum NValence,Zero variance,,,
+MagpieData maximum NValence,Retained,MagpieData maximum NdValence,True,0.6511699123533699
+MagpieData range NValence,Pearson pruning,MagpieData maximum NValence,True,1.0
+MagpieData mean NValence,Pearson pruning,MagpieData mean NdValence,True,0.859584720153998
+MagpieData avg_dev NValence,Retained,MagpieData maximum NValence,True,0.7311736693519689
+MagpieData mode NValence,Pearson pruning,MagpieData mode NdValence,False,0.9443177433363648
+MagpieData minimum NsUnfilled,Zero variance,,,
+MagpieData maximum NsUnfilled,Zero variance,,,
+MagpieData range NsUnfilled,Zero variance,,,
+MagpieData mean NsUnfilled,Pearson pruning,MagpieData mean NsValence,False,0.9995686382798171
+MagpieData avg_dev NsUnfilled,Pearson pruning,MagpieData avg_dev NsValence,False,0.999865502854545
+MagpieData mode NsUnfilled,Retained,MagpieData mode NsValence,False,0.5751246248380552
+MagpieData minimum NpUnfilled,Zero variance,,,
+MagpieData maximum NpUnfilled,Retained,MagpieData avg_dev Column,False,0.36307534770722544
+MagpieData range NpUnfilled,Pearson pruning,MagpieData maximum NpUnfilled,True,1.0
+MagpieData mean NpUnfilled,Pearson pruning,MagpieData avg_dev NpValence,False,0.7561135823648599
+MagpieData avg_dev NpUnfilled,Retained,MagpieData mean NpValence,False,0.6774499300050825
+MagpieData mode NpUnfilled,Retained,MagpieData mean NpUnfilled,False,0.6556720047678001
+MagpieData minimum NdUnfilled,Zero variance,,,
+MagpieData maximum NdUnfilled,Retained,MagpieData range MeltingT,False,0.44989797234890927
+MagpieData range NdUnfilled,Pearson pruning,MagpieData maximum NdUnfilled,True,1.0
+MagpieData mean NdUnfilled,Pearson pruning,MagpieData maximum NdUnfilled,True,0.9193426476908999
+MagpieData avg_dev NdUnfilled,Pearson pruning,MagpieData mean NdUnfilled,False,0.9972168107871967
+MagpieData mode NdUnfilled,Zero variance,,,
+MagpieData minimum NfUnfilled,Zero variance,,,
+MagpieData maximum NfUnfilled,Retained,MagpieData maximum Row,False,0.5302948781093074
+MagpieData range NfUnfilled,Pearson pruning,MagpieData maximum NfUnfilled,True,1.0
+MagpieData mean NfUnfilled,Pearson pruning,MagpieData maximum NfUnfilled,True,0.8817363917508606
+MagpieData avg_dev NfUnfilled,Pearson pruning,MagpieData mean NfUnfilled,False,0.996289138776885
+MagpieData mode NfUnfilled,Zero variance,,,
+MagpieData minimum NUnfilled,Retained,MagpieData mean NpUnfilled,False,0.1916137714096341
+MagpieData maximum NUnfilled,Retained,MagpieData maximum NfUnfilled,True,0.6490559400688424
+MagpieData range NUnfilled,Pearson pruning,MagpieData maximum NUnfilled,True,0.9924081342102452
+MagpieData mean NUnfilled,Retained,MagpieData maximum NUnfilled,True,0.7242029555837858
+MagpieData avg_dev NUnfilled,Pearson pruning,MagpieData maximum NUnfilled,True,0.861805275176513
+MagpieData mode NUnfilled,Pearson pruning,MagpieData mode NpUnfilled,True,0.964827718098406
+MagpieData minimum GSvolume_pa,Pearson pruning,MagpieData minimum CovalentRadius,False,0.8717863705433677
+MagpieData maximum GSvolume_pa,Pearson pruning,MagpieData minimum Electronegativity,True,0.935075490365053
+MagpieData range GSvolume_pa,Pearson pruning,MagpieData maximum GSvolume_pa,False,0.9924200951160118
+MagpieData mean GSvolume_pa,Pearson pruning,MagpieData mean CovalentRadius,False,0.8885059080699308
+MagpieData avg_dev GSvolume_pa,Pearson pruning,MagpieData range GSvolume_pa,False,0.8922147594990217
+MagpieData mode GSvolume_pa,Pearson pruning,MagpieData mode Row,False,0.9608502050485527
+MagpieData minimum GSbandgap,Zero variance,,,
+MagpieData maximum GSbandgap,Retained,MagpieData minimum AtomicWeight,False,0.6027581744086886
+MagpieData range GSbandgap,Pearson pruning,MagpieData maximum GSbandgap,True,1.0
+MagpieData mean GSbandgap,Pearson pruning,MagpieData mode NpUnfilled,True,0.7593136720010913
+MagpieData avg_dev GSbandgap,Pearson pruning,MagpieData maximum GSbandgap,True,0.9245319892172068
+MagpieData mode GSbandgap,Pearson pruning,MagpieData mean GSbandgap,False,0.8639819159223442
+MagpieData minimum GSmagmom,Zero variance,,,
+MagpieData maximum GSmagmom,Retained,MagpieData maximum CovalentRadius,True,0.16756134923019858
+MagpieData range GSmagmom,Pearson pruning,MagpieData maximum GSmagmom,True,1.0
+MagpieData mean GSmagmom,Pearson pruning,MagpieData maximum GSmagmom,True,0.9412416431293948
+MagpieData avg_dev GSmagmom,Pearson pruning,MagpieData mean GSmagmom,False,0.999136132048076
+MagpieData mode GSmagmom,Zero variance,,,
+MagpieData minimum SpaceGroupNumber,Pearson pruning,MagpieData mode GSvolume_pa,False,0.8574547139716097
+MagpieData maximum SpaceGroupNumber,Zero variance,,,
+MagpieData range SpaceGroupNumber,Pearson pruning,MagpieData minimum SpaceGroupNumber,False,1.0000000000000007
+MagpieData mean SpaceGroupNumber,Pearson pruning,MagpieData mean Electronegativity,False,0.8166946522596792
+MagpieData avg_dev SpaceGroupNumber,Retained,MagpieData avg_dev Electronegativity,False,0.6546276935210333
+MagpieData mode SpaceGroupNumber,Pearson pruning,MagpieData range SpaceGroupNumber,False,0.8489045188637244
+minimum CN_VoronoiNN,Retained,min relative bond length,False,0.7260806687434272
+maximum CN_VoronoiNN,Retained,mean absolute deviation in relative cell size,False,0.40958265106917724
+range CN_VoronoiNN,Pearson pruning,maximum CN_VoronoiNN,True,0.8911177300773159
+mean CN_VoronoiNN,Retained,maximum CN_VoronoiNN,True,0.7239799257680576
+avg_dev CN_VoronoiNN,Pearson pruning,range CN_VoronoiNN,False,0.7565868339192261
+estimated_barrier,"Identifier, redundant text field or target-derived output",,,
+min_distance,"Identifier, redundant text field or target-derived output",,,
+sigma_800K,"Identifier, redundant text field or target-derived output",,,
+sigma_1200K,"Identifier, redundant text field or target-derived output",,,
+ratio,"Identifier, redundant text field or target-derived output",,,

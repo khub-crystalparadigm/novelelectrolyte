@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Li2Ca2SnO5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.19500211
+_cell_length_b   5.66053921
+_cell_length_c   6.98305625
+_cell_angle_alpha   77.72961649
+_cell_angle_beta   76.77543337
+_cell_angle_gamma   73.60742213
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2Ca2SnO5
+_chemical_formula_sum   'Li2 Ca2 Sn1 O5'
+_cell_volume   116.45522921
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.83817373  0.59056727  0.73308530  1
+  Ca  Ca1  1  0.16182629  0.40943273  0.26691469  1
+  Li  Li2  1  0.38176610  0.85385969  0.38260812  1
+  Li  Li3  1  0.61823391  0.14614030  0.61739188  1
+  O  O4  1  0.82213571  1.06561904  0.29010952  1
+  O  O5  1  0.17786430  -0.06561905  0.70989047  1
+  O  O6  1  0.60007491  0.73064517  0.06920503  1
+  O  O7  1  0.39992509  0.26935485  0.93079498  1
+  O  O8  1  0.49999999  0.50000001  0.50000000  1
+  Sn  Sn9  1  -0.00000002  -0.00000002  0.00000000  1

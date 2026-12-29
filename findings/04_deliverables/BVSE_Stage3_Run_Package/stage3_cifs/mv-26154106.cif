@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_NaLi(SbO2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   13.47737241
+_cell_length_b   13.47737145
+_cell_length_c   7.32949886
+_cell_angle_alpha   97.60188610
+_cell_angle_beta   97.60189010
+_cell_angle_gamma   156.79068792
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaLi(SbO2)2
+_chemical_formula_sum   'Na2 Li2 Sb4 O8'
+_cell_volume   395.24702623
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.02214611  -0.02214611  0.00000005  1
+  Li  Li1  1  0.76860649  0.23139351  0.50000003  1
+  Sb  Sb2  1  0.47037665  0.52962333  0.49999999  1
+  Sb  Sb3  1  0.03873024  0.96126977  0.50000001  1
+  Sb  Sb4  1  0.21682784  0.78317218  0.00000002  1
+  Sb  Sb5  1  0.78520584  0.21479418  0.00000003  1
+  Na  Na6  1  0.46353009  0.53646988  -0.00000001  1
+  Na  Na7  1  0.21000260  0.78999737  0.49999999  1
+  O  O8  1  0.99413111  1.00517626  0.27740019  1
+  O  O9  1  -0.00517627  0.00586889  0.72259977  1
+  O  O10  1  0.53065799  0.50021443  0.73032540  1
+  O  O11  1  0.49978560  0.46934205  0.26967461  1
+  O  O12  1  0.27687321  0.75363697  0.23046227  1
+  O  O13  1  0.24636305  0.72312681  0.76953772  1
+  O  O14  1  0.74090208  0.25896262  0.77739763  1
+  O  O15  1  0.74103733  0.25909790  0.22260230  1

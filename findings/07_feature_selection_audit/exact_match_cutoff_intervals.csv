@@ -1,0 +1,5 @@
+row_subset,min_cutoff_inclusive,max_cutoff_exclusive,exact_archived_list_possible_at_any_cutoff
+"All 8,006 rows",0.7359402313945334,0.7552827510719798,True
+Historical 70% training reconstruction,0.7382626558128703,0.746245547208784,True
+Historical 60% training reconstruction,0.7326118015623888,0.7409070563634977,True
+New composition-grouped training,,0.7553806238493586,False

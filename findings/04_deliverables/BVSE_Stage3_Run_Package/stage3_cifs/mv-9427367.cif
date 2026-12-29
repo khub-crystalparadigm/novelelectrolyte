@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Cs2Li2SiO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.92872288
+_cell_length_b   6.62619723
+_cell_length_c   10.88248740
+_cell_angle_alpha   103.11688061
+_cell_angle_beta   97.02219726
+_cell_angle_gamma   110.01452601
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2Li2SiO4
+_chemical_formula_sum   'Cs4 Li4 Si2 O8'
+_cell_volume   317.37356613
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.26056168  0.01056168  0.02112337  1
+  Li  Li1  1  0.73943833  0.98943832  0.97887665  1
+  Li  Li2  1  0.38292642  0.13292642  0.26585284  1
+  Li  Li3  1  0.61707358  0.86707358  0.73414716  1
+  Si  Si4  1  0.13504464  0.88504465  0.77008931  1
+  Si  Si5  1  0.86495539  0.11495538  0.22991072  1
+  Cs  Cs6  1  0.95580411  0.70580411  0.41160823  1
+  Cs  Cs7  1  0.04419588  0.29419588  0.58839177  1
+  Cs  Cs8  1  0.68505524  0.43505524  0.87011046  1
+  Cs  Cs9  1  0.31494477  0.56494476  0.12988953  1
+  O  O10  1  0.33883718  0.80301232  0.86811602  1
+  O  O11  1  0.02927885  0.06510371  0.86811603  1
+  O  O12  1  0.66116281  0.19698769  0.13188396  1
+  O  O13  1  0.97072116  0.93489628  0.13188396  1
+  O  O14  1  0.35049133  0.00059966  0.67975765  1
+  O  O15  1  0.82926636  0.67915802  0.67975768  1
+  O  O16  1  0.64950870  0.99940037  0.32024234  1
+  O  O17  1  0.17073361  0.32084195  0.32024232  1

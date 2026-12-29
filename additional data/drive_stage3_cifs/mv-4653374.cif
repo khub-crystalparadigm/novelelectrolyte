@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Li3TmMgF8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.62543799
+_cell_length_b   5.38348341
+_cell_length_c   8.72515595
+_cell_angle_alpha   89.99999604
+_cell_angle_beta   90.00000565
+_cell_angle_gamma   90.00000124
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li3TmMgF8
+_chemical_formula_sum   'Li6 Tm2 Mg2 F16'
+_cell_volume   311.20829948
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.49999999  0.23677432  0.47543736  1
+  Li  Li1  1  0.00000001  0.76322567  -0.02456265  1
+  Li  Li2  1  0.24210804  0.68574297  0.43307589  1
+  Li  Li3  1  0.75789193  0.68574298  0.43307588  1
+  Li  Li4  1  0.25789195  0.31425703  0.93307589  1
+  Li  Li5  1  0.74210807  0.31425703  0.93307589  1
+  Mg  Mg6  1  0.00000000  0.10955047  0.65608795  1
+  Mg  Mg7  1  0.49999999  0.89044954  0.15608792  1
+  Tm  Tm8  1  0.50000000  0.78379231  0.77626611  1
+  Tm  Tm9  1  -0.00000000  0.21620769  0.27626611  1
+  F  F10  1  0.00000001  0.12515710  0.01688711  1
+  F  F11  1  0.49999999  0.87484290  0.51688712  1
+  F  F12  1  0.20480549  0.62635442  0.84107382  1
+  F  F13  1  0.79519449  0.62635445  0.84107385  1
+  F  F14  1  0.29519450  0.37364558  0.34107382  1
+  F  F15  1  0.70480551  0.37364555  0.34107384  1
+  F  F16  1  0.50000001  0.45357684  0.64530766  1
+  F  F17  1  -0.00000002  0.54642315  0.14530765  1
+  F  F18  1  0.49999998  0.61536594  0.02237717  1
+  F  F19  1  0.00000002  0.38463407  0.52237718  1
+  F  F20  1  0.24794773  0.92054329  0.25266366  1
+  F  F21  1  0.75205226  0.92054328  0.25266366  1
+  F  F22  1  0.25205226  0.07945670  0.75266366  1
+  F  F23  1  0.74794775  0.07945672  0.75266364  1
+  F  F24  1  0.50000001  0.11037557  0.98520992  1
+  F  F25  1  -0.00000001  0.88962443  0.48520990  1

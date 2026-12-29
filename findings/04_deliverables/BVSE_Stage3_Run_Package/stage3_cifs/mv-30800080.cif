@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_LiIOF4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.76920453
+_cell_length_b   5.18832784
+_cell_length_c   6.56072897
+_cell_angle_alpha   125.11093880
+_cell_angle_beta   90.00000527
+_cell_angle_gamma   117.36187984
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiIOF4
+_chemical_formula_sum   'Li1 I1 O1 F4'
+_cell_volume   109.85856840
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  F  F0  1  0.66510772  0.20108686  0.30075804  1
+  F  F1  1  0.46402092  0.79891315  0.69924198  1
+  F  F2  1  0.26323380  0.46119434  0.14475408  1
+  F  F3  1  0.80203948  0.53880565  0.85524593  1
+  I  I4  1  0.55750298  -0.00000001  0.50000000  1
+  O  O5  1  0.92482610  0.00000000  0.49999997  1
+  Li  Li6  1  0.82256904  0.00000001  0.00000002  1

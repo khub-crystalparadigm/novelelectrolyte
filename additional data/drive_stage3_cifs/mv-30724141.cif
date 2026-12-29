@@ -1,0 +1,47 @@
+# generated using pymatgen
+data_LiGaSiO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.98813122
+_cell_length_b   4.98813172
+_cell_length_c   12.28021671
+_cell_angle_alpha   90.00000906
+_cell_angle_beta   89.99998929
+_cell_angle_gamma   119.99999738
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiGaSiO4
+_chemical_formula_sum   'Li3 Ga3 Si3 O12'
+_cell_volume   264.61378030
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.87445878  0.30922576  0.41410087  1
+  Li  Li1  1  0.43476699  0.12554122  0.74743420  1
+  Li  Li2  1  0.69077424  0.56523301  0.08076754  1
+  Ga  Ga3  1  0.77294912  0.76983424  0.58572311  1
+  Ga  Ga4  1  0.99688512  0.22705087  0.91905644  1
+  Ga  Ga5  1  0.23016574  0.00311489  0.25238977  1
+  Si  Si6  1  0.56908082  0.65712773  0.33372223  1
+  Si  Si7  1  0.08804692  0.43091919  0.66705556  1
+  Si  Si8  1  0.34287227  0.91195309  1.00038891  1
+  O  O9  1  0.50722015  0.95084452  0.33953010  1
+  O  O10  1  0.44362437  0.49277986  0.67286344  1
+  O  O11  1  0.04915549  0.55637562  1.00619676  1
+  O  O12  1  0.81633491  0.69984898  0.23604980  1
+  O  O13  1  0.88351408  0.18366510  0.56938314  1
+  O  O14  1  0.30015102  0.11648592  0.90271648  1
+  O  O15  1  0.23204750  0.34525861  0.31326961  1
+  O  O16  1  0.11321112  0.76795252  0.64660295  1
+  O  O17  1  0.65474140  0.88678889  0.97993628  1
+  O  O18  1  0.73283074  0.62574725  0.44494760  1
+  O  O19  1  0.89291651  0.26716927  0.77828094  1
+  O  O20  1  0.37425274  0.10708348  0.11161427  1

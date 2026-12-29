@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_CsLi(AlS2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.08032283
+_cell_length_b   6.08032140
+_cell_length_c   13.93799946
+_cell_angle_alpha   72.56479414
+_cell_angle_beta   72.56477697
+_cell_angle_gamma   103.75422205
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsLi(AlS2)2
+_chemical_formula_sum   'Cs2 Li2 Al4 S8'
+_cell_volume   437.61280954
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.07480164  0.92519837  0.24999999  1
+  Li  Li1  1  0.92519836  0.07480163  0.75000000  1
+  Cs  Cs2  1  0.59664636  0.40335362  0.25000000  1
+  Cs  Cs3  1  0.40335364  0.59664637  0.75000000  1
+  S  S4  1  0.06751286  0.51374214  0.37187918  1
+  S  S5  1  0.48625785  0.93248715  0.12812082  1
+  S  S6  1  0.93248713  0.48625787  0.62812083  1
+  S  S7  1  0.51374214  0.06751287  0.87187917  1
+  S  S8  1  0.19407046  0.35747275  0.07713291  1
+  S  S9  1  0.64252725  0.80592956  0.42286709  1
+  S  S10  1  0.80592955  0.64252722  0.92286709  1
+  S  S11  1  0.35747275  0.19407044  0.57713291  1
+  Al  Al12  1  0.26161639  0.51638463  0.48862596  1
+  Al  Al13  1  0.48361535  0.73838359  1.01137403  1
+  Al  Al14  1  0.73838360  0.48361536  0.51137403  1
+  Al  Al15  1  0.51638465  0.26161641  -0.01137402  1

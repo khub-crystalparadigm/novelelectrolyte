@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_LiHo2Cl7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.89247006
+_cell_length_b   9.81770435
+_cell_length_c   9.81770483
+_cell_angle_alpha   90.51684852
+_cell_angle_beta   107.07348335
+_cell_angle_gamma   72.92652013
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiHo2Cl7
+_chemical_formula_sum   'Li2 Ho4 Cl14'
+_cell_volume   604.91107216
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ho  Ho0  1  0.12954037  0.31430620  0.92181652  1
+  Ho  Ho1  1  0.37045963  0.92181654  0.31430620  1
+  Ho  Ho2  1  0.87045964  0.68569381  0.07818348  1
+  Ho  Ho3  1  0.62954036  0.07818348  0.68569379  1
+  Li  Li4  1  0.25000000  0.53792736  0.53792737  1
+  Li  Li5  1  0.75000000  0.46207264  0.46207264  1
+  Cl  Cl6  1  0.24319633  0.52646328  0.05700847  1
+  Cl  Cl7  1  0.25680366  0.05700847  0.52646329  1
+  Cl  Cl8  1  0.75680366  0.47353671  0.94299153  1
+  Cl  Cl9  1  0.74319634  0.94299153  0.47353672  1
+  Cl  Cl10  1  0.01787747  0.09125944  0.81391565  1
+  Cl  Cl11  1  0.48212252  0.81391565  0.09125943  1
+  Cl  Cl12  1  0.98212253  0.90874056  0.18608435  1
+  Cl  Cl13  1  0.51787747  0.18608435  0.90874056  1
+  Cl  Cl14  1  0.03770224  0.45069768  0.67022694  1
+  Cl  Cl15  1  0.46229775  0.67022694  0.45069767  1
+  Cl  Cl16  1  0.96229776  0.54930233  0.32977306  1
+  Cl  Cl17  1  0.53770224  0.32977307  0.54930233  1
+  Cl  Cl18  1  0.25000000  0.17954124  0.17954125  1
+  Cl  Cl19  1  0.75000000  0.82045874  0.82045875  1

@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Li3FeF6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.14300202
+_cell_length_b   5.14300203
+_cell_length_c   9.61336874
+_cell_angle_alpha   90.00000434
+_cell_angle_beta   90.00000370
+_cell_angle_gamma   119.99998551
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li3FeF6
+_chemical_formula_sum   'Li6 Fe2 F12'
+_cell_volume   220.21134340
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.33333302  0.66666698  0.94554035  1
+  Li  Li1  1  -0.00000001  0.00000001  0.25000000  1
+  Li  Li2  1  0.00000001  -0.00000001  0.75000000  1
+  Li  Li3  1  0.33333302  0.66666698  0.55445964  1
+  Li  Li4  1  0.66666698  0.33333302  0.05445964  1
+  Li  Li5  1  0.66666698  0.33333302  0.44554036  1
+  Fe  Fe6  1  0.33333309  0.66666692  0.25000000  1
+  Fe  Fe7  1  0.66666692  0.33333308  0.75000000  1
+  F  F8  1  0.02770724  0.67254446  0.36842587  1
+  F  F9  1  0.32745554  0.97229276  0.13157413  1
+  F  F10  1  0.02770726  0.35516281  0.13157414  1
+  F  F11  1  0.32745554  0.35516283  0.36842584  1
+  F  F12  1  0.64483719  0.97229273  0.36842585  1
+  F  F13  1  0.35516283  0.32745554  0.86842585  1
+  F  F14  1  0.64483717  0.67254446  0.13157415  1
+  F  F15  1  0.35516280  0.02770726  0.63157414  1
+  F  F16  1  0.67254446  0.64483717  0.63157415  1
+  F  F17  1  0.97229274  0.64483719  0.86842586  1
+  F  F18  1  0.67254446  0.02770724  0.86842587  1
+  F  F19  1  0.97229276  0.32745554  0.63157413  1

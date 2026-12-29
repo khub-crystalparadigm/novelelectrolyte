@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_LiCaGaF6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.12562834
+_cell_length_b   5.12562829
+_cell_length_c   10.15588162
+_cell_angle_alpha   89.99999956
+_cell_angle_beta   90.00000053
+_cell_angle_gamma   119.99999900
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiCaGaF6
+_chemical_formula_sum   'Li2 Ca2 Ga2 F12'
+_cell_volume   231.06942665
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.33333333  0.66666667  0.25000000  1
+  Li  Li1  1  0.66666667  0.33333333  0.75000000  1
+  Ca  Ca2  1  0.00000000  0.00000000  0.50000000  1
+  Ca  Ca3  1  -0.00000000  0.00000000  -0.00000000  1
+  Ga  Ga4  1  0.66666667  0.33333333  0.25000000  1
+  Ga  Ga5  1  0.33333334  0.66666667  0.75000000  1
+  F  F6  1  0.36607725  0.34875749  0.35738484  1
+  F  F7  1  0.65124251  0.01731976  0.35738484  1
+  F  F8  1  0.98268024  0.63392275  0.35738484  1
+  F  F9  1  0.34875749  0.36607725  0.64261516  1
+  F  F10  1  0.01731976  0.65124251  0.64261516  1
+  F  F11  1  0.63392275  0.98268024  0.64261516  1
+  F  F12  1  0.63392275  0.65124251  0.85738485  1
+  F  F13  1  0.34875749  0.98268024  0.85738484  1
+  F  F14  1  0.01731976  0.36607725  0.85738485  1
+  F  F15  1  0.65124251  0.63392275  0.14261516  1
+  F  F16  1  0.98268024  0.34875749  0.14261516  1
+  F  F17  1  0.36607725  0.01731976  0.14261516  1

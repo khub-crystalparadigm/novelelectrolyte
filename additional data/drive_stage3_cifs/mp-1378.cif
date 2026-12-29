@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_LiC
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.04773562
+_cell_length_b   4.04773567
+_cell_length_c   4.04773566
+_cell_angle_alpha   126.91071646
+_cell_angle_beta   107.86073920
+_cell_angle_gamma   95.32043531
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiC
+_chemical_formula_sum   'Li2 C2'
+_cell_volume   47.01109586
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.73857346  0.23857347  0.50000000  1
+  Li  Li1  1  0.26142653  0.76142653  0.50000000  1
+  C  C2  1  0.86772033  -0.00000000  0.86772034  1
+  C  C3  1  0.13227967  0.00000000  0.13227967  1

@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Li2WF6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.98290205
+_cell_length_b   5.94051010
+_cell_length_c   6.74059164
+_cell_angle_alpha   129.10008253
+_cell_angle_beta   126.59556969
+_cell_angle_gamma   59.06198847
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2WF6
+_chemical_formula_sum   'Li2 W1 F6'
+_cell_volume   121.22442129
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  F  F0  1  0.46741053  0.74980609  -0.00000000  1
+  F  F1  1  0.53258944  0.25019393  1.00000000  1
+  F  F2  1  0.17979388  0.92723489  0.31826070  1
+  F  F3  1  0.86153316  0.60897420  0.68173930  1
+  F  F4  1  0.82020614  0.07276511  0.68173931  1
+  F  F5  1  0.13846683  0.39102579  0.31826068  1
+  Li  Li6  1  0.32935419  0.32935417  0.65870836  1
+  Li  Li7  1  0.67064583  0.67064583  0.34129164  1
+  W  W8  1  -0.00000000  -0.00000000  0.00000001  1

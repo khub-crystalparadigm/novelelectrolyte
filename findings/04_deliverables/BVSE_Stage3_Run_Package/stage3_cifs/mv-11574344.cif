@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Li2Mn3(ClF3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.36597940
+_cell_length_b   11.18984752
+_cell_length_c   7.52984834
+_cell_angle_alpha   89.99999738
+_cell_angle_beta   132.83127636
+_cell_angle_gamma   90.00000543
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2Mn3(ClF3)2
+_chemical_formula_sum   'Li4 Mn6 Cl4 F12'
+_cell_volume   393.36179166
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.75928845  0.44829100  0.86186623  1
+  Li  Li1  1  0.24071154  0.94829100  0.63813377  1
+  Li  Li2  1  0.24071154  0.55170901  0.13813376  1
+  Li  Li3  1  0.75928846  0.05170901  0.36186624  1
+  Mn  Mn4  1  -0.00000000  0.50000000  0.49999999  1
+  Mn  Mn5  1  0.00000002  -0.00000000  -0.00000001  1
+  Mn  Mn6  1  0.17659251  0.24320785  0.40363257  1
+  Mn  Mn7  1  0.82340749  0.74320783  0.09636743  1
+  Mn  Mn8  1  0.82340749  0.75679215  0.59636744  1
+  Mn  Mn9  1  0.17659251  0.25679216  0.90363256  1
+  Cl  Cl10  1  0.67941305  0.33506431  0.18609038  1
+  Cl  Cl11  1  0.32058695  0.83506431  0.31390961  1
+  Cl  Cl12  1  0.32058694  0.66493569  0.81390961  1
+  Cl  Cl13  1  0.67941306  0.16493569  0.68609039  1
+  F  F14  1  0.36646969  0.40551615  0.61558883  1
+  F  F15  1  0.63353030  0.90551616  0.88441116  1
+  F  F16  1  0.63353031  0.59448384  0.38441117  1
+  F  F17  1  0.36646969  0.09448384  0.11558883  1
+  F  F18  1  0.00919206  0.43345889  0.77312074  1
+  F  F19  1  0.99080795  0.93345889  0.72687929  1
+  F  F20  1  0.99080794  0.56654111  0.22687927  1
+  F  F21  1  0.00919206  0.06654111  0.27312072  1
+  F  F22  1  0.11815920  0.34214333  0.13113057  1
+  F  F23  1  0.88184080  0.84214333  0.36886942  1
+  F  F24  1  0.88184080  0.65785666  0.86886943  1
+  F  F25  1  0.11815920  0.15785667  0.63113059  1

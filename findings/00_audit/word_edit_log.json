@@ -1,0 +1,1247 @@
+{
+  "abstract_words_old_new": [
+    239,
+    152
+  ],
+  "changes": [
+    {
+      "location": "Title",
+      "old": "Multistage BVSE–Machine Learning Screening and Molecular Dynamics Validation for Solid-State Electrolyte Discovery",
+      "new": "Multistage Screening and Molecular Dynamics Assessment of Lithium Solid-State Electrolytes",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "Abstract",
+      "old": "Screening large materials databases for lithium-ion solid-state electrolytes requires computationally efficient estimates of ion transport. We combined bond valence site energy (BVSE) calculations, machine-learning classification, and targeted molecular dynamics (MD) simulations to prioritize candidates and assess their predicted transport properties. Of 895,068 Matterverse entries, 8,006 lithium-containing compounds passed filters for phase stability, mechanical compatibility, and electronic insulation. BVSE calculations identified 572 compounds with lithium migration barriers below 0.40 eV. Subsequent chemical and electrochemical filtering retained 346 candidates. To examine which material properties were associated with the BVSE-derived transport classes, we evaluated five classifiers using class weighting, decision-threshold tuning, and SMOTE-NC oversampling. TabPFN, trained on 44 compositional and structural descriptors, achieved a test F1 score of 0.9143 after threshold tuning. Density, electronic band gap, and structural packing descriptors were among its most important predictors. We then performed CHGNet-based MD simulations at 300 K for the 15 shortlisted candidates with the lowest BVSE barriers. For six candidates, linear fits to the lithium mean-squared displacement met the adopted criterion of R² ≥ 0.98. Nernst–Einstein conductivities estimated from the corresponding self-diffusion coefficients exceeded the BVSE-based conductivity estimates by 0.6–2.6 orders of magnitude. The other nine simulations yielded inconclusive diffusion estimates. Candidate mv-24017966 had an estimated conductivity of 1.3 × 10⁻² S cm⁻¹ at 300 K, making it a priority for independent validation. These results demonstrate the value of BVSE screening for candidate selection while highlighting uncertainty in the magnitude of the predicted conductivity.",
+      "new": "We assessed a multistage screening workflow for lithium solid-state electrolytes. The supplied initial database export contains 896,068 unique material entries. The available records contain 8,006 structures after stability, mechanical, and band gap filters. A distance-based selection retained 572 structures, and subsequent filters retained 346. The recorded screening quantity is the reciprocal of an interatomic distance. A 0.20 Å BVlain run computed barriers for 7,211 of 8,006 records; 795 failed for unsupported BVSE parameters or unavailable charge assignments, so complete energy-based labels are unavailable. Charge-informed graph neural network molecular dynamics (CHGNet MD) at 300 K was reported for 15 shortlisted bromide structures. Six lithium mean-squared displacement fits met the adopted linearity threshold of R² ≥ 0.98. LiCaTbBr₆ gave the highest predicted Nernst–Einstein conductivity, 13.2 mS cm⁻¹, among those trajectories. The fit windows varied by structure, and the available summaries establish fit linearity only. The conductivities are single-trajectory estimates; between-run uncertainty is not measured.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv; MD results/md_results.csv and 02_results/candidate_transport_checks.csv; initial_material_database_export.csv"
+    },
+    {
+      "location": "§1",
+      "old": "Rapid transition of vehicles towards electric energy leads to huge demand for energy storage systems that are safer as well as having high energy density [1][2][3]. Solid state batteries (SSBs) which use solid electrolyte instead of traditional liquid electrolyte batteries have emerged as the promising candidates due to their enhanced safety, broader electrochemical window and high energy density [4][5]. Thus, acting as the promising candidates in large scale energy storage applications with a good battery performance. On the other hand, solid state batteries also deal with the thermal runaway, lithium plating and dendrite formation of Li-ion batteries which render the efficiency of the battery [6]. Till date vast investigations have been focused on utilization of artificial intelligence tools to discover novel materials, which is a prerequisite towards the development of SSBs [7]. Despite these advantages of SSBs, one of the major concerns remains finding the high-performance solid-state electrolyte. Already studied compounds such as  (LGPS Lithium Germanium Phosphorus Sulfide), and  (LLZO Lithium Lanthanum Zirconates) are experimentally identified which is a time taking process and expensive [8][9][10].",
+      "new": "Solid-state batteries replace liquid electrolytes with solid electrolytes and are being investigated for safer, higher-energy storage [1,2,3,4,5]. Challenges include lithium plating and dendrite formation [6], which motivate materials discovery and the use of computational screening [7]. Established examples of lithium solid electrolytes include Li₁₀GeP₂S₁₂ (LGPS) and Li₇La₃Zr₂O₁₂ (LLZO) [8,9,10].",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "References 1–10, including Kamaya et al."
+    },
+    {
+      "location": "§1",
+      "old": "Machine learning classification introduces an additional challenge because potentially fast ionic conductors represent only a small fraction of a broad materials dataset. Models trained on such imbalanced data may preferentially identify the majority class and overlook promising minority class candidates. Comparing imbalance handling strategies is consequently necessary to assess their effect on candidate identification. Feature interpretation is also valuable for examining associations between structural and compositional descriptors and BVSE derived transport classes. Because the classification labels are derived from BVSE estimates, these associations describe the screening model and require independent evidence before they can be interpreted as relationships governing experimental conductivity.",
+      "new": "Class imbalance can make it harder to identify structures in the minority class. Comparing class weighting, oversampling and threshold tuning helps assess performance for that class. Feature rankings describe associations with the target labels. Claims about experimental transport require independent evidence.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "§1",
+      "old": "This study develops a hierarchical framework integrating materials screening, BVSE analysis, machine learning classification, and targeted MD simulations. Starting from a Matterverse derived corpus exceeding 8,95,000 materials [15], the workflow focuses on Li containing compounds and applies criteria related to phase stability, mechanical compatibility, and electronic conductivity, retaining 8,006 candidates. BVSE migration barrier calculations identify 572 potential fast conductors (Ea < 0.40 eV), which with chemical and electrochemical filters  are reduced to 346 candidates. Five classifiers are evaluated for reproducing the BVSE derived labels using class weighting, decision threshold tuning, and SMOTE-NC oversampling, and TabPFN is used with 44 structural and compositional features to examine which descriptors are associated with the predicted BVSE derived classes. The fifteen candidates with the lowest migration barrier  are subsequently evaluated through MD simulations at 300 K. \nPrevious studies have combined bond valence methods, machine learning and molecular dynamics for solid state electrolyte screening [12,14]. The present work differs in applying this workflow to a larger Matterverse derived Li containing dataset, and systematically comparing three imbalance handling strategies across five classifiers on BVSE labelled dataset. ",
+      "new": "This study combines screening of Matterverse structures [15], classifier comparisons, and targeted molecular dynamics. The archived workflow retained 8,006 structures after initial screening, 572 after a reciprocal-distance cutoff, and 346 after further chemical and electrochemical filters. The classifier labels and the shortlist were based on the recorded distance criterion. Because 795 BVSE calculations failed, the archived classifier metrics and shortlist are described as distance-based rather than complete energy-label results.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "§1 contribution",
+      "old": "A hierarchical screening framework in which BVSE migration barrier, chemical and electrochemical filters reduce the initial pool of candidates.",
+      "new": "A sequence of stability, mechanical, electronic and chemical filters defines the archived screening pool.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "§1 contribution",
+      "old": "Three class-imbalance strategies, class weighting, threshold tuning, and SMOTE-NC oversampling are applied across five classifiers, with PR-AUC are reported to evaluate performance on the minority class of fast ionic conductors.",
+      "new": "The archived classifier experiments compare class weighting, decision-threshold tuning, and SMOTE-NC for the recorded distance-based labels.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "class imbalance/metrics detailed archived CSVs"
+    },
+    {
+      "location": "§1 contribution",
+      "old": "The TabPFN model with permutation based feature importance identifies the structural and compositional descriptors associated with BVSE derived fast and slow ionic conductor classification.",
+      "new": "The archived code begins from a prepared 44-descriptor matrix, while Figure 7 is labeled XGBoost; the revision makes no TabPFN feature-importance claim.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "repository scripts at 68d6041 and 94da03b"
+    },
+    {
+      "location": "§1 contribution",
+      "old": "CHGNet based molecular dynamics at 300K for the 15 lowest migration barrier candidates, comparing BVSE estimated and MD derived conductivities and flagging each fit as reliable, weak or unreliable.                                                                           ",
+      "new": "CHGNet MD at 300 K characterizes lithium self-diffusion in 15 shortlisted structures. The analysis reports the linearity of each mean-squared displacement (MSD) fit.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "MD results/md_results.csv and 02_results/candidate_transport_checks.csv"
+    },
+    {
+      "location": "§1 contribution",
+      "old": "We identified mv-24017966 (LiCaTbBr₆) as the strongest validated candidate, with an MD-derived conductivity comparable to top-performing superionic conductors in the literature.",
+      "new": "mv-24017966 (LiCaTbBr₆) gave the highest conductivity predicted by CHGNet molecular dynamics among the 15 simulated structures and is a candidate for further checks.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "MD results/md_results.csv and 02_results/candidate_transport_checks.csv"
+    },
+    {
+      "location": "§2.1",
+      "old": "Building upon these approaches, the present study systematically evaluates class imbalance handling strategies across multiple classifiers for BVSE derived transport classifications, followed by large scale candidate screening and CHGNet based molecular dynamics assessment. This provides an evaluation of classification strategies and the consistency between BVSE derived migration barriers and MD based transport predictions.",
+      "new": "The archived classifier experiments compare imbalance-handling methods for a distance-defined label. The MD simulations provide conditional transport predictions for the selected structures.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "§2.3",
+      "old": "Tree ensemble methods such as Random Forest, Gradient Boost and XgBoost [20] together with linear models such as linear regression, are widely used for tabular classification.  These models tend to require hyperparameter optimization and, like any other classifiers, perform less reliably on the minority class when the data is imbalanced. ",
+      "new": "Tree ensembles such as Random Forest, Gradient Boosting and XGBoost [20], and linear models such as logistic regression, are used for tabular classification. Class imbalance can affect performance on the minority class.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "repository scripts at 68d6041 and 94da03b"
+    },
+    {
+      "location": "§2.3",
+      "old": "To overcome these limitations, the paper deals with the TabPFN model(Tabular Prior Data Fitted Network), a pretrained model that is specifically designed for tabular classification and has shown strong performance on small and medium sized datasets [21]. In this work, TabPFN is evaluated alongside four conventional classifiers (XGBoost, Gradient Boosting, Random Forest and Logistic Regression), and feature importance is obtained by applying permutation importance to the fitted model.\n2.4 MD Validation of Screened Candidates",
+      "new": "TabPFN (Tabular Prior-Data Fitted Network) is a pretrained classifier for tabular data [21]. The archived experiments also used XGBoost, Gradient Boosting, Random Forest and Logistic Regression.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "repository scripts at 68d6041 and 94da03b"
+    },
+    {
+      "location": "§2.4",
+      "old": "Approaches such as BVSE and ML models are fast but only approximate the ionic conductivity values, so several studies have validated their top materials using molecular dynamic (MD) before trusting the model predictions. High throughput platforms such as the SPSE database use BVSE only as a quick first pass filter, and the pool of candidates are then evaluated using dynamic calculations [22]. The same approach of validating materials using the ab initio MD appears in hierarchical screening of inorganic solid electrolytes [23].",
+      "new": "The SPSE platform uses hierarchical ion-transport calculations for high-throughput screening [18]. Other studies have used ab initio MD to assess selected inorganic electrolytes [22].",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "References 18 and 22"
+    },
+    {
+      "location": "§2.4",
+      "old": "Separately, Marcolongo and Marzari showed that in a real fast conductor (Li₁₀GeP₂S₁₂), correlated motion between ions at finite temperature causes the standard Nernst Einstein relation to misestimate conductivity, a gap captured by a nontrivial Haven ratio [24].\n",
+      "new": "Marcolongo and Marzari examined how ion-motion correlations can cause Nernst–Einstein estimates based on self-diffusion to differ from collective ionic conductivity [23].",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "Reference 23"
+    },
+    {
+      "location": "§3",
+      "old": "This section describes the hierarchical screening framework designed to progressively narrow down the material space and identify the most promising candidate materials. Furthermore, the section emphasizes BVSE based classification of materials into fast and slow ionic conductors, and machine learning analysis is used to examine which structural and compositional descriptors are associated with that classification.",
+      "new": "The following sections describe the archived dataset, the distance-based selection, and the molecular dynamics analysis. A full BVSE-based screening run remains pending.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "§3.1",
+      "old": "The proposed work uses the Matter verse dataset, where the crystal inorganic material properties are calculated using m3gnet embeddings which incorporate three body interactions. Initially the paper focuses on 895,068 Li containing compounds in the Matterverse dataset, Li containing composition is used only as an initial necessary filter since the study deals with only Li containing compounds. \n For each material, relevant structural and physical descriptors were extracted from the Matterverse dataset. These properties include formation energy, energy related phase stability descriptors, electronic band gap, bulk modulus (K), shear modulus (G), and metallic probability. The energy and mechanical descriptors provide information about the thermodynamic and mechanical characteristics of the candidate materials, whereas the electronic descriptors help identify compounds with insulating behaviour suitable for solid state electrolyte applications.",
+      "new": "The workflow used Matterverse structural and material descriptors [15]. The exported initial spreadsheet contains 896,068 unique material entries. The repository README reports 896,069, a one-entry discrepancy with the supplied export. The Stage 1–7 CSVs provide the available downstream filtering records. The data include formation energy, phase stability, band gap, bulk modulus (K), shear modulus (G), and metallic probability.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "initial_material_database_export.csv and repository README"
+    },
+    {
+      "location": "Figure 1",
+      "old": "Figure 1. Multi stage filtering pipeline for promising SSE Candidates.",
+      "new": "Figure 1. Structure counts in the available Stage 3–7 records. The initial entries and early-stage counts require source records.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "§3.1",
+      "old": "Structural, thermodynamic, mechanical, and electronic properties are extracted for the initial dataset to undergo the hierarchical screening workflow. These descriptors were used to progressively eliminate materials that did not satisfy the required stability, mechanical compatibility, electronic insulation, and ionic transport criteria. The resulting filtered dataset was subsequently used for BVSE analysis and machine learning based classification.",
+      "new": "The retained structures and the filters used after Stage 3 are summarized in Figure 1 and Table 1.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "§3.2",
+      "old": "Phase Stability: The initial screening considered thermodynamic stability and potential synthesizability of candidate materials [11]. The energy above hull  , which represents the energy difference between a material and the lowest energy combination of competing phases at the same composition was used to assess the thermodynamical stability. Materials with  are taken into consideration [14]. Materials with very low  are likely to be experimentally synthesizable and can retain their structure at extreme temperatures also. While the materials with high   values indicate a greater tendency to decompose into competing phases, potentially affecting the structural integrity and continuity of Li migration pathways. In this work,    is the M3GNet derived energy relative to the Materials Project convex hull, it is a signed quantity, and negative values denote energies below the reference hull.",
+      "new": "Phase stability was screened using the signed M3GNet energy above the Materials Project reference hull, Eₕᵤₗₗ < 30 meV atom⁻¹ [11,14]. Negative values indicate predicted energies below that reference hull. This criterion alone cannot establish synthesizability.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "Stage 3 and references 11 and 14"
+    },
+    {
+      "location": "§3.2",
+      "old": "Mechanical Compatibility: It is the ability of the material to withstand stress during the battery performance. Shear modulus  and pugh’s ratio are taken into consideration to check the mechanical compatibility of the material. Materials with low shear modulus are not efficient to suppress the dendrites formed during the battery process [26][27]. The pugh’s ratio ensures that the material is not more brittle as they may crack during battery operation.",
+      "new": "Mechanical screening retained structures with shear modulus G > 8.4 GPa and Pugh ratio G/K < 0.7. Elastic properties have been linked to lithium deposition at interfaces [25]. These filters screen mechanical properties without establishing dendrite resistance.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "Stage 3 and reference 25"
+    },
+    {
+      "location": "§3.2",
+      "old": "Electrical Conductivity: Then the materials are passed through the band gap constraints. In SSE’s, materials with high ionic conductivity should not conduct electrons to avoid short circuits [2][18]. Materials with small bandgap allow electron conduction thus materials with more bandgap are taken into consideration.",
+      "new": "Electronic insulation was screened using a calculated band gap above 3 eV [2,26].",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "Stage 3 and references 2 and 26"
+    },
+    {
+      "location": "§3.2",
+      "old": " Migration Barrier: BVSE model is used to estimate the migration barrier of the materials and constraint  is considered to label the materials into fast and slow ionic conductors. Lower migration barriers allow high ionic conductivity within the batteries. Materials with higher migration barriers do not allow sufficient conductivity for the battery working.",
+      "new": "Distance screening retained records with reciprocal distance below 0.40 Å⁻¹, equivalent to a stored distance greater than 2.5 Å. The archived labels reproduce this cutoff. These archived labels are distance-based and are not interpreted as migration-barrier labels.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "§3.2",
+      "old": "Elemental Screening: From the candidate pool the non-redox active elements are removed due to their ability to change the electronic structure of a material during oxidation or reduction reactions [2].",
+      "new": "The archived elemental filter retained 522 of the 572 selected structures. The source implementation was not recovered, so the retained count is reported as archived and the exact filter cannot be reproduced.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "Stage 4–5 CSVs"
+    },
+    {
+      "location": "§3.2",
+      "old": "Metallic Probability: To ensure that only the non-metallic materials are retained, a constraint of  is considered. The metallic probability of a material exhibits metallic properties. Metallic materials have a very less bandgap that allow easy electron conduction which render the performance of a battery. ",
+      "new": "Metallic probability below 0.10 was used as an additional electronic-insulation filter.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "Stages 6–7"
+    },
+    {
+      "location": "§3.2",
+      "old": "Electrochemical Stability Window (ESW): The materials are then passed through the voltage constraints such as the oxidation potential   and reduction potential  Materials which do not fall under these constraints degrade during the battery performance [14].",
+      "new": "The recorded electrochemical window filter required oxidation potential above 3.2 V and reduction potential below 1.5 V. The voltage calculation and reference could not be reconstructed; these are reported as archived filter inputs, not independently reproduced values.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "Stage 7"
+    },
+    {
+      "location": "§3.2",
+      "old": "Finally, 346 candidates remain which satisfy all the requirements of an ideal solid state electrolyte.",
+      "new": "The archived filters retained 346 structures.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "§3.3 heading",
+      "old": "3.3. Bond Valence Site Energy (BVSE) Analysis",
+      "new": "3.3. Screening quantity and Arrhenius calculations",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "§3.3",
+      "old": " BVSE is a physics based model that is employed to estimate the  ion migration barrier across the filtered dataset. It constructs a  energy landscape within a crystal lattice based on bond valence interactions. Analysing the surrounding environment of the ,  the model tends to identify the minimum energy diffusion pathways instead of expensive molecular dynamic simulations [19].",
+      "new": "Bond valence site energy (BVSE) calculations map lithium migration pathways on an energy landscape [19]. The supplied 8,006-row screening field estimated_barrier equals the reciprocal of min_distance at numerical precision. For all 15 shortlisted CIFs, min_distance matches the shortest periodic Li–Br separation, so this field has units of Å⁻¹. We separately calculated 1D, 2D and 3D percolation barriers for the 15 shortlisted CIFs with BVlain 0.25.1, Li⁺, a 10 Å cutoff, 0.10 Å grid spacing, k = 100, f = 0.74, softBV covalent radii disabled and a 5 eV search limit (Table S4). A 0.20 Å full-set calculation produced barriers for 7,211 records; 795 failed, primarily because BVlain lacks required species parameters or no standard charge assignment was available. Failed rows have no barrier labels, so this is not a complete full-set BVSE screen.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "bvlain_shortlist_fine.csv; reciprocal_distance_check.csv"
+    },
+    {
+      "location": "§3.3",
+      "old": "  The minimum energy required by an ion to move from one site to another in a crystal lattice is known as migration barrier. The relation between ionic conductivity and the migration barrier is given by Arrhenius equation which is   ",
+      "new": "For an activation energy Eₐ, the Arrhenius model relates the ionic conductivity σ to the absolute temperature T by Equation (1).",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "Equation (1) and candidate_transport_checks.csv"
+    },
+    {
+      "location": "§3.3",
+      "old": "The conductivities at 800 K and 1200 K in Table 4 were obtained by applying Eq. (1) to σT with the listed Ea, anchored to the value at 300 K.",
+      "new": "The archived Table 4 values at 300, 800 and 1200 K are numerically consistent with applying Equation (1) at each temperature with a common A of 1.0 × 10⁴ S K cm⁻¹ and treating the archived reciprocal distance as Eₐ. This reconstruction does not supply an energy barrier or a physical calibration for A. For a given energy and temperature, changing A by a factor of ten multiplies or divides σ by the same factor. No physical derivation for A was found; the reconstructed values document archived arithmetic only and are not interpreted as conductivity estimates.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/candidate_transport_checks.csv"
+    },
+    {
+      "location": "Figure 2a",
+      "old": "Figure 2. a): Shear Modulus vs. Bulk Modulus of Materials Categorized by Anion Compounds.",
+      "new": "Figure 2a. Shear and bulk moduli by anion family in Stage 3. Orange points meet the archived distance cutoff. The horizontal and inclined lines show the shear-modulus and G/K cutoffs. Structures containing more than one of the listed anions are grouped under Others.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "Stage 3 and make_figures.py"
+    },
+    {
+      "location": "§3.3",
+      "old": "Lower values help with higher ionic conductivity at room temperature and are thus key target for the BVSE screening [28]. ",
+      "new": "The Arrhenius equation predicts higher conductivity for a lower activation energy at fixed temperature and prefactor [27].",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "Reference 27"
+    },
+    {
+      "location": "Figure 2b",
+      "old": "              Figure 2 b):  Band Gap Distribution of Materials Based on Anion Compounds.",
+      "new": "Figure 2b. Band gap by anion family in Stage 3. Orange points meet the archived distance cutoff. The dashed line indicates the band gap threshold.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "Stage 3 and make_figures.py"
+    },
+    {
+      "location": "§3.4",
+      "old": "To improve model robustness and mitigate redundancy, a three stage feature reduction pipeline was applied. First, features identified as potential sources of data leakage were removed. Second, descriptors exhibiting zero variance across the dataset were eliminated, as they provided no discriminative information. Finally, Pearson correlation analysis was performed, and features with a correlation coefficient magnitude of  were excluded to reduce multicollinearity. Furthermore, BVSE derived migration barrier features were intentionally omitted during model training to prevent target leakage. Following this reduction process, the final machine learning dataset consisted of 44 optimized features which is also shown in Figure 3.",
+      "new": "The supplied model matrix contains 44 descriptors and excludes the recorded reciprocal distance and conductivity columns. The recovered input file has 8,006 records and 169 columns. The archived methods report removal of zero-variance columns and a Pearson correlation cutoff of |r| > 0.75. The archived code begins with a prepared matrix, so the feature-selection split cannot be verified; the revision makes no claim that selection used training data only.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "repository scripts at 68d6041 and 94da03b and additional data/uploads/final_8k_169_features.csv"
+    },
+    {
+      "location": "Figure 3",
+      "old": "Figure 3: Pearson correlation Matrix Heatmap for the Final Features .",
+      "new": "Figure 3. Pearson correlations across the archived 44-descriptor matrix. Table S1 lists the descriptor indices. The figure describes the delivered matrix.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "tabpfn/training_dataset.csv"
+    },
+    {
+      "location": "§3.5",
+      "old": "The dataset used for classification is heavily imbalanced consisting about only 7.14% fast ionic",
+      "new": "The archived positive class contains 572 of 8,006 structures (7.14%) under the distance cutoff.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "§3.5",
+      "old": " conductors in a set of 8,006 materials. If left unaddressed the imbalanced data can bias the classifier toward the majority class since doing so leads to the higher accuracy of the model without checking it out with the fast ionic conductors [30]. To deal with this, three different approaches were evaluated across all the models. \nThe first approach is dealing with the class weighting. This increases the weightage of fast ionic conductors without changing the actual data. This was applied on each model built-in option such as scale_pos_weight for XGBoost, class_weight='balanced' for Random Forest and Logistic Regression, and sample_weight (using compute_sample_weight) for Gradient Boosting, since it does not have a direct class weighting option. ",
+      "new": "The conventional models used inverse-frequency class weighting, with a training-set class-ratio weight in XGBoost, balanced class weights in Random Forest and Logistic Regression, and balanced sample weights in Gradient Boosting [29].",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "repository scripts at 68d6041 and 94da03b"
+    },
+    {
+      "location": "§3.5",
+      "old": "This approach cannot be used for TabPFN as it is a pretrained model.\nThe second approach dealt with threshold tuning [31]. Instead of the usual cutoff 0.5 which was used to determine “fast” or “slow” ionic conductors, the threshold was tested from 0.05 to 0.95 in the steps of 0.05 on the validation dataset and the value giving the best F1 score was chosen. This is applied on all 5 models including TabPFN.\nThe third approach was SMOTE-NC oversampling [32]. SMOTE works by creating new synthetic data that lie between the fast ionic conductor samples that are similar to each other. The NC (nominal continuous) version is used because of some features such as space group number and centrosymmetry that are categorical and regular SMOTE does not handle it properly. To avoid creating unrealistic features this is only applied on the training dataset at moderate levels to raise the fast ionic conductors share to 20%, 30% and 40% rather than fully balancing the data. \nSince accuracy and ROC-AUC are misleading on an imbalanced dataset, Precision-Recal AUC(PR-AUC) is also reported for all the models and gives a clear picture of how the model identifies the minority class.",
+      "new": "The archived conventional-model study tuned thresholds from 0.05 to 0.95 in increments of 0.05 by maximizing validation F1 on the weighted models [30]. SMOTE-NC resampled training rows to nominal positive shares of 20%, 30% and 40% [31]. The original summary selected ratios using test F1. All four conventional models also had their highest archived validation F1 at 20%. Because archived SMOTE-NC ratio selection used test F1, these scores are historical results rather than an unbiased model-selection comparison.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "class imbalance/metrics detailed archived CSVs"
+    },
+    {
+      "location": "§3.6",
+      "old": "TabPFN is employed to identify the compositional and structural descriptors that strongly distinguish fast from slow  conductors, as classified by BVSE migration barriers (Ea < 0.40 eV). The BVSE migration barrier was excluded from the input features. The model is accessed through its cloud-based API, with a JWT token configured as an environment variable and automatically consumed by TabPFNClassifier to route inference requests to TabPFN’s servers [21]. The input dataset comprises 8,006 samples and 44 compositional, structural and material property features. The dataset is partitioned into training, validation and test sets in a 60:20:20 ratio using a stratified split with a fixed random seed of 42 to preserve class proportions and enable fair evaluation. A TabPFN Classifier was fitted on the training subset; owing to the API based implementation, the task data were transmitted to the cloud service and inference was executed at server side. After fitting, predict() and predict_proba() were invoked on both the validation and test sets. The baseline model used no explicit imbalance handling; the effects of threshold handling are evaluated separately (section 4.4). Model performance was assessed using a confusion matrix, ROC curve and PR-AUC. ",
+      "new": "The archived TabPFN baseline uses the prepared 44-descriptor feature matrix and a stratified 60/20/20 split with seed 42 [21]. The conventional models and archived SMOTE-NC results use 70/15/15. The held-out samples differ across these experiments. The different splits and distance-based labels prevent a direct model-winner comparison; no common-split benchmark is claimed.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "repository scripts at 68d6041 and 94da03b"
+    },
+    {
+      "location": "§3.6",
+      "old": "Permutation-based feature importance was calculated to identify the most influential descriptors among the 44 input features. Since the classification labels were derived from BVSE calculations, the identified descriptors represent associations with BVSE based transport classifications rather than independent determinants of experimental ionic conductivity.",
+      "new": "Original prediction and permutation-analysis files were not recovered; Figure 7 is identified only as archived XGBoost output.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "repository scripts at 68d6041 and 94da03b"
+    },
+    {
+      "location": "§3.7 heading",
+      "old": "3.7. Novel SSE Candidate Identification",
+      "new": "3.7. Selection of structures for MD",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "§3.7",
+      "old": "Using BVSE based filtering, 572 candidate materials were identified as potential fast ionic conductors based on the migration barrier criterion, while satisfying the initial requirements for phase stability, mechanical compatibility, and insulating behaviour. Subsequent exclusion of radioactive and non-redox active materials, together with stricter thresholds on metallic probability and the electrochemical stability window, reduced this set to 346 candidates. From this refined pool, 15 materials with the lowest migration barrier were selected as candidates for further MD validation. Halide compounds constituted the dominant class among these candidates.\nThe descriptors ranked highest by the TabPFN classifier included structural quantities such as volume per atom and packing, together with chemical descriptors such as electronegativity difference. Classification labels are derived from BVSE as they are associated with the BVSE derived fast/ slow classes. The predominance of bromides among the 15 lowest migration barrier candidates explains about the high polarizability of bromide ions.",
+      "new": "The archived shortlist comprises the 15 highest-distance structures among the 346 retained records. The classifiers did not select the structures. This is the archived distance-based shortlist; the incomplete full-set rerun is not used to claim an energy-based ranking.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "§3.8 heading",
+      "old": "3.8. Molecular Dynamics Validation",
+      "new": "3.8. Molecular dynamics and diffusion analysis",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "MD results/md_results.csv and 02_results/candidate_transport_checks.csv"
+    },
+    {
+      "location": "§3.8",
+      "old": "To validate the top 15 materials identified by the screening pipeline, classical MD stimulation were performed using CHGNet machine learning interatomic potential [33], these MD simulations supply additional finite temperature dynamic information that the static, zero temperature BVSE model cannot capture. Each relaxed crystal structure was expanded into a supercell with lattice dimensions of at least 9 Å along all three crystallographic directions, reducing finite size effects and accommodating periodic boundary Li⁺ diffusion, atom and Li⁺ counts were verified before and after expansion. NVT simulations were run at 300 K with a 2 fs timestep and a Berendsen thermostat (100 fs relaxation time), using 50 ps of equilibration followed by a 600,000 step (1.2 ns) production run, with configurations saved every 100 steps (0.2 ps).\n      For each trajectory, atomic positions were unwrapped across periodic boundaries and the Li⁺ mean squared displacement (MSD) was computed with time origin averaging to reduce statistical noise. To avoid any short time ballistic regime and any long time plateau a linear (Einstein regime) window was selected for each MSD curve. The self-diffusion coefficient D was obtained from the slope of this fit, and the ionic conductivity σ was calculated via the Nernst Einstein relation using the Li⁺ number density of each structure. Fit quality was quantified using the coefficient of determination (R²), with R² ≥ 0.98 classified as reliable and lower values flagged as weak or unreliable, so that the confidence of each MD derived value is explicit rather than implied. ",
+      "new": "The reported CHGNet MD used a fixed-volume cell at 300 K, a 2 fs time step, and a Berendsen thermostat with a 100 fs coupling time [32]. The reported equilibration period was 50 ps. Each of the six recovered production trajectories contains 6,001 frames at 0.2 ps intervals, spanning 1.2 ns. The analysis used unwrapped coordinates and time-origin-averaged Li⁺ MSD. For three-dimensional self-diffusion, D is one-sixth of the fitted MSD slope. We estimated conductivity from D and the Li⁺ number density using the Nernst–Einstein relation. We reproduced the structure-specific fit windows and tested three common windows using the adopted R² ≥ 0.98 linearity criterion. Recovered files establish the trajectory and fit-window data; independent runs and between-run uncertainty are unavailable, so only within-trajectory sensitivity is reported.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/drive_md_refits/fixed_window_fits.csv and manuscript_fit_comparison.csv"
+    },
+    {
+      "location": "§4",
+      "old": "From Data ingestion to filtering the materials and finally tracking promising candidates across the dataset is managed by pandas while all the numerical computations were handled by NumPy. Crystal parsing, convex hull and the electronegativity calculation were done using the pymatgen library. While the Matminer and Magpie generated 169 features are reduced to 44 using the correlation matrix. Model training, evaluation matrix and feature importance were computed using scikit learn and the figures given by matplotlib and seaborn.",
+      "new": "The results distinguish the archived screening and classifier records from the MD-derived self-diffusion estimates.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "§4.1",
+      "old": "As mentioned above in the methodology section, we applied different screening filters. Ultimately after applying all the screening criteria filters, 346 materials were identified as promising SSEs. The results are shown in Table 1.",
+      "new": "Table 1 reports the historical counts. The recorded Stage 3–7 materials form nested subsets by ID.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "Table 1 caption",
+      "old": "Table 1. Compounds retained at each stage of the hierarchical screening pipeline.",
+      "new": "Table 1. Archived screening counts. These are archived counts from the distance-based workflow; the incomplete BVSE rerun does not support replacement energy-based counts.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "§4.2 heading",
+      "old": "4.2. BVSE Screening Results",
+      "new": "4.2. Archived screening quantity",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "§4.2",
+      "old": "4.2.1. Distribution of Calculated Migration Barriers\nAcross the dataset of 8,006 materials, the estimated migration barrier has a mean of 0.569 ± 0.112 eV and a median of 0.565 eV.  As seen in Figure 4, only 572 compounds (7.14%) have estimated migration barriers below the 0.40eV threshold and are classified as fast ionic conductors. The distribution is concentrated primarily on compounds  around 0.55-0.60 eV, indicating that most compounds exhibit relatively higher migration barriers and thus do not meet the criteria for fast ionic conductors.",
+      "new": "Of the 8,006 structures in Stage 3, 572 (7.14%) had a reciprocal distance below 0.40 Å⁻¹ (Figure 4). A separate 25-structure benchmark summary reports a 0.57 eV mean absolute difference between the archived quantity treated as an energy and the explicit three-dimensional percolation barrier. The benchmark does not validate the distance cutoff as an energy cutoff.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "Stage 3 and barrier/data/BVSE_consistency_check.csv"
+    },
+    {
+      "location": "Figure 4",
+      "old": "Figure 4. Histogram of the migration barrier across all the 8,006 candidates with 0.40eV fast ionic threshold and 572 candidates retained.",
+      "new": "Figure 4. Distribution of the reciprocal-distance screening quantity in Stage 3. The vertical line marks the archived cutoff.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "§4.3",
+      "old": "The classifier’s ability to distinguish BVSE defined fast and slow conductors was evaluated on the training, validation and test sets (Table 2, Figure 5).  TabPFN achieved a test F1 score of 90.91% and a ROC-AUC of 99.74%, with consistent performance across the three sets, indicating no substantial overfitting.",
+      "new": "The saved TabPFN baseline reports validation F1 of 0.8927 and test F1 of 0.9091 on distance-defined labels (Table 2 and Figure 5). The test ROC-AUC was 0.9974. These values describe the historical baseline.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "Saved TabPFN notebook outputs at 68d6041"
+    },
+    {
+      "location": "Table 2",
+      "old": "Table 2. : Performance Metric scores of TabPFN classifier on the BVSE derived labels.",
+      "new": "Table 2. Archived TabPFN baseline results on the 60/20/20 split. Training metrics are retained as reported in the archived notebook; raw predictions for independent reproduction were not recovered.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "Saved TabPFN notebook at 68d6041"
+    },
+    {
+      "location": "Figure 5",
+      "old": "            Figure 5: Confusion Matrix and ROC Curve of the TabPFN Model.",
+      "new": "Figure 5. Test confusion matrix regenerated from the saved TabPFN baseline on the distance-defined labels. The original ROC probabilities were unavailable.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "Saved TabPFN notebook at 68d6041"
+    },
+    {
+      "location": "§4.3",
+      "old": "Scheme 7. 14% fast conductors), overall accuracy can be misleading, as the model simply predicts the majority class most of the time. ROC-AUC (Receiver Operating Characteristics Area Under Curve) is less sensitive to class proportions. Precision, recall, F1 score and PR-AUC are therefore emphasised for assessing identification of the fast conductor class (Tables 2 and 3).",
+      "new": "Because only 7.14% of structures meet the distance cutoff, overall accuracy can be misleading. F1 summarizes precision and recall for the positive class. Where available, test average precision is reported in Table 3.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "class imbalance/metrics detailed archived CSVs"
+    },
+    {
+      "location": "§4.4",
+      "old": "4.4. Comparison of Imbalance Handing Strategies",
+      "new": "4.4. Comparison of imbalance handling strategies",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "class imbalance/metrics detailed archived CSVs"
+    },
+    {
+      "location": "§4.4",
+      "old": "Table 3 summarizes the test set F1 scores across all five classifiers under each strategy of handling the imbalanced dataset. Class weightage did not improve the F1 score for XGBoost, Random Forest and Logistic Regression, for which it was slightly lower than the unweighted baseline, and it was roughly unchanged for Gradient Boosting. The threshold tuning approach gave best results for TabPFN, XgBoost and Gradient Boost while SMOTE-NC oversampling (at 20% minority class ratio) worked best for Random Forest and Logistic Regression models.",
+      "new": "The archived test scores for Random Forest and Logistic Regression were highest without weighting or oversampling, at F1 values of 0.8706 and 0.8372. The weighted and threshold-tuned configuration gave the highest archived test F1 for Gradient Boosting (0.8851), above its 20% SMOTE-NC result (0.8715) and unweighted result (0.8571). XGBoost tied at 0.8889 for weighted threshold tuning and SMOTE-NC. These are descriptive test scores for the recorded distance-defined labels.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "class imbalance/metrics detailed archived CSVs"
+    },
+    {
+      "location": "Table 3 caption",
+      "old": "Table 3. Test set F1 scores across all five classifiers under each class imbalance handling strategy.",
+      "new": "Table 3. Archived test scores. Conventional models used a 70/15/15 split and TabPFN baseline used 60/20/20. The table reports historical distance-label results on different archived splits and is not a common-split energy-label benchmark.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "class imbalance/metrics detailed archived CSVs"
+    },
+    {
+      "location": "§4.4",
+      "old": "All the three SMOTE-NC ratios (20%,30% and 40% minority class share) were tested on each model and the ratio 20% gave the best test set F1 score across all the models. Performance declined as the oversampling ratio increased. Most likely because larger amounts of synthetic data in the training dataset increased the risk of overfitting, so that the models learn patterns specific to the synthetic data instead of the structure property patterns from the original data. This supports the earlier decision of moderate oversampling ratio instead of full balancing.",
+      "new": "Figure 6 shows the conventional models’ archived test F1 across SMOTE-NC ratios. A 20% share gave the highest archived validation F1 among the three ratios for all four models. The observed changes quantify performance on this split. Their cause was not tested.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "class imbalance/metrics detailed archived CSVs"
+    },
+    {
+      "location": "§4.4",
+      "old": "TabPFN achieved the highest F1 score among the five classifiers under each strategy evaluated and the highest PR-AUC at its best performing approach (Table 3). It required only a modest shift of decision threshold from the default 0.5 (τ* = 0.25, compared with 0.85 - 0.90 for the tree based models) to reach its best performance, and showed a small gap between the training and testing performance (Table 2). TabPFN was therefore selected for the permutation based feature importance analysis in Section 4.5. It was not used to select the final candidates, which were chosen by BVSE calculated migration barriers (Section 4.6).",
+      "new": "The archived TabPFN threshold and SMOTE-NC scores were excluded from Table 3 and Figure 6 because the supplied benchmark does not establish their prediction provenance.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "repository scripts at 68d6041 and 94da03b"
+    },
+    {
+      "location": "Figure 6",
+      "old": "Figure 6. Test set F1 score for all five classifiers at three different SMOTE-NC oversampling levels (20%, 30%, and 40% minority-class share in the training data).",
+      "new": "Figure 6. Archived test F1 versus SMOTE-NC minority share for the four conventional models. The scores show the recorded sensitivity to ratio on this historical split.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "class imbalance/metrics detailed archived CSVs"
+    },
+    {
+      "location": "§4.5",
+      "old": "Permutation based feature importance analysis identified 15 influential descriptors from the original 44 (shown in the Figure 7). These features contribute to distinguishing materials with different BVSE derived Li⁺ migration barrier classifications. Volume per atom and density describe the overall openness of the framework, while minimum coordination number, maximum relative bond length, and neighbour distance statistics reflect the size and distortion of the narrowest migration bottlenecks. Maximum electronegativity and the band gap encode the chemical strength and electronic character of Li framework interactions. Highly electronegative environments tend to bind Li⁺ more strongly, whereas softer and more polarizable frameworks can flatten the migration landscape while remaining electronically insulating. Finally, mode Mendeleev number and the valence orbital descriptors NpUnfilled and  NValence  act as chemistry aware proxy variables for periodic family and orbital occupation. Taken together, the selected features provide a physically interpretable description of Li⁺ transport in terms of structural openness, interaction strength, and pathway continuity, rather than merely a set of statistical predictors. ",
+      "new": "Figure 7 ranks mode Mendeleev number and volume per atom first and second. Its panel title identifies XGBoost, while the earlier caption attributed it to TabPFN. We therefore describe it as archived XGBoost output and make no TabPFN feature-importance claim.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "Original Figure 7 and response to Reviewer 1.2"
+    },
+    {
+      "location": "Figure 7",
+      "old": "Figure 7. Top 15 features from the TabPFN Model.",
+      "new": "Figure 7. Archived permutation-importance panel labeled XGBoost. The available panel does not verify a TabPFN feature ranking.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "Original Figure 7"
+    },
+    {
+      "location": "§4.6",
+      "old": "4.6. Novel Solid State Electrolyte Candidates",
+      "new": "4.6. Shortlisted solid-state electrolyte structures",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "§4.6",
+      "old": "From the 346 materials that passed all screening filters, the 15 candidates with the lowest BVSE-calculated Li⁺ migration barriers were selected (Table 4). The migration barrier was used as a screening proxy for high ionic conductivity, and the conductivities listed in Table 4 are estimated from these barriers using Eq. (1).All 15 selected candidates are bromides, with calculated barriers between 0.351 and 0.358 eV.",
+      "new": "The archived shortlist comprises 15 bromide structures and 13 distinct compositions. LiCaPrBr₆ and LiCaSmBr₆ each have a P4₂nm and a P6₃22 structure. The space groups in Tables 4 and 5 were derived from the supplied CIFs at a 0.01 Å symmetry tolerance.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/candidate_transport_checks.csv"
+    },
+    {
+      "location": "Table 4 caption",
+      "old": "Table 4. Top 15 solid-state electrolyte candidates selected from the 346 materials retained by hierarchical screening framework and ranked by BVSE calculated Li⁺ migration barrier.",
+      "new": "Table 4. Archived shortlist ranked by reciprocal distance. Asterisks mark legacy Arrhenius outputs, retained to document the archived calculation.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "Table 4 note",
+      "old": "Note: σ at 800 K and 1200 K was obtained from σ at 300 K by applying Eq. (1) to σT with the listed Ea. ΔE_hull is the signed M3GNet energy relative to the Materials Project hull; negative values indicate energies below the reference hull.",
+      "new": "The three σ* columns reproduce the archived arithmetic discussed in §3.3. Their input was the reciprocal distance, so the values cannot establish physical conductivities. ΔEₕᵤₗₗ is the signed M3GNet energy relative to the Materials Project hull.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/candidate_transport_checks.csv"
+    },
+    {
+      "location": "§4.6",
+      "old": "All the 15 candidates are Bromides. Halide based compounds are favourable for fast Li⁺ transport because of their structural flexibility and weak Li framework interactions. Halide ions such Br⁻ possess large ionic radii and high polarizability, which reduce the strength of Li⁺ binding and lower the migration barrier. Their large ionic size also contributes to higher volume per atom, creating wider diffusion channels for Li⁺ migration. In addition, the relatively soft and flexible halide lattice can accommodate local structural distortions during ion hopping, further facilitating transport. Thus, the combined effects of high polarizability, large ionic radius, open framework volume, and lattice flexibility explain the dominance of halide compounds among the top 15 predicted fast Li⁺ conductors.\n4.7 Molecular Dynamic Validation",
+      "new": "The presence of bromides in this shortlist reflects the archived selection. The dataset-wide prevalence of bromides under a genuine energy-barrier criterion remains unverified.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "§4.7",
+      "old": "MD stimulations were performed on 15 materials with the lowest migration barrier. For each candidate, D was extracted from the Einstein-regime slope of the Li⁺ MSD, σ was obtained via the Nernst–Einstein relation, and each fit was classified reliable (R² ≥ 0.98), weak, or unreliable.",
+      "new": "The reported molecular dynamics estimates are summarized in Table 5. Conductivities use lithium self-diffusion with the Nernst–Einstein relation.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "MD results/md_results.csv and 02_results/candidate_transport_checks.csv"
+    },
+    {
+      "location": "§4.7",
+      "old": "Six candidates (mv-24017966, mv-24017972, mv-31101918, mv-24017957, mv-24017969 and mv-24017951) were returned as reliable fits (R² = 0.980–0.9996) (Table 5). The remaining nine did not reach a clean linear regime within the 1.2 ns window. Among the six reliable candidates, D_MD ranges from 6.93×10⁻⁹ to 6.17×10⁻⁷ cm²/s (σ_MD = 1.44×10⁻⁴–1.32×10⁻² S/cm). ",
+      "new": "Six of the 15 fits met the R² ≥ 0.98 criterion in structure-specific intervals. Reanalysis reproduced all six archived diffusivities, conductivities and R² values at the reported precision (Table S2). Figure S1 shows the regenerated MSD curves. Only LiCaTbBr₆, LiCaHoBr₆ and LiCaSmBr₆ passed the linearity cutoff in all three common windows (Table S3). Independent trajectories are needed to assess reproducibility.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/drive_md_refits/fixed_window_fits.csv and manuscript_fit_comparison.csv"
+    },
+    {
+      "location": "Table 5 caption",
+      "old": "Table 5. Comparison of BVSE predicted (300 K, Arrhenius model) and MD-derived (300 K, Nernst Einstein) Li⁺ ionic conductivity for the 15 screened candidates.",
+      "new": "Table 5. Archived 300 K Arrhenius outputs (σ*) and CHGNet MD conductivity predictions. Fit-quality labels are the recorded categories based on the MSD fits.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "MD results/md_results.csv and 02_results/candidate_transport_checks.csv"
+    },
+    {
+      "location": "§4.7",
+      "old": "Figure(8) shows Li⁺ mean squared displacement (MSD, Å²) versus simulation time (ps) over the full 1.2 ns trajectory. Below ~20 ps the curve is slightly concave, reflecting caged Li⁺ motion, so this region is excluded from the fit. From ~20–720 ps the MSD rises almost perfectly linearly, and the orange Einstein-regime fit overlays the raw blue MSD curve almost exactly, giving R² = 0.99957. This slope yields D = 6.171×10⁻⁷ cm²/s and, via Nernst–Einstein, σ = 1.317×10⁻² S/cm the highest conductivity among all 15 candidates. Beyond ~750 ps the curve steepens, then plateaus near 35 Å² and grows noisy toward the trajectory's end, due to fewer time origins for averaging and finite supercell constraints. Restricting the fit to the clean ~20–720 ps window ensures D and σ come only from genuinely diffusive Li⁺ motion.",
+      "new": "The 20–720 ps reference fit for mv-24017966 (Figure 8) gives 13.1668 mS cm⁻¹ at 300 K (R² = 0.99957). Fits over 20–500 ps and 100–720 ps give 13.1686 and 13.2070 mS cm⁻¹, changes of +0.014% and +0.305%, respectively. Fewer time origins contribute at long lags. Two nonoverlapping trajectory blocks fitted over 20–500 ps give 10.70 and 11.61 mS cm⁻¹. This block comparison describes within-run variation. Independent production runs are needed to estimate between-run uncertainty.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/drive_md_refits/fixed_window_fits.csv and manuscript_fit_comparison.csv and two_block_diagnostics.csv"
+    },
+    {
+      "location": "Figure 8",
+      "old": "Figure 8. Time origin averaged Li⁺ MSD and selected Einstein linear-fit region (shaded) for mv-24017966, the most reliable MD fit among the 15 candidates with the lowest migration barrier (D = 6.171×10⁻⁷ cm²/s, σ = 1.317×10⁻² S/cm, R² = 0.99957).\n",
+      "new": "Figure 8. Reconstructed time-origin-averaged lithium MSD for mv-24017966. The shaded interval marks the 20–720 ps reference fit. The CHGNet MD prediction is 13.2 mS cm⁻¹ at 300 K.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/drive_md_refits/fixed_window_fits.csv and manuscript_fit_comparison.csv"
+    },
+    {
+      "location": "§5.1",
+      "old": "5.1. Comparative Advantages over ML-IAP-Based Screening",
+      "new": "5.1. Scope of the screening comparison",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "§5.1",
+      "old": "Compared with recent ML IAP based screening workflows, the present approach emphasizes early stage efficiency and physically interpretable filtering. BVSE is commonly used to map Li⁺ migration pathways and estimate migration barriers directly from crystal structure at very low computational cost [34]. Here, its role is extended further by using BVSE derived thresholds as  labels to classify materials as fast or slow ionic conductors. This is a practical use of the method because BVSE is especially effective for rapid ranking and coarse screening, whereas universal ML IAPs, although powerful for large scale discovery, can underestimate Li⁺ migration barriers relative to DFT in benchmark systems [18]. The proposed hierarchical framework therefore uses BVSE to remove unlikely candidates at the front end of the workflow and reserves stricter downstream filters for a much smaller candidate set. The inclusion of both band gap filtering and an ML derived metallicity score further improves selection of electronically insulating materials, rather than relying on band gap alone. In the present study, this strategy narrows the candidate space from 895,068 materials to 346 candidates through stability, BVSE and chemical filters, from which 15 lowest migration barrier materials were selected.  ",
+      "new": "BVSE calculations can map lithium pathways and estimate percolation barriers at lower cost than many dynamical methods [33]. Guo et al. reported underestimated lithium activation energies in benchmark calculations with a universal machine-learning potential [14]. The archived 8,006-material screen used reciprocal distance. A 0.20 Å BVlain rerun computed barriers for 7,211 records and failed for 795 because of unsupported BVSE species parameters or unavailable charge assignments. We therefore do not treat the full set as completely barrier-labeled. The 15 shortlisted CIFs also have separate 0.10 Å-grid 1D, 2D and 3D results.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv; bvse_results_retry.csv; bvlain_shortlist_fine.csv; Guo et al. [14]"
+    },
+    {
+      "location": "§5.3",
+      "old": "The feature importance analysis identifies structural and compositional descriptors associated with BVSE derived fast and slow ionic conductor classifications. Features such as volume per atom, density, coordination number, and electronegativity contribute to distinguishing materials with different predicted migration barriers. Since the classification labels are derived from BVSE calculations, these relationships represent statistical associations with the BVSE based screening results rather than independent evidence of the physical mechanisms governing experimental ionic conductivity",
+      "new": "The observed feature rankings cannot be attributed to TabPFN until the original analysis or a reproducible replacement is available. A model trained on the historical labels describes the selection rule based on distance. Experimental conductivity and diffusion mechanisms are outside that target.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "§5.4",
+      "old": "5.4. MD validation for screening framework",
+      "new": "5.4. MD assessment and comparison with prior work",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "MD results/md_results.csv and 02_results/candidate_transport_checks.csv"
+    },
+    {
+      "location": "§5.4",
+      "old": " The MD results provide limited support for the BVSE based ranking and show that  BVSE estimated conductivities should be used to prioritise candidates rather than the absolute values. Among the six candidates with reliable MD fits, the MD derived Nernst–Einstein conductivity exceeds the BVSE estimate by roughly 0.6–2.6 orders of magnitude. This gap is consistent with the known limitations of BVSE approach, which does not capture finite-temperature lattice relaxation or ion–ion correlation effects that dynamical MD trajectories naturally include. Only 6 out of the 15 candidates gave reliable fits, indicating that longer and better trajectories are required before MD to validate them. mv-24017966 gave the high-confidence fit (R² = 0.99957) making it the strongest candidate for future first principles (DFT) validation. Its MD derived conductivity (σ ≈ 1.3×10⁻² S/cm) is comparable to the best performing superionic conductors reported in the literature, underscoring the value of confirming this result with DFT/AIMD and, eventually, experiment.",
+      "new": "For the six accepted MD fits, the Spearman correlations between the 0.10 Å-grid BVlain percolation barriers and CHGNet MD conductivities are −0.30 for E₁ᴅ (exact two-sided permutation p = 0.60), −0.30 for E₂ᴅ (p = 0.60), and −0.17 for E₃ᴅ (p = 0.75; n = 6). These results do not show that BVSE ranking predicts the MD conductivities in this six-material subset. The earlier −0.43 correlation used reciprocal-distance screening values. The Nernst–Einstein estimate from self-diffusion omits cross-correlations between ions. The highest reported MD prediction, 13.2 mS cm⁻¹ for LiCaTbBr₆, comes from a single trajectory.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "bvlain_shortlist_fine.csv and 02_results/drive_md_refits/manuscript_fit_comparison.csv"
+    },
+    {
+      "location": "§6",
+      "old": "Screening 895,068 Matterverse entries yielded 346 candidate lithium-ion solid-state electrolytes. Of the 8,006 lithium-containing compounds assessed using BVSE, 572 (7.1%) had calculated migration barriers below 0.40 eV. Threshold tuning gave the highest F1 scores for TabPFN, XGBoost, and Gradient Boosting, while SMOTE-NC performed best for Random Forest and Logistic Regression. TabPFN achieved a test F1 score of 0.9143. Density, electronic band gap, and structural packing contributed to its classification of BVSE barriers, although their relationship to measured ionic transport remains unverified.",
+      "new": "The archived screening retained 346 structures using the reciprocal-distance selection followed by further filters. The archived conventional-model table records unweighted test F1 of 0.8706 for Random Forest and 0.8372 for Logistic Regression. The 7,211 computed barriers and 795 failures do not establish a complete energy-based screening or classifier result; conclusions are limited to the archived distance screen and the explicit shortlist.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv; class imbalance/metrics detailed archived CSVs"
+    },
+    {
+      "location": "§6",
+      "old": "For six of the 15 candidates simulated at 300 K, the lithium mean-squared displacement met the criterion for a linear fit over time. For all six, MD-derived Nernst–Einstein conductivities exceeded the corresponding BVSE estimates by 0.6–2.6 orders of magnitude. Among these candidates, mv-24017966 warrants priority for validation, with an estimated conductivity of 1.3 × 10⁻² S cm⁻¹ at 300 K. Longer, independently initialized trajectories would test the reproducibility of this estimate. First-principles MD would provide a check on the CHGNet predictions, and conductivity measurements would establish how closely the simulations reproduce experimental transport.",
+      "new": "Six of the 15 CHGNet MD trajectories met the selected linear-fit criterion. LiCaTbBr₆ gave the highest predicted conductivity in that set, 13.2 mS cm⁻¹ at 300 K, and varied by less than 0.31% across the three tested windows. In this six-material subset, the Spearman correlation between the calculated 3D BVSE barriers and predicted MD conductivities was −0.17 (exact two-sided permutation p = 0.75). This small subset does not show a positive BVSE-to-MD rank relationship. Within-trajectory block comparison is descriptive; between-run uncertainty and independent-run reproducibility were not measured.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "02_results/drive_md_refits/fixed_window_fits.csv and manuscript_fit_comparison.csv; bvlain_shortlist_fine.csv"
+    },
+    {
+      "location": "Back matter",
+      "old": "Competing Interest: All authors declare no financial or non-financial competing interests.Data & Code Availability: The dataset and source code used in this study are publicly available in the GitHub repository at:.",
+      "new": "Competing Interests. The authors declare no financial or non-financial competing interests.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "Original declaration"
+    },
+    {
+      "location": "Back matter",
+      "old": "https://github.com/khub-crystalparadigm/novelelectrolyte.git. The repository contains the datasets, preprocessing scripts, model implementation, training procedures, and evaluation code necessary to reproduce the results presented in this work.",
+      "new": "Data and Code Availability. The GitHub repository https://github.com/khub-crystalparadigm/novelelectrolyte contains the downstream screening data, the shortlisted CIFs, classification code and archived metrics, and the MD summary. The six recovered trajectories, their fit results and the full feature matrix are available in the revision workspace. The revision workspace includes the 8,006-row BVSE output with per-row status, retry output, CIF manifest, scripts, and supplementary shortlist table; these revision files are not yet in the public repository.",
+      "reason": "Scientific audit and reviewer revision",
+      "source": "Repository and revision-workspace inventory"
+    },
+    {
+      "location": "§2.3",
+      "old": "MDPI_2.2_heading2",
+      "new": "MDPI_3.1_text",
+      "reason": "Heading hierarchy",
+      "source": "MDPI template"
+    },
+    {
+      "location": "§4.2",
+      "old": "MDPI_2.3_heading3",
+      "new": "MDPI_3.1_text",
+      "reason": "Heading hierarchy",
+      "source": "MDPI template"
+    },
+    {
+      "location": "§4.6",
+      "old": "MDPI_2.2_heading2",
+      "new": "MDPI_3.1_text",
+      "reason": "Heading hierarchy",
+      "source": "MDPI template"
+    },
+    {
+      "location": "§5",
+      "old": "MDPI_5.1_figure_caption",
+      "new": "MDPI_2.1_heading1",
+      "reason": "Heading hierarchy",
+      "source": "MDPI template"
+    },
+    {
+      "location": "Methods citations",
+      "old": "[25]",
+      "new": "[24]",
+      "reason": "Matched reference list",
+      "source": "Manuscript bibliography"
+    },
+    {
+      "location": "Methods citations",
+      "old": "[29]",
+      "new": "[28]",
+      "reason": "Matched reference list",
+      "source": "Manuscript bibliography"
+    },
+    {
+      "location": "Before Figure 6",
+      "old": "Empty heading",
+      "new": "",
+      "reason": "Remove empty heading",
+      "source": "Original document"
+    },
+    {
+      "location": "Equation (1)",
+      "old": "_",
+      "new": "−",
+      "reason": "Correct the Arrhenius exponent sign",
+      "source": "Numerical reconstruction"
+    },
+    {
+      "location": "§5.4",
+      "old": "",
+      "new": "Patent application CN112397779A reports a measured room-temperature conductivity of 0.30 mS cm⁻¹ for Li₂CaBr₄ (Table 2, Example 17) [34]. Our 300 K CHGNet MD estimate for Cmmm Li₂CaBr₄ (mv-31101918) is 6.59 mS cm⁻¹, approximately 22 times the measured value. This estimate uses the 500–1200 ps fit. Each of the three common windows falls below the adopted R² threshold for this structure (Table S3). The patent gives no crystal-phase assignment for Example 17, so the two values can be compared at the composition level and phase equivalence remains undetermined.",
+      "reason": "R2.4",
+      "source": "CN112397779A [34], Table 2, Example 17, and 02_results/drive_md_refits/fixed_window_fits.csv and manuscript_fit_comparison.csv"
+    },
+    {
+      "location": "§5.4",
+      "old": "",
+      "new": "In a separate computational study, Guo et al. report an M3GNet-based estimate of 418.8 mS cm⁻¹ at 300 K for Li₂CaBr₄ (mv-20014595) in their Table 1 [14]. Our simulations add structure-specific CHGNet predictions for rare-earth bromides, including LiCaTbBr₆, whose conductivity changes by less than 0.31% across the tested fit windows. The two LiCaSmBr₆ structures (P4₂nm and P6₃22) yield different MSD-fit outcomes. A quantitative comparison of polymorph conductivities would require converged diffusion estimates for both phases.",
+      "reason": "R2.6",
+      "source": "Guo et al. [14], Table 1 and CIF checks"
+    },
+    {
+      "location": "Reference 34",
+      "old": "",
+      "new": "Shao, G.; Wang, Z.; Huang, Y.; Yu, Y.; Zhang, X.; Xu, H. Halogen fast ion conductor. Chinese Patent Application CN112397779A, 23 February 2021. https://patents.google.com/patent/CN112397779A/en.",
+      "reason": "Cite the primary experimental comparison",
+      "source": "CN112397779A"
+    },
+    {
+      "location": "Table 1, row 4, column 1",
+      "old": "BVSE screening",
+      "new": "Distance screening",
+      "reason": "Value or label reconciliation",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "Table 1, row 4, column 2",
+      "old": "Ea < 0.40 eV",
+      "new": "Reciprocal distance < 0.40 Å⁻¹",
+      "reason": "Value or label reconciliation",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "Table 1, row 6, column 1",
+      "old": "Novelty screening (for top 15 materials)",
+      "new": "Prior reporting check",
+      "reason": "Value or label reconciliation",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "Table 1, row 6, column 2",
+      "old": "Not previously reported as SSE",
+      "new": "Review in progress",
+      "reason": "Value or label reconciliation",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "Table 1, row 6, column 3",
+      "old": "14",
+      "new": "—",
+      "reason": "Value or label reconciliation",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "Table 1, row 6, column 4",
+      "old": "1",
+      "new": "—",
+      "reason": "Value or label reconciliation",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "Table 2, row 2, column 2",
+      "old": "98.66",
+      "new": "—",
+      "reason": "Value or label reconciliation",
+      "source": "Training metrics absent from archived notebook"
+    },
+    {
+      "location": "Table 2, row 3, column 2",
+      "old": "87.61",
+      "new": "—",
+      "reason": "Value or label reconciliation",
+      "source": "Training metrics absent from archived notebook"
+    },
+    {
+      "location": "Table 2, row 4, column 2",
+      "old": "94.75",
+      "new": "—",
+      "reason": "Value or label reconciliation",
+      "source": "Training metrics absent from archived notebook"
+    },
+    {
+      "location": "Table 2, row 5, column 2",
+      "old": "91.00",
+      "new": "—",
+      "reason": "Value or label reconciliation",
+      "source": "Training metrics absent from archived notebook"
+    },
+    {
+      "location": "Table 2, row 6, column 2",
+      "old": "99.79",
+      "new": "—",
+      "reason": "Value or label reconciliation",
+      "source": "Training metrics absent from archived notebook"
+    },
+    {
+      "location": "Table 3, row 1, column 4",
+      "old": "Threshold Tuned F1 (Test)",
+      "new": "Tuned F1 (test)",
+      "reason": "Value or label reconciliation",
+      "source": "class imbalance/metrics detailed archived CSVs"
+    },
+    {
+      "location": "Table 3, row 1, column 6",
+      "old": "Best Overall Approach",
+      "new": "Highest archived test F1",
+      "reason": "Value or label reconciliation",
+      "source": "class imbalance/metrics detailed archived CSVs"
+    },
+    {
+      "location": "Table 3, row 1, column 7",
+      "old": "PR-AUC (Best Approach)",
+      "new": "Test avg. precision†",
+      "reason": "Value or label reconciliation",
+      "source": "class imbalance/metrics detailed archived CSVs"
+    },
+    {
+      "location": "Table 3, row 2, column 4",
+      "old": "0.9143",
+      "new": "—",
+      "reason": "Value or label reconciliation",
+      "source": "class imbalance/metrics detailed archived CSVs"
+    },
+    {
+      "location": "Table 3, row 2, column 5",
+      "old": "0.9143",
+      "new": "—",
+      "reason": "Value or label reconciliation",
+      "source": "class imbalance/metrics detailed archived CSVs"
+    },
+    {
+      "location": "Table 3, row 2, column 6",
+      "old": "Threshold Tuning (τ*=0.25)",
+      "new": "—",
+      "reason": "Value or label reconciliation",
+      "source": "class imbalance/metrics detailed archived CSVs"
+    },
+    {
+      "location": "Table 3, row 2, column 7",
+      "old": "0.9815",
+      "new": "—",
+      "reason": "Value or label reconciliation",
+      "source": "class imbalance/metrics detailed archived CSVs"
+    },
+    {
+      "location": "Table 3, row 3, column 6",
+      "old": "Threshold Tuning (τ*=0.90)",
+      "new": "Weighted + tuned / SMOTE-NC (tie)",
+      "reason": "Value or label reconciliation",
+      "source": "class imbalance/metrics detailed archived CSVs"
+    },
+    {
+      "location": "Table 3, row 4, column 5",
+      "old": "0.8736",
+      "new": "0.8715",
+      "reason": "Value or label reconciliation",
+      "source": "class imbalance/metrics detailed archived CSVs"
+    },
+    {
+      "location": "Table 3, row 4, column 6",
+      "old": "Threshold Tuning (τ*=0.85)",
+      "new": "Weighted + tuned",
+      "reason": "Value or label reconciliation",
+      "source": "class imbalance/metrics detailed archived CSVs"
+    },
+    {
+      "location": "Table 3, row 5, column 2",
+      "old": "0.8406",
+      "new": "0.8706",
+      "reason": "Value or label reconciliation",
+      "source": "class imbalance/metrics detailed archived CSVs"
+    },
+    {
+      "location": "Table 3, row 5, column 6",
+      "old": "SMOTE_NC (20% share)",
+      "new": "Unweighted",
+      "reason": "Value or label reconciliation",
+      "source": "class imbalance/metrics detailed archived CSVs"
+    },
+    {
+      "location": "Table 3, row 5, column 7",
+      "old": "0.9655",
+      "new": "0.9731",
+      "reason": "Value or label reconciliation",
+      "source": "class imbalance/metrics detailed archived CSVs"
+    },
+    {
+      "location": "Table 3, row 6, column 6",
+      "old": "SMOTE_NC (20% share)",
+      "new": "Unweighted",
+      "reason": "Value or label reconciliation",
+      "source": "class imbalance/metrics detailed archived CSVs"
+    },
+    {
+      "location": "Table 3, row 6, column 7",
+      "old": "0.9306",
+      "new": "0.9301",
+      "reason": "Value or label reconciliation",
+      "source": "class imbalance/metrics detailed archived CSVs"
+    },
+    {
+      "location": "Table 3 note",
+      "old": "",
+      "new": "Average precision and unavailable values",
+      "reason": "Metric provenance",
+      "source": "class imbalance/metrics detailed archived CSVs"
+    },
+    {
+      "location": "Table 4, row 1, column 2",
+      "old": "Formula",
+      "new": "Formula\n(space group)",
+      "reason": "Value or label reconciliation",
+      "source": "CIF symmetry audit"
+    },
+    {
+      "location": "Table 4 mv-31101918",
+      "old": "",
+      "new": "\nCmmm",
+      "reason": "Add CIF-derived space group",
+      "source": "candidate_transport_checks.csv"
+    },
+    {
+      "location": "Table 4 mv-24017948",
+      "old": "",
+      "new": "\nP4₂nm",
+      "reason": "Add CIF-derived space group",
+      "source": "candidate_transport_checks.csv"
+    },
+    {
+      "location": "Table 4 mv-24017951",
+      "old": "",
+      "new": "\nP4₂nm",
+      "reason": "Add CIF-derived space group",
+      "source": "candidate_transport_checks.csv"
+    },
+    {
+      "location": "Table 4 mv-28939943",
+      "old": "",
+      "new": "\nPa−3",
+      "reason": "Add CIF-derived space group",
+      "source": "candidate_transport_checks.csv"
+    },
+    {
+      "location": "Table 4 mv-24017957",
+      "old": "",
+      "new": "\nP4₂nm",
+      "reason": "Add CIF-derived space group",
+      "source": "candidate_transport_checks.csv"
+    },
+    {
+      "location": "Table 4 mv-24017966",
+      "old": "",
+      "new": "\nP4₂nm",
+      "reason": "Add CIF-derived space group",
+      "source": "candidate_transport_checks.csv"
+    },
+    {
+      "location": "Table 4 mv-28935965",
+      "old": "",
+      "new": "\nPa−3",
+      "reason": "Add CIF-derived space group",
+      "source": "candidate_transport_checks.csv"
+    },
+    {
+      "location": "Table 4 mv-28939940",
+      "old": "",
+      "new": "\nPa−3",
+      "reason": "Add CIF-derived space group",
+      "source": "candidate_transport_checks.csv"
+    },
+    {
+      "location": "Table 4 mv-24114771",
+      "old": "",
+      "new": "\nP6₃22",
+      "reason": "Add CIF-derived space group",
+      "source": "candidate_transport_checks.csv"
+    },
+    {
+      "location": "Table 4 mv-24115773",
+      "old": "",
+      "new": "\nP6₃22",
+      "reason": "Add CIF-derived space group",
+      "source": "candidate_transport_checks.csv"
+    },
+    {
+      "location": "Table 4 mv-24116349",
+      "old": "",
+      "new": "\nP6₃22",
+      "reason": "Add CIF-derived space group",
+      "source": "candidate_transport_checks.csv"
+    },
+    {
+      "location": "Table 4 mv-24114780",
+      "old": "",
+      "new": "\nP6₃22",
+      "reason": "Add CIF-derived space group",
+      "source": "candidate_transport_checks.csv"
+    },
+    {
+      "location": "Table 4 mv-24115779",
+      "old": "",
+      "new": "\nP6₃22",
+      "reason": "Add CIF-derived space group",
+      "source": "candidate_transport_checks.csv"
+    },
+    {
+      "location": "Table 4 mv-24017969",
+      "old": "",
+      "new": "\nP4₂nm",
+      "reason": "Add CIF-derived space group",
+      "source": "candidate_transport_checks.csv"
+    },
+    {
+      "location": "Table 4 mv-24017972",
+      "old": "",
+      "new": "\nP4₂nm",
+      "reason": "Add CIF-derived space group",
+      "source": "candidate_transport_checks.csv"
+    },
+    {
+      "location": "Table 5, row 1, column 2",
+      "old": "Formula",
+      "new": "Formula\n(space group)",
+      "reason": "Value or label reconciliation",
+      "source": "CIF symmetry audit"
+    },
+    {
+      "location": "Table 5 mv-31101918",
+      "old": "",
+      "new": "\nCmmm",
+      "reason": "Add CIF-derived space group",
+      "source": "candidate_transport_checks.csv"
+    },
+    {
+      "location": "Table 5 mv-24017948",
+      "old": "",
+      "new": "\nP4₂nm",
+      "reason": "Add CIF-derived space group",
+      "source": "candidate_transport_checks.csv"
+    },
+    {
+      "location": "Table 5 mv-24017951",
+      "old": "",
+      "new": "\nP4₂nm",
+      "reason": "Add CIF-derived space group",
+      "source": "candidate_transport_checks.csv"
+    },
+    {
+      "location": "Table 5 mv-28939943",
+      "old": "",
+      "new": "\nPa−3",
+      "reason": "Add CIF-derived space group",
+      "source": "candidate_transport_checks.csv"
+    },
+    {
+      "location": "Table 5 mv-24017957",
+      "old": "",
+      "new": "\nP4₂nm",
+      "reason": "Add CIF-derived space group",
+      "source": "candidate_transport_checks.csv"
+    },
+    {
+      "location": "Table 5 mv-24017966",
+      "old": "",
+      "new": "\nP4₂nm",
+      "reason": "Add CIF-derived space group",
+      "source": "candidate_transport_checks.csv"
+    },
+    {
+      "location": "Table 5 mv-28935965",
+      "old": "",
+      "new": "\nPa−3",
+      "reason": "Add CIF-derived space group",
+      "source": "candidate_transport_checks.csv"
+    },
+    {
+      "location": "Table 5 mv-28939940",
+      "old": "",
+      "new": "\nPa−3",
+      "reason": "Add CIF-derived space group",
+      "source": "candidate_transport_checks.csv"
+    },
+    {
+      "location": "Table 5 mv-24114771",
+      "old": "",
+      "new": "\nP6₃22",
+      "reason": "Add CIF-derived space group",
+      "source": "candidate_transport_checks.csv"
+    },
+    {
+      "location": "Table 5 mv-24115773",
+      "old": "",
+      "new": "\nP6₃22",
+      "reason": "Add CIF-derived space group",
+      "source": "candidate_transport_checks.csv"
+    },
+    {
+      "location": "Table 5 mv-24116349",
+      "old": "",
+      "new": "\nP6₃22",
+      "reason": "Add CIF-derived space group",
+      "source": "candidate_transport_checks.csv"
+    },
+    {
+      "location": "Table 5 mv-24114780",
+      "old": "",
+      "new": "\nP6₃22",
+      "reason": "Add CIF-derived space group",
+      "source": "candidate_transport_checks.csv"
+    },
+    {
+      "location": "Table 5 mv-24115779",
+      "old": "",
+      "new": "\nP6₃22",
+      "reason": "Add CIF-derived space group",
+      "source": "candidate_transport_checks.csv"
+    },
+    {
+      "location": "Table 5 mv-24017969",
+      "old": "",
+      "new": "\nP4₂nm",
+      "reason": "Add CIF-derived space group",
+      "source": "candidate_transport_checks.csv"
+    },
+    {
+      "location": "Table 5 mv-24017972",
+      "old": "",
+      "new": "\nP4₂nm",
+      "reason": "Add CIF-derived space group",
+      "source": "candidate_transport_checks.csv"
+    },
+    {
+      "location": "Table 4, row 1, column 3",
+      "old": "Barrier",
+      "new": "1/d\n(Å⁻¹)",
+      "reason": "Value or label reconciliation",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "Table 4",
+      "old": "(eV)",
+      "new": "",
+      "reason": "Value or label reconciliation",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "Table 4, row 1, column 4",
+      "old": "σ₃₀₀K",
+      "new": "σ*₃₀₀K",
+      "reason": "Value or label reconciliation",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "Table 4",
+      "old": "(S/cm)",
+      "new": "",
+      "reason": "Value or label reconciliation",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "Table 4, row 1, column 5",
+      "old": "σ₈₀₀K",
+      "new": "σ*₈₀₀K",
+      "reason": "Value or label reconciliation",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "Table 4",
+      "old": "(S/cm)",
+      "new": "",
+      "reason": "Value or label reconciliation",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "Table 4, row 1, column 6",
+      "old": "σ₁₂₀₀K",
+      "new": "σ*₁₂₀₀K",
+      "reason": "Value or label reconciliation",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "Table 4",
+      "old": "(S/cm)",
+      "new": "",
+      "reason": "Value or label reconciliation",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "Table 5, row 1, column 3",
+      "old": "σ_BVSE (300K)\n(S/cm)",
+      "new": "σ* (300 K)",
+      "reason": "Value or label reconciliation",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "Table 5, row 1, column 6",
+      "old": "log10(σ_BVSE/σ_MD)",
+      "new": "log₁₀(σ*/σMD)",
+      "reason": "Value or label reconciliation",
+      "source": "02_results/audit_summary.json and reciprocal_distance_check.csv"
+    },
+    {
+      "location": "Tables 1–5 and Figures 1–8",
+      "old": "",
+      "new": "Repeated table headers, intact rows and linked captions",
+      "reason": "Keep data and captions readable across page breaks",
+      "source": "Word page-render check"
+    },
+    {
+      "location": "MDPI_5.2_figure",
+      "old": "rId9",
+      "new": "figure1_screening.png",
+      "reason": "Regenerated from saved data",
+      "source": "findings/02_results/figures/figure1_screening.png"
+    },
+    {
+      "location": "MDPI_5.2_figure",
+      "old": "rId16",
+      "new": "figure2b_gap.png",
+      "reason": "Regenerated from saved data",
+      "source": "findings/02_results/figures/figure2b_gap.png"
+    },
+    {
+      "location": "MDPI_5.2_figure",
+      "old": "rId17",
+      "new": "figure3_correlation.png",
+      "reason": "Regenerated from saved data",
+      "source": "findings/02_results/figures/figure3_correlation.png"
+    },
+    {
+      "location": "MDPI_5.2_figure",
+      "old": "rId18",
+      "new": "figure4_proxy.png",
+      "reason": "Regenerated from saved data",
+      "source": "findings/02_results/figures/figure4_proxy.png"
+    },
+    {
+      "location": "Normal",
+      "old": "rId19",
+      "new": "figure5_confusion.png",
+      "reason": "Regenerated from saved data",
+      "source": "findings/02_results/figures/figure5_confusion.png"
+    },
+    {
+      "location": "MDPI_5.2_figure",
+      "old": "rId21",
+      "new": "figure6_archived_smote.png",
+      "reason": "Regenerated from saved data",
+      "source": "findings/02_results/figures/figure6_archived_smote.png"
+    },
+    {
+      "location": "MDPI_5.2_figure",
+      "old": "rId23",
+      "new": "mv-24017966_MSD_regenerated.png",
+      "reason": "Regenerated from saved data",
+      "source": "findings/02_results/drive_md_refits/mv-24017966_MSD_regenerated.png"
+    },
+    {
+      "location": "MDPI_5.2_figure",
+      "old": "rId10",
+      "new": "figure2a_1.png",
+      "reason": "Regenerated from saved data",
+      "source": "findings/02_results/figures/figure2a_1.png"
+    },
+    {
+      "location": "Normal",
+      "old": "rId11",
+      "new": "figure2a_2.png",
+      "reason": "Regenerated from saved data",
+      "source": "findings/02_results/figures/figure2a_2.png"
+    },
+    {
+      "location": "Normal",
+      "old": "rId12",
+      "new": "figure2a_3.png",
+      "reason": "Regenerated from saved data",
+      "source": "findings/02_results/figures/figure2a_3.png"
+    },
+    {
+      "location": "Normal",
+      "old": "rId13",
+      "new": "figure2a_4.png",
+      "reason": "Regenerated from saved data",
+      "source": "findings/02_results/figures/figure2a_4.png"
+    },
+    {
+      "location": "Normal",
+      "old": "rId14",
+      "new": "figure2a_5.png",
+      "reason": "Regenerated from saved data",
+      "source": "findings/02_results/figures/figure2a_5.png"
+    },
+    {
+      "location": "Normal",
+      "old": "rId15",
+      "new": "figure2a_6.png",
+      "reason": "Regenerated from saved data",
+      "source": "findings/02_results/figures/figure2a_6.png"
+    },
+    {
+      "location": "Figure 5",
+      "old": "Archived ROC panel",
+      "new": "",
+      "reason": "Numerical ROC probabilities unavailable",
+      "source": "Archived TabPFN notebook"
+    }
+  ]
+}

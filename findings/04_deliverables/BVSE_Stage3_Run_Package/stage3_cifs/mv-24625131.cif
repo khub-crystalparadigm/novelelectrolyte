@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_LiHoBr2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.20052693
+_cell_length_b   4.57235110
+_cell_length_c   15.67207299
+_cell_angle_alpha   101.00604105
+_cell_angle_beta   106.22783673
+_cell_angle_gamma   71.39623480
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiHoBr2O7
+_chemical_formula_sum   'Li2 Ho2 Br4 O14'
+_cell_volume   336.98936057
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ho  Ho0  1  0.00000031  0.50000074  0.49999999  1
+  Ho  Ho1  1  0.50000021  -0.00000071  -0.00000002  1
+  Li  Li2  1  0.76152474  0.24351571  0.25576908  1
+  Li  Li3  1  0.23847230  0.75648056  0.74422984  1
+  Br  Br4  1  0.28690153  0.67911203  0.37168982  1
+  Br  Br5  1  0.33512116  0.72337466  0.13150700  1
+  Br  Br6  1  0.71309927  0.32088874  0.62831035  1
+  Br  Br7  1  0.66487818  0.27662508  0.86849306  1
+  O  O8  1  0.21118133  0.34780719  0.37588620  1
+  O  O9  1  0.65809348  0.74013846  0.12525004  1
+  O  O10  1  0.78881979  0.65219355  0.62411403  1
+  O  O11  1  0.34190620  0.25986162  0.87475031  1
+  O  O12  1  0.21460032  0.88216189  0.47008808  1
+  O  O13  1  0.19129834  0.74725125  0.01761366  1
+  O  O14  1  0.78540120  0.11783859  0.52991219  1
+  O  O15  1  0.80870111  0.25274927  0.98238646  1
+  O  O16  1  0.06834156  0.84782778  0.28333793  1
+  O  O17  1  0.93165917  0.15217335  0.71666232  1
+  O  O18  1  0.63951176  0.59632289  0.36939060  1
+  O  O19  1  0.44569373  0.31614443  0.13497422  1
+  O  O20  1  0.36048842  0.40367797  0.63060938  1
+  O  O21  1  0.55430588  0.68385494  0.86502546  1

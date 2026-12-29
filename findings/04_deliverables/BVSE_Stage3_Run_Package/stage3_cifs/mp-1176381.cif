@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Na2LiFePCO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.15225401
+_cell_length_b   6.70102878
+_cell_length_c   8.82077951
+_cell_angle_alpha   88.84981090
+_cell_angle_beta   88.12232970
+_cell_angle_gamma   89.88324087
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2LiFePCO7
+_chemical_formula_sum   'Na4 Li2 Fe2 P2 C2 O14'
+_cell_volume   304.31582387
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.75918571  0.73872193  0.08279607  1
+  Na  Na1  1  0.25296330  0.00022439  0.26040400  1
+  Na  Na2  1  0.75022805  0.49499506  0.73961161  1
+  Na  Na3  1  0.74983865  0.00320610  0.73978811  1
+  Li  Li4  1  0.23494637  0.52352951  0.28123299  1
+  Li  Li5  1  0.24785926  0.26375511  0.91108918  1
+  Fe  Fe6  1  0.78645822  0.25534670  0.34917965  1
+  Fe  Fe7  1  0.22238535  0.74784913  0.64873952  1
+  P  P8  1  0.71498468  0.74664459  0.41026219  1
+  P  P9  1  0.29820168  0.25341912  0.58749325  1
+  C  C10  1  0.71322525  0.25295477  0.05121197  1
+  C  C11  1  0.27102933  0.73975506  0.94812399  1
+  O  O12  1  0.28252504  0.72717418  0.09441017  1
+  O  O13  1  0.95779314  0.24859912  0.08429236  1
+  O  O14  1  0.53516758  0.26598148  0.15965773  1
+  O  O15  1  0.77841641  0.93991487  0.31551336  1
+  O  O16  1  0.82590919  0.56932620  0.31658853  1
+  O  O17  1  0.41187268  0.72478445  0.42982379  1
+  O  O18  1  0.17187275  0.26933609  0.43047138  1
+  O  O19  1  0.83381168  0.75199283  0.56841459  1
+  O  O20  1  0.59898284  0.25244255  0.56283497  1
+  O  O21  1  0.21890506  0.43069958  0.69248498  1
+  O  O22  1  0.21306713  0.06141151  0.67835879  1
+  O  O23  1  0.48177242  0.74696462  0.86247844  1
+  O  O24  1  0.04794239  0.74540448  0.88237458  1
+  O  O25  1  0.64065384  0.24556957  0.91236279  1

@@ -1,0 +1,84 @@
+{
+  "reviewer_comments_preserved": 14,
+  "drafting_tags_in_manuscript": 0,
+  "initial_stage_3_rows": 8006,
+  "stage_3_cifs_by_id": 8006,
+  "stage_3_bvse_computed": 7211,
+  "stage_3_bvse_failed": 795,
+  "shortlist_bvse_computed": 15,
+  "historical_screening_label_matches": 8006,
+  "archived_md_source_files_checked_against_manifest": 29,
+  "md_cases": {
+    "mv-24017966": {
+      "trajectory_frames_by_file": {
+        "md.traj": 6001
+      },
+      "temperature_K": 300.0,
+      "frame_spacing_ps": 0.2,
+      "reproduced_conductivity_mS_cm": 13.166791429165734
+    },
+    "mv-24017972": {
+      "trajectory_frames_by_file": {
+        "final.traj": 6001
+      },
+      "temperature_K": 300.0,
+      "frame_spacing_ps": 0.2,
+      "reproduced_conductivity_mS_cm": 8.81597134501391
+    },
+    "mv-24017957": {
+      "trajectory_frames_by_file": {
+        "md.traj": 6001
+      },
+      "temperature_K": 300,
+      "frame_spacing_ps": 0.2,
+      "reproduced_conductivity_mS_cm": 7.0237954147996735
+    },
+    "mv-31101918": {
+      "trajectory_frames_by_file": {
+        "md.traj": 6001
+      },
+      "temperature_K": 300.0,
+      "frame_spacing_ps": 0.2,
+      "reproduced_conductivity_mS_cm": 6.590567226368454
+    },
+    "mv-24017969": {
+      "trajectory_frames_by_file": {
+        "final.traj": 6001,
+        "md.traj": 6600
+      },
+      "temperature_K": 300.0,
+      "frame_spacing_ps": 0.2,
+      "reproduced_conductivity_mS_cm": 0.2914049380318461
+    },
+    "mv-24017951": {
+      "trajectory_frames_by_file": {
+        "md.traj": 6001
+      },
+      "temperature_K": 300,
+      "frame_spacing_ps": 0.2,
+      "reproduced_conductivity_mS_cm": 0.144140328983287
+    }
+  },
+  "permutation_assignments": 720,
+  "word_pdf_pages": {
+    "Manuscript_Highlighted": 19,
+    "Manuscript_Clean": 19,
+    "Response_to_Reviewers_Final": 6,
+    "Supplementary_Information": 7
+  },
+  "sha256": {
+    "findings/04_deliverables/Final_Revision/Manuscript_Highlighted.docx": "4142b925432081ab2bb45fc790ee21fc45aea2fb815fcdd5b10178b3c12104ae",
+    "findings/04_deliverables/Final_Revision/Manuscript_Clean.docx": "890318366be825a1e5fe3c96d4bda3e2f70cafb0c22ba2efba8ddb7d4d67899c",
+    "findings/04_deliverables/Final_Revision/Response_to_Reviewers_Final.docx": "4269ce38f558c10549d80c951d51465940ba955aea26ad564f77a956ac57bf96",
+    "findings/04_deliverables/Final_Revision/Supplementary_Information.docx": "0e074af8b38fb77bea31fa9e1056c5df03ed1ef788d62d291c7b2ed77562bd10",
+    "findings/04_deliverables/Final_Revision/Figures_and_Tables/Figure_3_descriptor_correlations.png": "313274d7cafe5e85cc24812a13deef7a785023db12c07e1825587c202da1993b",
+    "findings/04_deliverables/Final_Revision/Figures_and_Tables/Figure_6_SMOTE_sensitivity.png": "bef38c749b31404b5e4a0e42cc2b92c036a3006f868e4636bac3c9a8a7c317e4",
+    "findings/04_deliverables/Final_Revision/Figures_and_Tables/Figure_8_LiCaTbBr6_two_MSD_fits.png": "7a3e3ea83a5c757c889798a367172d952c718728897785176a131083b0d765ad",
+    "findings/04_deliverables/Final_Revision/Figures_and_Tables/Figure_S1_Six_MSD_Curves.png": "75b746dfcffff2d69438bb248b9aa85cd168777fadb9efca57b2e82be7678667",
+    "findings/04_deliverables/Final_Revision/Figures_and_Tables/Spearman_Rank_Comparison.png": "9cb7dffb4d457507ea8850774e90d17c06479e53a86bd645fef270fc7b4fe11c",
+    "findings/04_deliverables/Final_Revision/Figures_and_Tables/Table_4.png": "1ae7789eed7bde1a3e76265e03137fd9f1d8039dd22070dd63a8d520b5523eaf",
+    "findings/04_deliverables/Final_Revision/Figures_and_Tables/Table_5.png": "e6532f2f04256f63aeb4ab2771cc23a3e35478bd8b479d89f7c1db677bc6cdc0",
+    "findings/05_internal_bvse_benchmark/tabpfn-v2-classifier-v2_default.ckpt": "cf8c519c01eaf1613ee91239006d57b1c806ff5f23ac1aeb1315ba1015210e49",
+    "findings/05_internal_bvse_benchmark/tabpfn-v2-regressor-v2_default.ckpt": "2ab5a07d5c41dfe6db9aa7ae106fc6de898326c2765be66505a07e2868c10736"
+  }
+}

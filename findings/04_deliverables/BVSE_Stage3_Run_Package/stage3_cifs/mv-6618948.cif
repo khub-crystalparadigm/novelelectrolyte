@@ -1,0 +1,54 @@
+# generated using pymatgen
+data_LiEr3Br10
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.61757909
+_cell_length_b   8.48396279
+_cell_length_c   21.50299351
+_cell_angle_alpha   89.99999679
+_cell_angle_beta   89.69351987
+_cell_angle_gamma   90.00000325
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiEr3Br10
+_chemical_formula_sum   'Li2 Er6 Br20'
+_cell_volume   1024.80364362
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.08582425  0.50216185  0.89355433  1
+  Li  Li1  1  0.08582424  0.49783814  0.39355433  1
+  Er  Er2  1  1.01710332  0.94162393  0.50114552  1
+  Er  Er3  1  1.01710332  0.05837607  0.00114552  1
+  Er  Er4  1  1.00669758  0.50266007  0.63985939  1
+  Er  Er5  1  1.00669757  0.49733993  0.13985940  1
+  Er  Er6  1  1.01356057  0.94628978  0.78143306  1
+  Er  Er7  1  1.01356058  0.05371023  0.28143306  1
+  Br  Br8  1  0.99533429  0.84813211  0.63714750  1
+  Br  Br9  1  0.99533428  0.15186789  0.13714751  1
+  Br  Br10  1  1.04663904  0.80804544  0.90464725  1
+  Br  Br11  1  1.04663906  0.19195456  0.40464725  1
+  Br  Br12  1  0.51355261  0.94678836  0.77728737  1
+  Br  Br13  1  0.51355260  0.05321164  0.27728737  1
+  Br  Br14  1  0.02505397  0.61230312  0.76937450  1
+  Br  Br15  1  0.02505398  0.38769688  0.26937450  1
+  Br  Br16  1  -0.00074802  0.77075409  0.21811018  1
+  Br  Br17  1  -0.00074802  0.22924591  0.71811018  1
+  Br  Br18  1  0.04918469  0.60449696  0.50945758  1
+  Br  Br19  1  0.04918469  0.39550303  0.00945758  1
+  Br  Br20  1  0.51710476  0.93987610  0.50054133  1
+  Br  Br21  1  0.51710476  0.06012389  0.00054133  1
+  Br  Br22  1  0.50689660  0.51490102  0.63942873  1
+  Br  Br23  1  0.50689661  0.48509898  0.13942874  1
+  Br  Br24  1  0.02769704  0.80365988  0.37622052  1
+  Br  Br25  1  0.02769706  0.19634011  0.87622052  1
+  Br  Br26  1  -0.01590071  0.77142327  0.06168273  1
+  Br  Br27  1  -0.01590073  0.22857672  0.56168272  1

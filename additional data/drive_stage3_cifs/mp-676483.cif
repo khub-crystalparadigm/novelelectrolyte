@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_NaLiZnP2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.35890744
+_cell_length_b   7.35890753
+_cell_length_c   6.39881105
+_cell_angle_alpha   90.00000000
+_cell_angle_beta   90.00000047
+_cell_angle_gamma   117.58789138
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaLiZnP2O7
+_chemical_formula_sum   'Na2 Li2 Zn2 P4 O14'
+_cell_volume   307.11953538
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.24131643  0.24131643  0.50000000  1
+  Na  Na1  1  0.75868357  0.75868357  -0.00000000  1
+  Li  Li2  1  0.78590629  0.21409371  0.75000000  1
+  Li  Li3  1  0.21409371  0.78590629  0.25000000  1
+  Zn  Zn4  1  0.21659617  0.78340383  0.75000000  1
+  Zn  Zn5  1  0.78340384  0.21659616  0.25000000  1
+  P  P6  1  0.80656065  0.57647132  0.49647340  1
+  P  P7  1  0.57647132  0.80656065  0.50352660  1
+  P  P8  1  0.42352867  0.19343935  0.00352660  1
+  P  P9  1  0.19343935  0.42352868  0.99647341  1
+  O  O10  1  0.91782166  0.67908888  0.70070285  1
+  O  O11  1  0.67784248  0.91974581  0.70178614  1
+  O  O12  1  0.58796055  0.58796055  0.50000000  1
+  O  O13  1  0.73311639  0.34211487  0.50169038  1
+  O  O14  1  0.34211488  0.73311640  0.49830962  1
+  O  O15  1  0.91974581  0.67784248  0.29821385  1
+  O  O16  1  0.67908888  0.91782166  0.29929715  1
+  O  O17  1  0.32215752  0.08025419  0.20178615  1
+  O  O18  1  0.08217834  0.32091112  0.20070285  1
+  O  O19  1  0.65788513  0.26688361  0.99830962  1
+  O  O20  1  0.41203945  0.41203945  -0.00000000  1
+  O  O21  1  0.26688360  0.65788512  0.00169038  1
+  O  O22  1  0.32091112  0.08217834  0.79929715  1
+  O  O23  1  0.08025419  0.32215752  0.79821385  1

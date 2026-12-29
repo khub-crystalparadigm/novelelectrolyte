@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_BaLiGaF6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.31017453
+_cell_length_b   5.31017455
+_cell_length_c   11.30050759
+_cell_angle_alpha   89.99999948
+_cell_angle_beta   89.99999828
+_cell_angle_gamma   120.00000227
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaLiGaF6
+_chemical_formula_sum   'Ba2 Li2 Ga2 F12'
+_cell_volume   275.96001835
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.33333333  0.66666667  0.25000000  1
+  Li  Li1  1  0.66666667  0.33333333  0.75000000  1
+  Ba  Ba2  1  0.00000001  -0.00000000  0.50000000  1
+  Ba  Ba3  1  -0.00000001  -0.00000000  -0.00000000  1
+  Ga  Ga4  1  0.66666668  0.33333335  0.25000000  1
+  Ga  Ga5  1  0.33333333  0.66666664  0.75000000  1
+  F  F6  1  0.38811860  0.36735693  0.34748644  1
+  F  F7  1  0.63264307  0.02076168  0.34748644  1
+  F  F8  1  0.97923832  0.61188140  0.34748644  1
+  F  F9  1  0.36735693  0.38811862  0.65251356  1
+  F  F10  1  0.02076169  0.63264307  0.65251355  1
+  F  F11  1  0.61188139  0.97923832  0.65251355  1
+  F  F12  1  0.61188139  0.63264307  0.84748644  1
+  F  F13  1  0.36735693  0.97923834  0.84748645  1
+  F  F14  1  0.02076168  0.38811860  0.84748644  1
+  F  F15  1  0.63264307  0.61188139  0.15251356  1
+  F  F16  1  0.97923832  0.36735692  0.15251356  1
+  F  F17  1  0.38811861  0.02076168  0.15251356  1

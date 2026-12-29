@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_Li4H3ClO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.52782009
+_cell_length_b   5.48775887
+_cell_length_c   6.28668154
+_cell_angle_alpha   86.03600584
+_cell_angle_beta   90.00000665
+_cell_angle_gamma   89.99999835
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li4H3ClO3
+_chemical_formula_sum   'Li8 H6 Cl2 O6'
+_cell_volume   259.08692719
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.75000000  0.92823729  0.91783845  1
+  Li  Li1  1  0.25000000  0.07176270  0.08216154  1
+  Li  Li2  1  0.75000000  0.60962722  0.66853820  1
+  Li  Li3  1  0.25000000  0.39037279  0.33146181  1
+  Li  Li4  1  0.51549984  0.35327599  0.85690821  1
+  Li  Li5  1  0.01549984  0.64672401  0.14309179  1
+  Li  Li6  1  0.48450016  0.64672401  0.14309179  1
+  Li  Li7  1  0.98450016  0.35327599  0.85690821  1
+  H  H8  1  0.75000000  0.17762909  0.61782005  1
+  H  H9  1  0.25000000  0.82237091  0.38217996  1
+  H  H10  1  0.53629018  0.19138100  0.22852032  1
+  H  H11  1  0.03629018  0.80861900  0.77147968  1
+  H  H12  1  0.46370982  0.80861899  0.77147968  1
+  H  H13  1  0.96370982  0.19138100  0.22852033  1
+  Cl  Cl14  1  0.75000000  0.82109332  0.31758658  1
+  Cl  Cl15  1  0.25000000  0.17890668  0.68241342  1
+  O  O16  1  0.75000000  0.25210769  0.75450673  1
+  O  O17  1  0.25000000  0.74789230  0.24549326  1
+  O  O18  1  0.55490490  0.71066559  0.84667892  1
+  O  O19  1  0.05490491  0.28933442  0.15332108  1
+  O  O20  1  0.44509509  0.28933441  0.15332108  1
+  O  O21  1  0.94509510  0.71066558  0.84667892  1

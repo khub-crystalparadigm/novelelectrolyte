@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_LiErSe3O8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.60500425
+_cell_length_b   6.94056153
+_cell_length_c   11.45185555
+_cell_angle_alpha   77.41874263
+_cell_angle_beta   90.91977500
+_cell_angle_gamma   74.68905626
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiErSe3O8
+_chemical_formula_sum   'Li2 Er2 Se6 O16'
+_cell_volume   418.08624816
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.23037064  0.07749124  0.76946256  1
+  Li  Li1  1  0.76962937  0.92250876  0.23053743  1
+  Er  Er2  1  0.50000000  0.50000000  0.00000000  1
+  Er  Er3  1  -0.00000000  0.50000000  0.50000000  1
+  Se  Se4  1  0.80119573  0.98810717  0.60850424  1
+  Se  Se5  1  0.19880427  0.01189283  0.39149576  1
+  Se  Se6  1  0.93095007  0.71428823  0.85908893  1
+  Se  Se7  1  0.06904992  0.28571178  0.14091106  1
+  Se  Se8  1  0.48047076  0.49597059  0.67819528  1
+  Se  Se9  1  0.51952923  0.50402941  0.32180471  1
+  O  O10  1  0.82791687  0.74101118  0.59884811  1
+  O  O11  1  0.17208313  0.25898882  0.40115189  1
+  O  O12  1  0.71292991  0.95416813  0.77076017  1
+  O  O13  1  0.28707009  0.04583187  0.22923983  1
+  O  O14  1  0.09864912  0.98739690  0.63513788  1
+  O  O15  1  0.90135090  0.01260310  0.36486212  1
+  O  O16  1  0.76976941  0.69257001  0.98390498  1
+  O  O17  1  0.23023059  0.30742999  0.01609503  1
+  O  O18  1  0.18121723  0.78786614  0.90400736  1
+  O  O19  1  0.81878278  0.21213386  0.09599264  1
+  O  O20  1  0.59387283  0.42166304  0.82537888  1
+  O  O21  1  0.40612718  0.57833696  0.17462112  1
+  O  O22  1  0.71652985  0.37266520  0.60210704  1
+  O  O23  1  0.28347016  0.62733479  0.39789296  1
+  O  O24  1  0.26661491  0.35420707  0.67219540  1
+  O  O25  1  0.73338509  0.64579293  0.32780460  1

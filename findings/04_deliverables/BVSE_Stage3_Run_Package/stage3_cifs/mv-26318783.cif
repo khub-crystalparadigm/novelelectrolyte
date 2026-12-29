@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_NaLiY2F8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.73254797
+_cell_length_b   7.16001638
+_cell_length_c   6.73253545
+_cell_angle_alpha   90.00000142
+_cell_angle_beta   101.37656683
+_cell_angle_gamma   90.00000153
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaLiY2F8
+_chemical_formula_sum   'Na2 Li2 Y4 F16'
+_cell_volume   318.16626554
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.66490270  0.25000000  0.66497048  1
+  Li  Li1  1  0.33509729  0.75000000  0.33502952  1
+  Na  Na2  1  0.00000000  0.50000000  0.00000000  1
+  Na  Na3  1  -0.00000000  0.00000000  0.00000001  1
+  Y  Y4  1  0.46768656  0.25000000  0.09529478  1
+  Y  Y5  1  0.53231344  0.75000000  0.90470522  1
+  Y  Y6  1  0.90471131  0.74999999  0.53231855  1
+  Y  Y7  1  0.09528868  0.25000001  0.46768144  1
+  F  F8  1  0.13615612  0.25000000  0.13614155  1
+  F  F9  1  0.86384386  0.75000000  0.86385846  1
+  F  F10  1  0.43643388  0.25000000  0.43642402  1
+  F  F11  1  0.56356612  0.75000000  0.56357599  1
+  F  F12  1  0.78139440  0.25000000  0.27236444  1
+  F  F13  1  0.21860561  0.75000000  0.72763556  1
+  F  F14  1  0.27239466  0.25000000  0.78137225  1
+  F  F15  1  0.72760534  0.75000000  0.21862775  1
+  F  F16  1  0.89975608  0.44085322  0.63399665  1
+  F  F17  1  0.10024393  0.94085321  0.36600335  1
+  F  F18  1  0.10024392  0.55914679  0.36600335  1
+  F  F19  1  0.89975607  0.05914679  0.63399665  1
+  F  F20  1  0.63399062  0.44085185  0.89975610  1
+  F  F21  1  0.36600939  0.94085183  0.10024390  1
+  F  F22  1  0.36600939  0.55914815  0.10024390  1
+  F  F23  1  0.63399061  0.05914816  0.89975609  1

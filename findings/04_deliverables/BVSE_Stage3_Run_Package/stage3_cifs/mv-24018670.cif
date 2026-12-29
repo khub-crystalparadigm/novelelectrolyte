@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_LiAlGeCl6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.15633593
+_cell_length_b   6.15633592
+_cell_length_c   11.25950076
+_cell_angle_alpha   89.99999909
+_cell_angle_beta   89.99999843
+_cell_angle_gamma   90.00000142
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiAlGeCl6
+_chemical_formula_sum   'Li2 Al2 Ge2 Cl12'
+_cell_volume   426.74039394
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.50000000  0.50000000  0.83613185  1
+  Li  Li1  1  0.00000000  -0.00000000  0.33613184  1
+  Ge  Ge2  1  0.50000000  0.50000000  0.50220927  1
+  Ge  Ge3  1  0.00000000  -0.00000001  0.00220928  1
+  Al  Al4  1  0.50000000  0.50000001  0.16566771  1
+  Al  Al5  1  0.00000001  -0.00000001  0.66566772  1
+  Cl  Cl6  1  0.18235262  0.81764738  0.51456604  1
+  Cl  Cl7  1  0.81764737  0.18235262  0.51456604  1
+  Cl  Cl8  1  0.68235263  0.68235263  0.01456604  1
+  Cl  Cl9  1  0.31764738  0.31764738  0.01456604  1
+  Cl  Cl10  1  0.19032195  0.80967805  0.81070673  1
+  Cl  Cl11  1  0.80967805  0.19032194  0.81070673  1
+  Cl  Cl12  1  0.69032194  0.69032195  0.31070674  1
+  Cl  Cl13  1  0.30967806  0.30967806  0.31070674  1
+  Cl  Cl14  1  0.76906220  0.23093780  0.17077281  1
+  Cl  Cl15  1  0.23093780  0.76906220  0.17077281  1
+  Cl  Cl16  1  0.26906220  0.26906220  0.67077281  1
+  Cl  Cl17  1  0.73093780  0.73093781  0.67077281  1

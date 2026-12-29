@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Li2CaTiO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.24930434
+_cell_length_b   5.96951239
+_cell_length_c   6.70985851
+_cell_angle_alpha   89.99999515
+_cell_angle_beta   89.96693784
+_cell_angle_gamma   90.00000130
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2CaTiO4
+_chemical_formula_sum   'Li4 Ca2 Ti2 O8'
+_cell_volume   210.25866398
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.70758535  0.66317100  0.31688692  1
+  Ca  Ca1  1  0.20758536  0.33682901  0.81688692  1
+  Ti  Ti2  1  0.71835844  0.16793260  0.07632119  1
+  Ti  Ti3  1  0.21835845  0.83206740  0.57632119  1
+  Li  Li4  1  0.72021370  0.68701517  0.82629638  1
+  Li  Li5  1  0.22021370  0.31298483  0.32629638  1
+  Li  Li6  1  0.21771588  0.85061827  0.07475604  1
+  Li  Li7  1  0.71771588  0.14938173  0.57475604  1
+  O  O8  1  0.59792588  0.88095381  0.05934121  1
+  O  O9  1  0.09792588  0.11904618  0.55934121  1
+  O  O10  1  0.64381730  0.33171916  0.84749735  1
+  O  O11  1  0.14381730  0.66828084  0.34749734  1
+  O  O12  1  0.56540925  0.83589687  0.59062464  1
+  O  O13  1  0.06540925  0.16410312  0.09062464  1
+  O  O14  1  0.09879420  0.69836351  0.80487627  1
+  O  O15  1  0.59879419  0.30163649  0.30487626  1

@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Li5Se2ClO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.49640548
+_cell_length_b   5.64931463
+_cell_length_c   9.08394442
+_cell_angle_alpha   99.67926671
+_cell_angle_beta   60.48002018
+_cell_angle_gamma   104.55502696
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li5Se2ClO6
+_chemical_formula_sum   'Li5 Se2 Cl1 O6'
+_cell_volume   194.07900670
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.17224282  0.05864212  0.33739254  1
+  Li  Li1  1  0.82789699  0.94138586  0.66267881  1
+  Li  Li2  1  0.34763744  0.62048985  -0.05709095  1
+  Li  Li3  1  0.65248351  0.37940444  1.05700328  1
+  Li  Li4  1  0.00036371  -0.00020278  0.00031621  1
+  Se  Se5  1  0.00542446  0.48957000  0.72359646  1
+  Se  Se6  1  0.99448751  0.51048517  0.27635346  1
+  Cl  Cl7  1  0.49996537  0.00000638  0.49996327  1
+  O  O8  1  0.28000068  0.40345430  0.30966244  1
+  O  O9  1  0.71998261  0.59660675  0.69024084  1
+  O  O10  1  0.04549247  0.32987821  0.09005737  1
+  O  O11  1  0.95440837  0.67015691  0.90990482  1
+  O  O12  1  0.22254403  0.78502422  0.17653474  1
+  O  O13  1  0.77707005  0.21509859  0.82338669  1

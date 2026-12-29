@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Na3Li3Fe2P2(CO7)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.07578022
+_cell_length_b   6.78142334
+_cell_length_c   8.67477214
+_cell_angle_alpha   89.03076668
+_cell_angle_beta   87.15480497
+_cell_angle_gamma   89.61269228
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na3Li3Fe2P2(CO7)2
+_chemical_formula_sum   'Na3 Li3 Fe2 P2 C2 O14'
+_cell_volume   298.17846849
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.74680077  0.99549865  0.73886336  1
+  Na  Na1  1  0.74694610  0.50254977  0.73923420  1
+  Na  Na2  1  0.25496454  0.49965427  0.25832006  1
+  Li  Li3  1  0.24048192  0.76297940  0.90784877  1
+  Li  Li4  1  0.24366116  0.02269224  0.27778589  1
+  Li  Li5  1  0.75359360  0.23272635  0.09589500  1
+  Fe  Fe6  1  0.22588092  0.24868481  0.64937469  1
+  Fe  Fe7  1  0.78538897  0.75790847  0.34524365  1
+  P  P8  1  0.29222104  0.75474979  0.58945342  1
+  P  P9  1  0.71911836  0.24730417  0.40315277  1
+  C  C10  1  0.27474248  0.23830994  0.95765389  1
+  C  C11  1  0.71075368  0.75326678  0.04865003  1
+  O  O12  1  0.63697028  0.74594242  0.90861533  1
+  O  O13  1  0.02913325  0.24398019  0.92203587  1
+  O  O14  1  0.45883893  0.24865077  0.84637536  1
+  O  O15  1  0.21158359  0.92980245  0.69733878  1
+  O  O16  1  0.20649270  0.56544305  0.68211395  1
+  O  O17  1  0.59816381  0.75235931  0.56131617  1
+  O  O18  1  0.84432916  0.25098427  0.56231917  1
+  O  O19  1  0.16614114  0.77201964  0.43042571  1
+  O  O20  1  0.41313115  0.22368328  0.43037135  1
+  O  O21  1  0.77705589  0.43741501  0.30523493  1
+  O  O22  1  0.83034841  0.07498159  0.30171908  1
+  O  O23  1  0.52992303  0.76759288  0.16089688  1
+  O  O24  1  0.95831575  0.74764192  0.08102537  1
+  O  O25  1  0.34502137  0.22317959  0.09873732  1

@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_LiGdSe3O8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.74197382
+_cell_length_b   6.94310262
+_cell_length_c   11.66971046
+_cell_angle_alpha   77.09519428
+_cell_angle_beta   91.03285544
+_cell_angle_gamma   75.04813752
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiGdSe3O8
+_chemical_formula_sum   'Li2 Gd2 Se6 O16'
+_cell_volume   436.71738552
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.21596500  0.07658892  0.76981993  1
+  Li  Li1  1  0.78403499  0.92341108  0.23018008  1
+  Gd  Gd2  1  0.50000001  0.50000000  0.00000000  1
+  Gd  Gd3  1  -0.00000000  0.50000000  0.50000000  1
+  Se  Se4  1  0.80445977  0.99106695  0.60924885  1
+  Se  Se5  1  0.19554024  0.00893304  0.39075114  1
+  Se  Se6  1  0.92891717  0.71789810  0.85740323  1
+  Se  Se7  1  0.07108283  0.28210189  0.14259676  1
+  Se  Se8  1  0.48303348  0.49300048  0.67950669  1
+  Se  Se9  1  0.51696654  0.50699952  0.32049334  1
+  O  O10  1  0.82782219  0.74480241  0.59971473  1
+  O  O11  1  0.17217781  0.25519759  0.40028527  1
+  O  O12  1  0.72203205  0.95720411  0.76900284  1
+  O  O13  1  0.27796795  0.04279588  0.23099717  1
+  O  O14  1  0.09484957  0.99285325  0.63416020  1
+  O  O15  1  0.90515043  0.00714675  0.36583980  1
+  O  O16  1  0.76839165  0.69856110  0.97870816  1
+  O  O17  1  0.23160834  0.30143891  0.02129184  1
+  O  O18  1  0.17518753  0.79050546  0.90106482  1
+  O  O19  1  0.82481246  0.20949455  0.09893518  1
+  O  O20  1  0.58957392  0.42200965  0.82501362  1
+  O  O21  1  0.41042607  0.57799036  0.17498635  1
+  O  O22  1  0.71661891  0.37093300  0.60654215  1
+  O  O23  1  0.28338109  0.62906700  0.39345785  1
+  O  O24  1  0.27047245  0.35429777  0.67254782  1
+  O  O25  1  0.72952754  0.64570223  0.32745218  1

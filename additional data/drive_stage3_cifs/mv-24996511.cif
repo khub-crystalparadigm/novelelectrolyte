@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_CsLiPr2O4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.67935136
+_cell_length_b   6.49620116
+_cell_length_c   12.19580077
+_cell_angle_alpha   90.00000687
+_cell_angle_beta   90.00000198
+_cell_angle_gamma   106.45084621
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsLiPr2O4
+_chemical_formula_sum   'Cs2 Li2 Pr4 O8'
+_cell_volume   279.56847831
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pr  Pr0  1  0.62947251  0.25894501  0.68925819  1
+  Pr  Pr1  1  0.37052750  0.74105500  0.18925820  1
+  Pr  Pr2  1  0.36356402  0.72712804  0.80386314  1
+  Pr  Pr3  1  0.63643599  0.27287197  0.30386316  1
+  Cs  Cs4  1  0.89477341  0.78954683  0.49792167  1
+  Cs  Cs5  1  0.10522659  0.21045318  -0.00207833  1
+  Li  Li6  1  0.82680358  0.65360717  0.99733437  1
+  Li  Li7  1  0.17319642  0.34639283  0.49733438  1
+  O  O8  1  0.99532254  0.99064510  0.74390995  1
+  O  O9  1  0.00467744  0.00935491  0.24390995  1
+  O  O10  1  0.75869227  0.51738455  0.14660363  1
+  O  O11  1  0.24130774  0.48261545  0.64660364  1
+  O  O12  1  0.75191159  0.50382319  0.84937970  1
+  O  O13  1  0.24808840  0.49617679  0.34937969  1
+  O  O14  1  0.59902893  0.19805787  0.49632933  1
+  O  O15  1  0.40097107  0.80194213  -0.00367067  1

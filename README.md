@@ -1,6 +1,8 @@
 # Novel Solid-State Electrolyte Discovery and Screening
 
-This repository contains the archived materials-screening workflow, classifier experiments, shortlisted CIF structures, and molecular-dynamics summaries. The `review_revision/` folder contains the current manuscript revision, reviewer replies, analysis code, and supporting results.
+**Built with PriorLabs-TabPFN** for the internal model benchmarks. The redistributed v2 checkpoints are accompanied by the [Prior Labs license](licenses/Prior_Labs_TabPFN_v2_LICENSE.txt).
+
+Start with the [revision kit](REVISION_KIT.md) and the [final submission files](findings/04_deliverables/Final_Revision/README.md). The branch contains the original submission and review comments, the marked and clean revisions, the point-by-point response, and the code and data that support them.
 
 ## Important status of the screening labels
 
@@ -8,7 +10,7 @@ The archived Stage 3 field named `estimated_barrier` is the reciprocal of an int
 
 A separate BVlain 0.25.1 run at 0.20 Å returned actual 1D, 2D, and 3D percolation barriers for 7,211 of 8,006 Stage 3 structures. The other 795 failed after retry because of unsupported species parameters or unavailable oxidation-state assignments. The 15 shortlisted CIFs have separate 0.10 Å calculations. The manuscript reports these limits and does not claim complete full-dataset BVSE labels.
 
-The checked-in classifier metrics are historical results on the distance-based labels. Their archived values were reconciled, but no new classifier was trained on the partial 7,211-material BVSE set and no verified TabPFN feature-importance result is claimed.
+The manuscript’s historical classifier metrics describe the original distance labels. The [internal benchmarks](findings/05_internal_bvse_benchmark/README.md) compare those labels with calculated 3D BVSE labels on 7,211 completed structures. The [historical audit](findings/10_historical_provenance/README.md) records the classifier replay and traces the old TabPFN tuning table to its fallback.
 
 ## Archived workflow
 

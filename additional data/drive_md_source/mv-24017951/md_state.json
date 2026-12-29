@@ -1,0 +1,14 @@
+{
+  "material": "mv-24017951_supercell_2x2x1",
+  "supercell": "2x2x1",
+  "atoms": 72,
+  "Li_atoms": 8,
+  "temperature_K": 300,
+  "timestep_fs": 2,
+  "total_steps": 600000,
+  "trajectory_interval": 100,
+  "checkpoint_interval": 1000,
+  "completed_steps": 600000,
+  "trajectory_frames": 6001,
+  "status": "completed"
+}

@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Li2HfO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.27301959
+_cell_length_b   5.27302014
+_cell_length_c   5.44575260
+_cell_angle_alpha   102.06251794
+_cell_angle_beta   102.06252470
+_cell_angle_gamma   116.93389529
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2HfO3
+_chemical_formula_sum   'Li4 Hf2 O6'
+_cell_volume   123.74795240
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.03704618  0.54309358  0.35416483  1
+  Li  Li1  1  0.54309359  0.03704619  0.85416483  1
+  Li  Li2  1  0.70956672  0.84268710  0.39624446  1
+  Li  Li3  1  0.84268710  0.70956673  0.89624446  1
+  O  O4  1  0.59804516  0.45245492  0.11244014  1
+  O  O5  1  0.45245491  0.59804517  0.61244016  1
+  O  O6  1  0.79304797  0.27824066  0.57782385  1
+  O  O7  1  0.27824065  0.79304793  0.07782383  1
+  O  O8  1  0.99953619  0.15814235  0.07583476  1
+  O  O9  1  0.15814235  0.99953619  0.57583478  1
+  Hf  Hf10  1  0.20014132  0.38559786  0.84249195  1
+  Hf  Hf11  1  0.38559786  0.20014134  0.34249195  1

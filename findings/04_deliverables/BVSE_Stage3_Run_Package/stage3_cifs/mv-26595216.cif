@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_NaLiSeO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.38183656
+_cell_length_b   6.81894833
+_cell_length_c   5.12675718
+_cell_angle_alpha   89.99999289
+_cell_angle_beta   90.00000205
+_cell_angle_gamma   89.99999250
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaLiSeO3
+_chemical_formula_sum   'Na4 Li4 Se4 O12'
+_cell_volume   327.98049012
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.26876416  0.95466141  -0.03354315  1
+  Na  Na1  1  0.73123585  0.04533858  0.46645685  1
+  Na  Na2  1  0.76876416  0.54533858  0.46645684  1
+  Na  Na3  1  0.23123584  0.45466142  -0.03354315  1
+  Li  Li4  1  0.06606833  0.63285346  0.48985784  1
+  Li  Li5  1  0.93393168  0.36714654  -0.01014215  1
+  Li  Li6  1  0.56606832  0.86714655  -0.01014216  1
+  Li  Li7  1  0.43393168  0.13285346  0.48985784  1
+  Se  Se8  1  0.42215825  0.66887713  0.49130206  1
+  Se  Se9  1  0.57784174  0.33112285  -0.00869795  1
+  Se  Se10  1  0.92215827  0.83112286  -0.00869794  1
+  Se  Se11  1  0.07784174  0.16887714  0.49130208  1
+  O  O12  1  0.40976518  0.70371119  0.15836057  1
+  O  O13  1  0.59023482  0.29628881  0.65836058  1
+  O  O14  1  0.90976518  0.79628881  0.65836056  1
+  O  O15  1  0.09023482  0.20371119  0.15836057  1
+  O  O16  1  0.25397882  0.72083987  0.60725276  1
+  O  O17  1  0.74602118  0.27916013  0.10725277  1
+  O  O18  1  0.75397881  0.77916012  0.10725276  1
+  O  O19  1  0.24602118  0.22083988  0.60725276  1
+  O  O20  1  0.52006193  0.86941072  0.60146992  1
+  O  O21  1  0.47993806  0.13058931  0.10146991  1
+  O  O22  1  0.02006193  0.63058929  0.10146992  1
+  O  O23  1  0.97993805  0.36941071  0.60146992  1

@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_LiGaSBr2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.35016722
+_cell_length_b   11.88860707
+_cell_length_c   7.11724044
+_cell_angle_alpha   90.00000804
+_cell_angle_beta   64.92054827
+_cell_angle_gamma   90.00000227
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiGaSBr2
+_chemical_formula_sum   'Li4 Ga4 S4 Br8'
+_cell_volume   563.29280966
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.14648571  0.11683713  0.61817233  1
+  Li  Li1  1  0.85351430  0.61683714  0.88182766  1
+  Li  Li2  1  0.85351429  0.88316287  0.38182767  1
+  Li  Li3  1  0.14648569  0.38316285  0.11817236  1
+  Ga  Ga4  1  0.67675964  0.22126093  0.65518309  1
+  Ga  Ga5  1  0.32324037  0.72126094  0.84481692  1
+  Ga  Ga6  1  0.32324036  0.77873907  0.34481691  1
+  Ga  Ga7  1  0.67675964  0.27873907  0.15518308  1
+  Br  Br8  1  1.00535050  0.30859686  0.52728614  1
+  Br  Br9  1  -0.00535050  0.80859687  0.97271386  1
+  Br  Br10  1  -0.00535050  0.69140314  0.47271386  1
+  Br  Br11  1  1.00535050  0.19140313  0.02728613  1
+  Br  Br12  1  0.77057608  0.03374364  0.71033525  1
+  Br  Br13  1  0.22942392  0.53374364  0.78966474  1
+  Br  Br14  1  0.22942393  0.96625636  0.28966475  1
+  Br  Br15  1  0.77057608  0.46625636  0.21033525  1
+  S  S16  1  0.51018923  0.31437605  0.95770567  1
+  S  S17  1  0.48981076  0.81437605  0.54229432  1
+  S  S18  1  0.48981076  0.68562395  0.04229433  1
+  S  S19  1  0.51018924  0.18562394  0.45770567  1

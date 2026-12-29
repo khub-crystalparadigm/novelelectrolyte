@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_LiGaBH3O5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.83325290
+_cell_length_b   4.83325291
+_cell_length_c   12.48659262
+_cell_angle_alpha   89.95122835
+_cell_angle_beta   89.95122363
+_cell_angle_gamma   119.81435049
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiGaBH3O5
+_chemical_formula_sum   'Li2 Ga2 B2 H6 O10'
+_cell_volume   253.08266584
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.99791114  0.99702128  0.84820070  1
+  Li  Li1  1  0.99702129  0.99791115  0.34820071  1
+  Ga  Ga2  1  0.33036838  0.66563382  0.72913652  1
+  Ga  Ga3  1  0.66563382  0.33036838  0.22913649  1
+  B  B4  1  0.66579733  0.33286775  0.78364818  1
+  B  B5  1  0.33286777  0.66579735  0.28364820  1
+  H  H6  1  0.53383446  0.76612363  0.55193241  1
+  H  H7  1  0.76612364  0.53383445  0.05193241  1
+  H  H8  1  0.89033697  0.10747378  0.03599095  1
+  H  H9  1  0.21759417  0.10658399  0.03596318  1
+  H  H10  1  0.10747378  0.89033697  0.53599094  1
+  H  H11  1  0.10658398  0.21759415  0.53596317  1
+  O  O12  1  0.99608135  0.99109278  0.00796991  1
+  O  O13  1  0.99109280  0.99608137  0.50796991  1
+  O  O14  1  0.31427721  0.65563664  0.58098492  1
+  O  O15  1  0.65563665  0.31427722  0.08098494  1
+  O  O16  1  0.66022703  0.61553760  0.78417747  1
+  O  O17  1  0.95336739  0.33735675  0.78502588  1
+  O  O18  1  0.38373196  0.04554556  0.78507988  1
+  O  O19  1  0.61553759  0.66022703  0.28417747  1
+  O  O20  1  0.33735674  0.95336737  0.28502588  1
+  O  O21  1  0.04554556  0.38373196  0.28507988  1

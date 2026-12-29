@@ -1,0 +1,65 @@
+target,feature,coefficient_per_scaled_unit,abs_coefficient
+distance_proxy,maximum neighbor distance variation,-3.237074459040946,3.237074459040946
+distance_proxy,min relative bond length,2.2346337906379508,2.2346337906379508
+distance_proxy,avg_dev neighbor distance variation,1.7742205857508795,1.7742205857508795
+distance_proxy,MagpieData mean CovalentRadius,1.3657388729003248,1.3657388729003248
+distance_proxy,MagpieData avg_dev Electronegativity,-1.2370873879715973,1.2370873879715973
+distance_proxy,mean CN_VoronoiNN,1.2335172560143333,1.2335172560143333
+distance_proxy,density,-1.1572127791824636,1.1572127791824636
+distance_proxy,MagpieData avg_dev NpValence,-1.0712992427602994,1.0712992427602994
+distance_proxy,vpa,0.9527495011338074,0.9527495011338074
+distance_proxy,MagpieData mean Number,0.9431827082151684,0.9431827082151684
+distance_proxy,MagpieData maximum MendeleevNumber,0.941726998048791,0.941726998048791
+distance_proxy,MagpieData mean NfValence,-0.8879824378923742,0.8879824378923742
+distance_proxy,MagpieData mean MendeleevNumber,-0.8452482853548606,0.8452482853548606
+distance_proxy,MagpieData minimum Number,0.8150294513771452,0.8150294513771452
+distance_proxy,MagpieData maximum NpUnfilled,-0.8002681579631552,0.8002681579631552
+distance_proxy,MagpieData mode NpUnfilled,-0.759728243494532,0.759728243494532
+distance_proxy,MagpieData mean NpUnfilled,0.7027563737661318,0.7027563737661318
+distance_proxy,MagpieData maximum NValence,0.6805650524514448,0.6805650524514448
+distance_proxy,MagpieData avg_dev Column,0.59824669789903,0.59824669789903
+distance_proxy,MagpieData minimum NUnfilled,0.5702548344053919,0.5702548344053919
+distance_proxy,MagpieData mode SpaceGroupNumber,0.5696110918906557,0.5696110918906557
+distance_proxy,MagpieData minimum Electronegativity,0.530090681088639,0.530090681088639
+distance_proxy,MagpieData mean NsValence,0.5106665586815388,0.5106665586815388
+distance_proxy,is_centrosymmetric,-0.49905630011317575,0.49905630011317575
+distance_proxy,MagpieData mean GSbandgap,0.4518088454633395,0.4518088454633395
+distance_proxy,MagpieData maximum NdValence,-0.4447363218188792,0.4447363218188792
+distance_proxy,MagpieData mean NUnfilled,-0.43448384837149673,0.43448384837149673
+distance_proxy,minimum CN_VoronoiNN,0.41013446371635603,0.41013446371635603
+distance_proxy,MagpieData mean Electronegativity,0.4069071778554452,0.4069071778554452
+distance_proxy,MagpieData avg_dev Row,0.3610030933307104,0.3610030933307104
+distance_proxy,mean absolute deviation in relative bond length,-0.3575143353344367,0.3575143353344367
+distance_proxy,MagpieData mode NsUnfilled,-0.32788781385727805,0.32788781385727805
+distance_proxy,MagpieData avg_dev CovalentRadius,0.31596681340342186,0.31596681340342186
+distance_proxy,max relative bond length,-0.2967807142118139,0.2967807142118139
+distance_proxy,MagpieData minimum MeltingT,-0.29292172521674775,0.29292172521674775
+distance_proxy,Band Gap E_g (eV),0.2928187923244974,0.2928187923244974
+distance_proxy,MagpieData mean NdValence,0.2780877217811311,0.2780877217811311
+distance_proxy,MagpieData maximum CovalentRadius,-0.26909043483175354,0.26909043483175354
+distance_proxy,MagpieData maximum Number,0.2596119445694654,0.2596119445694654
+distance_proxy,MagpieData avg_dev NpUnfilled,0.25604989061668526,0.25604989061668526
+distance_proxy,MagpieData avg_dev SpaceGroupNumber,0.24839076300044766,0.24839076300044766
+distance_proxy,MagpieData mode Electronegativity,-0.23395505831718771,0.23395505831718771
+distance_proxy,nsites,-0.21030324478718487,0.21030324478718487
+distance_proxy,MagpieData mode MendeleevNumber,0.205821654362587,0.205821654362587
+distance_proxy,packing fraction,-0.20177032479749726,0.20177032479749726
+distance_proxy,MagpieData maximum MeltingT,-0.20074624024215654,0.20074624024215654
+distance_proxy,maximum CN_VoronoiNN,-0.18288340611157664,0.18288340611157664
+distance_proxy,avg_dev CN_VoronoiNN,0.18115692455220303,0.18115692455220303
+distance_proxy,Form. Energy E_f (eV/atom),0.1743959948032964,0.1743959948032964
+distance_proxy,MagpieData avg_dev NValence,0.128767825391594,0.128767825391594
+distance_proxy,MagpieData maximum NfUnfilled,0.1271250663345494,0.1271250663345494
+distance_proxy,MagpieData maximum NUnfilled,-0.12546583244838053,0.12546583244838053
+distance_proxy,Bulk Modulus K (GPa),0.1235475282833473,0.1235475282833473
+distance_proxy,MagpieData maximum Electronegativity,-0.11736556657268056,0.11736556657268056
+distance_proxy,E_hull-m (eV/atom),-0.10290990124995662,0.10290990124995662
+distance_proxy,MagpieData maximum NdUnfilled,0.09722536644077229,0.09722536644077229
+distance_proxy,crystal_system_int,-0.08383598766919212,0.08383598766919212
+distance_proxy,Metal Prob.,0.06707032713536838,0.06707032713536838
+distance_proxy,spacegroup_num,0.0548696568610724,0.0548696568610724
+distance_proxy,n_symmetry_ops,-0.04133944973402184,0.04133944973402184
+distance_proxy,MagpieData mode AtomicWeight,0.027188936501347825,0.027188936501347825
+distance_proxy,minimum neighbor distance variation,0.007126682841424238,0.007126682841424238
+distance_proxy,MagpieData maximum GSbandgap,-0.0037218403302150802,0.0037218403302150802
+distance_proxy,MagpieData maximum GSmagmom,0.0008578832386204313,0.0008578832386204313

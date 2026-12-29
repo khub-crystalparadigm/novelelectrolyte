@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_LiPmTa4O12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.70510797
+_cell_length_b   5.90517767
+_cell_length_c   8.53378152
+_cell_angle_alpha   83.51289064
+_cell_angle_beta   88.69162803
+_cell_angle_gamma   90.96056282
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiPmTa4O12
+_chemical_formula_sum   'Li1 Pm1 Ta4 O12'
+_cell_volume   235.48263140
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.50000001  -0.00000000  0.50000001  1
+  Pm  Pm1  1  0.50000000  0.50000001  0.49999999  1
+  Ta  Ta2  1  0.49154780  0.18565002  0.84500416  1
+  Ta  Ta3  1  0.50845219  0.81434997  0.15499584  1
+  Ta  Ta4  1  1.00497850  0.69583530  0.82690291  1
+  Ta  Ta5  1  -0.00497849  0.30416472  0.17309710  1
+  O  O6  1  0.32553679  0.18694522  0.64933405  1
+  O  O7  1  0.67446320  0.81305478  0.35066594  1
+  O  O8  1  0.21301324  0.38452984  0.94088337  1
+  O  O9  1  0.78698675  0.61547016  0.05911663  1
+  O  O10  1  0.28205086  0.88285279  0.94368519  1
+  O  O11  1  0.71794914  0.11714720  0.05631480  1
+  O  O12  1  0.21418216  0.71738989  0.63891490  1
+  O  O13  1  0.78581785  0.28261011  0.36108510  1
+  O  O14  1  0.73135495  0.45393203  0.75990601  1
+  O  O15  1  0.26864504  0.54606797  0.24009400  1
+  O  O16  1  0.76690604  0.94570319  0.77678789  1
+  O  O17  1  0.23309395  0.05429682  0.22321211  1

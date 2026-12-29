@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Li3TmFeF8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.72116965
+_cell_length_b   5.40679162
+_cell_length_c   8.84724088
+_cell_angle_alpha   90.00000008
+_cell_angle_beta   90.00000675
+_cell_angle_gamma   89.99999582
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li3TmFeF8
+_chemical_formula_sum   'Li6 Tm2 Fe2 F16'
+_cell_volume   321.50841252
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.50000002  0.23533732  0.47484247  1
+  Li  Li1  1  -0.00000002  0.76466268  -0.02515753  1
+  Li  Li2  1  0.24791000  0.68255730  0.43512812  1
+  Li  Li3  1  0.75209008  0.68255729  0.43512815  1
+  Li  Li4  1  0.25209001  0.31744270  0.93512811  1
+  Li  Li5  1  0.74790991  0.31744272  0.93512815  1
+  Fe  Fe6  1  -0.00000004  0.09829586  0.66067772  1
+  Fe  Fe7  1  0.50000002  0.90170414  0.16067770  1
+  Tm  Tm8  1  0.50000000  0.77854506  0.77517875  1
+  Tm  Tm9  1  0.00000001  0.22145494  0.27517874  1
+  F  F10  1  -0.00000003  0.12162914  0.01977391  1
+  F  F11  1  0.50000003  0.87837085  0.51977391  1
+  F  F12  1  0.20571951  0.63080549  0.84048162  1
+  F  F13  1  0.79428049  0.63080544  0.84048159  1
+  F  F14  1  0.29428048  0.36919451  0.34048162  1
+  F  F15  1  0.70571949  0.36919457  0.34048159  1
+  F  F16  1  0.49999998  0.45604327  0.64064628  1
+  F  F17  1  0.00000001  0.54395672  0.14064628  1
+  F  F18  1  0.50000004  0.61879011  0.01866316  1
+  F  F19  1  -0.00000004  0.38120988  0.51866315  1
+  F  F20  1  0.24181369  0.91406059  0.25502998  1
+  F  F21  1  0.75818632  0.91406061  0.25503000  1
+  F  F22  1  0.25818631  0.08593941  0.75502998  1
+  F  F23  1  0.74181369  0.08593939  0.75503001  1
+  F  F24  1  0.49999996  0.11912427  0.98013827  1
+  F  F25  1  0.00000004  0.88087572  0.48013825  1

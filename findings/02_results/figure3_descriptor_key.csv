@@ -1,0 +1,45 @@
+Index,Feature
+1,nsites
+2,E_hull-m (eV/atom)
+3,Form. Energy E_f (eV/atom)
+4,Band Gap E_g (eV)
+5,Bulk Modulus K (GPa)
+6,Metal Prob.
+7,density
+8,vpa
+9,packing fraction
+10,spacegroup_num
+11,is_centrosymmetric
+12,mean absolute deviation in relative bond length
+13,max relative bond length
+14,minimum neighbor distance variation
+15,maximum neighbor distance variation
+16,avg_dev neighbor distance variation
+17,MagpieData minimum Number
+18,MagpieData maximum Number
+19,MagpieData maximum MendeleevNumber
+20,MagpieData mode MendeleevNumber
+21,MagpieData maximum MeltingT
+22,MagpieData maximum CovalentRadius
+23,MagpieData minimum Electronegativity
+24,MagpieData maximum Electronegativity
+25,MagpieData minimum NsValence
+26,MagpieData maximum NdValence
+27,MagpieData mean NdValence
+28,MagpieData maximum NValence
+29,MagpieData avg_dev NValence
+30,MagpieData mode NsUnfilled
+31,MagpieData maximum NpUnfilled
+32,MagpieData avg_dev NpUnfilled
+33,MagpieData mode NpUnfilled
+34,MagpieData maximum NdUnfilled
+35,MagpieData maximum NfUnfilled
+36,MagpieData minimum NUnfilled
+37,MagpieData maximum NUnfilled
+38,MagpieData mean NUnfilled
+39,MagpieData maximum GSbandgap
+40,MagpieData maximum GSmagmom
+41,MagpieData avg_dev SpaceGroupNumber
+42,minimum CN_VoronoiNN
+43,maximum CN_VoronoiNN
+44,mean CN_VoronoiNN

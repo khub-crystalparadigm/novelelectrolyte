@@ -1,0 +1,53 @@
+# generated using pymatgen
+data_LiSmSnCl6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   11.76973305
+_cell_length_b   11.76973336
+_cell_length_c   6.42574536
+_cell_angle_alpha   89.99999998
+_cell_angle_beta   90.00000088
+_cell_angle_gamma   120.00000022
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiSmSnCl6
+_chemical_formula_sum   'Li3 Sm3 Sn3 Cl18'
+_cell_volume   770.88106599
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.32913228  -0.00000000  0.50000000  1
+  Li  Li1  1  0.67086773  0.67086773  0.50000000  1
+  Li  Li2  1  -0.00000000  0.32913227  0.50000000  1
+  Sn  Sn3  1  0.65191413  -0.00000000  0.00000000  1
+  Sn  Sn4  1  0.34808587  0.34808588  0.00000001  1
+  Sn  Sn5  1  0.00000000  0.65191413  0.00000001  1
+  Sm  Sm6  1  -0.00000000  -0.00000001  0.00000001  1
+  Sm  Sm7  1  0.66666667  0.33333334  0.49787773  1
+  Sm  Sm8  1  0.33333333  0.66666666  0.50212227  1
+  Cl  Cl9  1  0.22206470  0.11425581  0.23583429  1
+  Cl  Cl10  1  0.89219111  0.77793530  0.23583429  1
+  Cl  Cl11  1  0.88574420  0.10780889  0.23583429  1
+  Cl  Cl12  1  0.77793530  0.89219111  0.76416571  1
+  Cl  Cl13  1  0.11425581  0.22206470  0.76416570  1
+  Cl  Cl14  1  0.10780889  0.88574420  0.76416571  1
+  Cl  Cl15  1  0.88767792  0.41612846  0.27503641  1
+  Cl  Cl16  1  0.52845054  0.11232207  0.27503641  1
+  Cl  Cl17  1  0.58387154  0.47154945  0.27503641  1
+  Cl  Cl18  1  0.11232208  0.52845055  0.72496360  1
+  Cl  Cl19  1  0.41612847  0.88767793  0.72496359  1
+  Cl  Cl20  1  0.47154945  0.58387153  0.72496359  1
+  Cl  Cl21  1  0.44189395  0.21624160  0.71942482  1
+  Cl  Cl22  1  0.77434765  0.55810605  0.71942482  1
+  Cl  Cl23  1  0.78375840  0.22565235  0.71942482  1
+  Cl  Cl24  1  0.55810605  0.77434765  0.28057517  1
+  Cl  Cl25  1  0.21624160  0.44189395  0.28057518  1
+  Cl  Cl26  1  0.22565235  0.78375840  0.28057517  1

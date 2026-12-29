@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_SrLi2GeO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.18642110
+_cell_length_b   5.18642094
+_cell_length_c   12.82702496
+_cell_angle_alpha   90.00000618
+_cell_angle_beta   89.99999594
+_cell_angle_gamma   120.00000563
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrLi2GeO4
+_chemical_formula_sum   'Sr3 Li6 Ge3 O12'
+_cell_volume   298.80790657
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.75400165  0.08717983  0.91715418  1
+  Sr  Sr1  1  0.33317818  0.24599835  0.58382084  1
+  Sr  Sr2  1  0.91282017  0.66682182  0.25048750  1
+  Li  Li3  1  0.99352337  0.73849770  0.00475514  1
+  Li  Li4  1  0.74497432  0.00647663  0.67142181  1
+  Li  Li5  1  0.26150230  0.25502567  0.33808847  1
+  Li  Li6  1  0.40646858  0.32821074  0.82943305  1
+  Li  Li7  1  0.92174216  0.59353142  0.49609972  1
+  Li  Li8  1  0.67178926  0.07825784  0.16276638  1
+  Ge  Ge9  1  0.05092748  0.66673602  0.75084913  1
+  Ge  Ge10  1  0.61580855  0.94907252  0.41751580  1
+  Ge  Ge11  1  0.33326399  0.38419147  0.08418246  1
+  O  O12  1  0.82699401  0.62646834  0.86177682  1
+  O  O13  1  0.79947432  0.17300598  0.52844348  1
+  O  O14  1  0.37353166  0.20052566  0.19511015  1
+  O  O15  1  0.29391718  0.15967629  0.97345033  1
+  O  O16  1  0.86575912  0.70608283  0.64011700  1
+  O  O17  1  0.84032371  0.13424088  0.30678366  1
+  O  O18  1  0.41535125  0.98905690  0.75250343  1
+  O  O19  1  0.57370565  0.58464875  0.41917010  1
+  O  O20  1  0.01094310  0.42629435  0.08583677  1
+  O  O21  1  0.09284592  0.34423982  0.74911126  1
+  O  O22  1  0.25139390  0.90715408  0.41577792  1
+  O  O23  1  0.65576018  0.74860610  0.08244459  1

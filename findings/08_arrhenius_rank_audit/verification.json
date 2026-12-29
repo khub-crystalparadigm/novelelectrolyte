@@ -1,0 +1,30 @@
+{
+  "label_audit": {
+    "original_positive": 572,
+    "original_negative": 7434,
+    "BVSE_positive": 368,
+    "BVSE_negative": 6843,
+    "BVSE_unlabeled": 795,
+    "matches_existing_model_labels": true,
+    "geometric_max_abs_discrepancy_A_inv": 4.440892098500626e-16,
+    "BVSE_data_sha256_note": "Joined the prior 0.20 angstrom grid calculation by material ID."
+  },
+  "prefactor_and_shortlist": {
+    "checked_CIFs": 15,
+    "max_distance_error_A": 0.0,
+    "tested_common_A_scale_factors": [
+      0.1,
+      1,
+      10,
+      100
+    ],
+    "paired_material_order": [
+      "mv-31101918",
+      "mv-24017951",
+      "mv-24017957",
+      "mv-24017966",
+      "mv-24017969",
+      "mv-24017972"
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Na4Li2WO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.56253871
+_cell_length_b   9.22470453
+_cell_length_c   6.10934536
+_cell_angle_alpha   89.99999845
+_cell_angle_beta   124.01626838
+_cell_angle_gamma   89.99999859
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na4Li2WO6
+_chemical_formula_sum   'Na8 Li4 W2 O12'
+_cell_volume   306.55614895
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.01514795  0.67676881  0.49443227  1
+  Na  Na1  1  0.48485205  0.17676882  0.50556773  1
+  Na  Na2  1  0.98485205  0.32323119  0.50556773  1
+  Na  Na3  1  0.51514795  0.82323119  0.49443227  1
+  Na  Na4  1  0.75124987  0.01132700  0.31445831  1
+  Na  Na5  1  0.74875012  0.51132700  0.68554168  1
+  Na  Na6  1  0.24875013  0.98867300  0.68554169  1
+  Na  Na7  1  0.25124988  0.48867300  0.31445833  1
+  Li  Li8  1  0.70641193  0.76859922  0.00694456  1
+  Li  Li9  1  0.79358806  0.26859923  0.99305544  1
+  Li  Li10  1  0.29358807  0.23140078  0.99305544  1
+  Li  Li11  1  0.20641193  0.73140076  0.00694455  1
+  W  W12  1  0.49999999  0.50000001  -0.00000000  1
+  W  W13  1  0.00000001  -0.00000001  0.00000000  1
+  O  O14  1  0.35006249  0.02328449  0.14061603  1
+  O  O15  1  0.14993750  0.52328448  0.85938396  1
+  O  O16  1  0.64993750  0.97671552  0.85938396  1
+  O  O17  1  0.85006251  0.47671552  0.14061604  1
+  O  O18  1  0.03608360  0.13381248  0.27244621  1
+  O  O19  1  0.46391640  0.63381248  0.72755378  1
+  O  O20  1  0.96391640  0.86618753  0.72755379  1
+  O  O21  1  0.53608360  0.36618752  0.27244623  1
+  O  O22  1  0.56866772  0.66869971  0.23020149  1
+  O  O23  1  0.93133228  0.16869971  0.76979851  1
+  O  O24  1  0.43133228  0.33130029  0.76979851  1
+  O  O25  1  0.06866772  0.83130029  0.23020149  1

@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_CsLiTiO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.45320778
+_cell_length_b   5.54004529
+_cell_length_c   7.57608431
+_cell_angle_alpha   111.44619222
+_cell_angle_beta   90.24014181
+_cell_angle_gamma   89.34318293
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsLiTiO3
+_chemical_formula_sum   'Cs2 Li2 Ti2 O6'
+_cell_volume   213.01979507
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.25000000  0.26112288  0.52224575  1
+  Cs  Cs1  1  0.75000000  0.73887713  0.47775426  1
+  Li  Li2  1  0.25000000  0.52188345  0.04376689  1
+  Li  Li3  1  0.75000000  0.47811655  0.95623311  1
+  O  O4  1  0.25000001  0.83218595  0.66437190  1
+  O  O5  1  0.75000000  0.16781405  0.33562810  1
+  O  O6  1  0.49771756  0.76920225  0.00598157  1
+  O  O7  1  0.00228245  0.23677932  0.00598158  1
+  O  O8  1  0.50228246  0.23079773  0.99401842  1
+  O  O9  1  0.99771754  0.76322069  0.99401841  1
+  Ti  Ti10  1  0.24999999  0.95712938  0.91425876  1
+  Ti  Ti11  1  0.75000000  0.04287061  0.08574124  1

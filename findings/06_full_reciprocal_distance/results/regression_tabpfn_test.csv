@@ -1,0 +1,2 @@
+model,strategy,MAE_A_inv,RMSE_A_inv,R2,F1_after_numeric_cutoff
+TabPFN-v2,Full training context,0.005702332585943679,0.01740089026300496,0.9779138422452285,0.9344978165938864

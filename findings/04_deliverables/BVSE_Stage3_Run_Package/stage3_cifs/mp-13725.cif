@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Li3PO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.92658627
+_cell_length_b   5.29430886
+_cell_length_c   6.17738388
+_cell_angle_alpha   89.99999818
+_cell_angle_beta   89.99999926
+_cell_angle_gamma   89.99999829
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li3PO4
+_chemical_formula_sum   'Li6 P2 O8'
+_cell_volume   161.12389642
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.50937235  0.84453616  -0.00000000  1
+  Li  Li1  1  0.00937235  0.15546383  0.50000000  1
+  Li  Li2  1  0.50829406  0.32643671  0.25287990  1
+  Li  Li3  1  0.00829406  0.67356328  0.24712010  1
+  Li  Li4  1  0.00829406  0.67356328  0.75287990  1
+  Li  Li5  1  0.50829406  0.32643671  0.74712010  1
+  P  P6  1  0.50125793  0.82422158  0.50000000  1
+  P  P7  1  0.00125790  0.17577842  -0.00000000  1
+  O  O8  1  0.10705341  0.31353587  0.79283555  1
+  O  O9  1  0.60220563  0.10354498  0.50000000  1
+  O  O10  1  0.18536916  0.81842662  0.50000000  1
+  O  O11  1  0.68536918  0.18157338  0.00000000  1
+  O  O12  1  0.60705341  0.68646413  0.29283555  1
+  O  O13  1  0.10705341  0.31353587  0.20716445  1
+  O  O14  1  0.10220563  0.89645502  0.00000000  1
+  O  O15  1  0.60705341  0.68646413  0.70716445  1

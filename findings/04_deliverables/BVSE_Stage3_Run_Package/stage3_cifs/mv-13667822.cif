@@ -1,0 +1,53 @@
+# generated using pymatgen
+data_Li2Zn6PbBr18
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.92510024
+_cell_length_b   9.92509966
+_cell_length_c   11.06818451
+_cell_angle_alpha   63.36137774
+_cell_angle_beta   63.36137406
+_cell_angle_gamma   59.99999700
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2Zn6PbBr18
+_chemical_formula_sum   'Li2 Zn6 Pb1 Br18'
+_cell_volume   807.83218467
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Br  Br0  1  0.68200318  0.09039267  0.30417714  1
+  Br  Br1  1  0.92342702  0.68200317  0.30417715  1
+  Br  Br2  1  0.09039264  0.92342703  0.30417715  1
+  Br  Br3  1  0.31799683  0.90960735  0.69582286  1
+  Br  Br4  1  0.07657298  0.31799684  0.69582285  1
+  Br  Br5  1  0.90960736  0.07657297  0.69582285  1
+  Br  Br6  1  0.57267653  0.16807401  0.01168509  1
+  Br  Br7  1  0.24756437  0.57267657  0.01168507  1
+  Br  Br8  1  0.16807398  0.24756438  0.01168508  1
+  Br  Br9  1  0.42732345  0.83192601  0.98831491  1
+  Br  Br10  1  0.75243563  0.42732346  0.98831491  1
+  Br  Br11  1  0.83192603  0.75243561  0.98831494  1
+  Br  Br12  1  0.85757238  0.34190059  0.32748920  1
+  Br  Br13  1  0.47303779  0.85757245  0.32748919  1
+  Br  Br14  1  0.34190059  0.47303780  0.32748920  1
+  Br  Br15  1  0.14242761  0.65809942  0.67251080  1
+  Br  Br16  1  0.52696217  0.14242763  0.67251079  1
+  Br  Br17  1  0.65809942  0.52696221  0.67251080  1
+  Li  Li18  1  0.73612752  0.73612744  0.79161737  1
+  Li  Li19  1  0.26387255  0.26387238  0.20838267  1
+  Zn  Zn20  1  0.90918822  0.19203150  0.17182000  1
+  Zn  Zn21  1  0.72696028  0.90918821  0.17182000  1
+  Zn  Zn22  1  0.19203149  0.72696028  0.17181999  1
+  Zn  Zn23  1  0.09081177  0.80796851  0.82817999  1
+  Zn  Zn24  1  0.27303972  0.09081178  0.82818000  1
+  Zn  Zn25  1  0.80796851  0.27303972  0.82817999  1
+  Pb  Pb26  1  0.49999999  0.50000000  0.50000000  1

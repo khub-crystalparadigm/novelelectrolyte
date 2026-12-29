@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_LiAlO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.90788452
+_cell_length_b   4.90776259
+_cell_length_c   5.09288811
+_cell_angle_alpha   80.74789021
+_cell_angle_beta   71.24331375
+_cell_angle_gamma   59.99918335
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiAlO2
+_chemical_formula_sum   'Li3 Al3 O6'
+_cell_volume   100.59347291
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  -0.00029380  0.00000000  -0.00009210  1
+  Li  Li1  1  0.66653124  0.66701666  1.00025649  1
+  Li  Li2  1  0.33354791  0.33298334  1.00025648  1
+  Al  Al3  1  0.50014157  0.00000001  0.49970040  1
+  Al  Al4  1  0.16663822  0.66667287  0.50010838  1
+  Al  Al5  1  0.83331110  0.33332712  0.50010838  1
+  O  O6  1  0.76147271  -0.00000000  0.71470442  1
+  O  O7  1  0.23666058  0.00000000  0.28706118  1
+  O  O8  1  0.42928258  0.66680149  0.71196304  1
+  O  O9  1  0.09608407  0.33319850  0.71196305  1
+  O  O10  1  0.57209906  0.33253271  0.28689815  1
+  O  O11  1  0.90463176  0.66746730  0.28689815  1

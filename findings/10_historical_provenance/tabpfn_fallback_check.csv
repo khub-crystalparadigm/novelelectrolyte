@@ -1,0 +1,13 @@
+metric,archived,fallback,matches
+Optimal Threshold (Val),0.25,0.25,True
+Val F1 at tau*,0.9398907103825136,0.9398907103825137,True
+Test Precision (tau=0.5),0.9080459770114944,0.9080459770114943,True
+Test Recall (tau=0.5),0.9186046511627908,0.9186046511627907,True
+Test F1 (tau=0.5),0.9132947976878611,0.9132947976878613,True
+Test Confusion Matrix (tau=0.5),"[[1107, 8], [7, 79]]","[[1107, 8], [7, 79]]",True
+Test Precision (tau*),0.9148936170212766,0.9148936170212766,True
+Test Recall (tau*),1.0,1.0,True
+Test F1 (tau*),0.9555555555555556,0.9555555555555556,True
+Test Confusion Matrix (tau*),"[[1107, 8], [0, 86]]","[[1107, 8], [0, 86]]",True
+Test ROC-AUC,0.9994159974971322,0.9994159974971322,True
+Test PR-AUC,0.9928409056017012,0.9928409056017011,True

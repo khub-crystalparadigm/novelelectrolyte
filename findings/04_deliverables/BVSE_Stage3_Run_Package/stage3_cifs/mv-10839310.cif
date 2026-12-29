@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_LiCa2Cl5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.59686672
+_cell_length_b   7.19733085
+_cell_length_c   8.31302348
+_cell_angle_alpha   94.89254375
+_cell_angle_beta   113.37696992
+_cell_angle_gamma   89.99999488
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiCa2Cl5
+_chemical_formula_sum   'Li2 Ca4 Cl10'
+_cell_volume   360.73433908
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.00000000  -0.00000000  0.50000000  1
+  Li  Li1  1  0.50000000  0.50000000  0.50000000  1
+  Cl  Cl2  1  0.93314396  0.24999999  1.00000000  1
+  Cl  Cl3  1  0.06685604  0.74999999  0.99999999  1
+  Cl  Cl4  1  0.29978106  0.81729647  0.44293584  1
+  Cl  Cl5  1  0.85684522  0.68270353  0.55706417  1
+  Cl  Cl6  1  0.70021894  0.18270353  0.55706417  1
+  Cl  Cl7  1  0.14315478  0.31729647  0.44293583  1
+  Cl  Cl8  1  0.70986944  0.92011449  0.18376859  1
+  Cl  Cl9  1  0.52610086  0.57988551  0.81623141  1
+  Cl  Cl10  1  0.29013056  0.07988552  0.81623141  1
+  Cl  Cl11  1  0.47389914  0.42011449  0.18376859  1
+  Ca  Ca12  1  0.87291337  0.56714101  0.20359927  1
+  Ca  Ca13  1  0.66931411  0.93285899  0.79640074  1
+  Ca  Ca14  1  0.12708663  0.43285899  0.79640074  1
+  Ca  Ca15  1  0.33068589  0.06714101  0.20359926  1

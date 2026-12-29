@@ -1,0 +1,53 @@
+{
+  "stage3_distance_by_3D_barrier": {
+    "columns": [
+      "original selection",
+      "below 0.40 eV",
+      "at or above 0.40 eV",
+      "failed",
+      "total"
+    ],
+    "rows": [
+      [
+        "Selected",
+        33,
+        518,
+        21,
+        572
+      ],
+      [
+        "Outside selection",
+        335,
+        6325,
+        774,
+        7434
+      ]
+    ]
+  },
+  "paired_material_IDs": [
+    "mv-24017966",
+    "mv-24017972",
+    "mv-24017957",
+    "mv-31101918",
+    "mv-24017969",
+    "mv-24017951"
+  ],
+  "rank_correlations_exact_p": [
+    [
+      "E_1D",
+      -0.30425553170226594,
+      0.6
+    ],
+    [
+      "E_2D",
+      -0.30425553170226594,
+      0.6
+    ],
+    [
+      "E_3D",
+      -0.17393131069573456,
+      0.75
+    ]
+  ],
+  "abstract_words": 135
+}

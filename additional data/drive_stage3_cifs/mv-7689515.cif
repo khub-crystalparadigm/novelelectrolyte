@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_LiZn(NO3)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.04870708
+_cell_length_b   6.04870711
+_cell_length_c   6.04870633
+_cell_angle_alpha   97.71366110
+_cell_angle_beta   97.71364711
+_cell_angle_gamma   97.71364947
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiZn(NO3)3
+_chemical_formula_sum   'Li1 Zn1 N3 O9'
+_cell_volume   214.68880454
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.61820885  0.61820883  0.61820884  1
+  Zn  Zn1  1  -0.02204024  -0.02204025  -0.02204023  1
+  O  O2  1  0.04620850  -0.00893161  0.33442157  1
+  O  O3  1  -0.00893161  0.33442159  0.04620851  1
+  O  O4  1  0.33442156  0.04620850  -0.00893163  1
+  O  O5  1  0.82776548  0.69237273  0.39904981  1
+  O  O6  1  0.69237272  0.39904979  0.82776547  1
+  O  O7  1  0.39904981  0.82776548  0.69237271  1
+  O  O8  1  0.88357483  1.01052482  0.63626584  1
+  O  O9  1  1.01052483  0.63626584  0.88357480  1
+  O  O10  1  0.63626585  0.88357483  1.01052483  1
+  N  N11  1  -0.08024762  0.89422441  0.45440266  1
+  N  N12  1  0.89422440  0.45440265  -0.08024762  1
+  N  N13  1  0.45440267  -0.08024763  0.89422442  1

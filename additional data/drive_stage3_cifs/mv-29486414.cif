@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_LiSc(SiO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.69361015
+_cell_length_b   6.69361090
+_cell_length_c   5.38713771
+_cell_angle_alpha   75.70272181
+_cell_angle_beta   75.70271799
+_cell_angle_gamma   84.77516108
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiSc(SiO3)2
+_chemical_formula_sum   'Li2 Sc2 Si4 O12'
+_cell_volume   226.53129162
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.38437175  0.21057416  0.73014590  1
+  Si  Si1  1  0.78942585  0.61562826  0.76985408  1
+  Si  Si2  1  0.61562825  0.78942584  0.26985408  1
+  Si  Si3  1  0.21057416  0.38437175  0.23014591  1
+  Sc  Sc4  1  0.89266043  0.10733956  0.75000000  1
+  Sc  Sc5  1  0.10733957  0.89266043  0.25000000  1
+  Li  Li6  1  0.74992430  0.25007570  0.25000000  1
+  Li  Li7  1  0.25007570  0.74992429  0.75000000  1
+  O  O8  1  0.61948319  0.12657861  0.64214940  1
+  O  O9  1  0.87342139  0.38051680  0.85785059  1
+  O  O10  1  0.38051681  0.87342139  0.35785059  1
+  O  O11  1  0.12657861  0.61948319  0.14214941  1
+  O  O12  1  0.20543033  0.03490074  0.84487674  1
+  O  O13  1  0.96509926  0.79456965  0.65512327  1
+  O  O14  1  0.79456967  0.96509926  0.15512325  1
+  O  O15  1  0.03490074  0.20543034  0.34487675  1
+  O  O16  1  0.66932316  0.62818306  0.53239145  1
+  O  O17  1  0.37181694  0.33067685  -0.03239146  1
+  O  O18  1  0.33067686  0.37181693  0.46760854  1
+  O  O19  1  0.62818304  0.66932318  1.03239149  1

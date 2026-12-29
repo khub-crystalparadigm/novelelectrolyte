@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_LiGdO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.44826994
+_cell_length_b   5.44827013
+_cell_length_c   3.49634227
+_cell_angle_alpha   90.00000167
+_cell_angle_beta   90.00000030
+_cell_angle_gamma   90.00000401
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiGdO2
+_chemical_formula_sum   'Li2 Gd2 O4'
+_cell_volume   103.78418740
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Gd  Gd0  1  -0.00000001  0.50000000  0.67656778  1
+  Gd  Gd1  1  0.50000001  0.00000002  0.32343222  1
+  Li  Li2  1  0.50000000  0.50000000  -0.00000001  1
+  Li  Li3  1  -0.00000001  0.00000000  -0.00000001  1
+  O  O4  1  0.20326136  0.70326135  0.20079410  1
+  O  O5  1  0.29673864  0.20326136  0.79920591  1
+  O  O6  1  0.79673864  0.29673863  0.20079408  1
+  O  O7  1  0.70326136  0.79673863  0.79920591  1

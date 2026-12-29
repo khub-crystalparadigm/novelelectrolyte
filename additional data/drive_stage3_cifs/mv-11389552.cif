@@ -1,0 +1,49 @@
+# generated using pymatgen
+data_Li6Zn(SeO3)4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.19267803
+_cell_length_b   8.40324198
+_cell_length_c   8.22287070
+_cell_angle_alpha   115.94016770
+_cell_angle_beta   108.40585771
+_cell_angle_gamma   90.00000917
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li6Zn(SeO3)4
+_chemical_formula_sum   'Li6 Zn1 Se4 O12'
+_cell_volume   302.11464763
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn  Zn0  1  0.85719280  0.50000001  1.00000001  1
+  Li  Li1  1  0.62257427  0.77970225  0.31525013  1
+  Li  Li2  1  0.30732414  0.22029775  0.68474987  1
+  Li  Li3  1  0.15635980  0.38377407  0.39804289  1
+  Li  Li4  1  0.75831691  0.61622593  0.60195711  1
+  Li  Li5  1  0.69076201  0.17949930  0.46432203  1
+  Li  Li6  1  0.22643998  0.82050070  0.53567797  1
+  O  O7  1  0.56380587  0.37575655  0.40042859  1
+  O  O8  1  0.16337728  0.62424344  0.59957140  1
+  O  O9  1  0.64635459  0.52113726  0.18953075  1
+  O  O10  1  0.45682385  0.47886273  0.81046925  1
+  O  O11  1  0.98528533  0.79269297  0.27123270  1
+  O  O12  1  0.71405264  0.20730704  0.72876730  1
+  O  O13  1  0.64275772  0.84276177  0.58465823  1
+  O  O14  1  0.05809948  0.15723821  0.41534176  1
+  O  O15  1  0.41787979  0.96325443  0.26607006  1
+  O  O16  1  0.15180972  0.03674557  0.73392994  1
+  O  O17  1  0.13191470  0.38376461  0.14115482  1
+  O  O18  1  -0.00924012  0.61623539  0.85884518  1
+  Se  Se19  1  0.46433617  0.33566171  0.16261353  1
+  Se  Se20  1  0.30172264  0.66433831  0.83738648  1
+  Se  Se21  1  0.07179834  0.96133183  0.22034627  1
+  Se  Se22  1  0.85145209  0.03866819  0.77965374  1

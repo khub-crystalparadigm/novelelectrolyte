@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Li3TmBeF8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.46354462
+_cell_length_b   5.39808732
+_cell_length_c   8.39206567
+_cell_angle_alpha   89.99999774
+_cell_angle_beta   89.99999652
+_cell_angle_gamma   89.99999792
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li3TmBeF8
+_chemical_formula_sum   'Li6 Tm2 Be2 F16'
+_cell_volume   292.80570217
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.50000001  0.21378465  0.49325384  1
+  Li  Li1  1  -0.00000001  0.78621535  -0.00674617  1
+  Li  Li2  1  0.25078157  0.68656807  0.40113307  1
+  Li  Li3  1  0.74921843  0.68656806  0.40113309  1
+  Li  Li4  1  0.24921843  0.31343193  0.90113308  1
+  Li  Li5  1  0.75078157  0.31343193  0.90113307  1
+  Be  Be6  1  0.00000000  0.11761998  0.63012604  1
+  Be  Be7  1  0.50000001  0.88238003  0.13012603  1
+  Tm  Tm8  1  0.50000000  0.77968634  0.77943802  1
+  Tm  Tm9  1  -0.00000000  0.22031367  0.27943804  1
+  F  F10  1  0.00000000  0.16117415  0.02252726  1
+  F  F11  1  0.50000000  0.83882585  0.52252726  1
+  F  F12  1  0.20608377  0.64824182  0.85983588  1
+  F  F13  1  0.79391622  0.64824183  0.85983587  1
+  F  F14  1  0.29391623  0.35175817  0.35983587  1
+  F  F15  1  0.70608378  0.35175818  0.35983586  1
+  F  F16  1  0.50000000  0.40631058  0.70083617  1
+  F  F17  1  0.00000000  0.59368942  0.20083617  1
+  F  F18  1  0.50000000  0.62533355  0.05083353  1
+  F  F19  1  0.00000000  0.37466645  0.55083352  1
+  F  F20  1  0.29886496  0.92029893  0.22652173  1
+  F  F21  1  0.70113503  0.92029893  0.22652172  1
+  F  F22  1  0.20113504  0.07970107  0.72652172  1
+  F  F23  1  0.79886498  0.07970107  0.72652171  1
+  F  F24  1  0.49999999  0.07529727  0.97920381  1
+  F  F25  1  0.00000001  0.92470273  0.47920380  1

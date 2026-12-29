@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_CsLi2TaO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.25902806
+_cell_length_b   6.37266595
+_cell_length_c   6.53492352
+_cell_angle_alpha   80.74552198
+_cell_angle_beta   104.56232228
+_cell_angle_gamma   100.95739401
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsLi2TaO4
+_chemical_formula_sum   'Cs2 Li4 Ta2 O8'
+_cell_volume   324.50748340
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.95736540  0.87999435  0.34858822  1
+  Li  Li1  1  0.04263460  0.12000565  0.65141179  1
+  Li  Li2  1  0.79732147  0.19942653  0.88121610  1
+  Li  Li3  1  0.20267854  0.80057347  0.11878390  1
+  Cs  Cs4  1  0.34239854  0.67665722  0.65055137  1
+  Cs  Cs5  1  0.65760146  0.32334277  0.34944864  1
+  Ta  Ta6  1  0.83351581  0.73830780  0.81910625  1
+  Ta  Ta7  1  0.16648419  0.26169218  0.18089374  1
+  O  O8  1  1.00488733  0.19619164  0.35030017  1
+  O  O9  1  -0.00488732  0.80380836  0.64969983  1
+  O  O10  1  0.95522857  0.76399086  1.10061666  1
+  O  O11  1  0.04477142  0.23600913  -0.10061667  1
+  O  O12  1  0.69741776  0.95204616  0.72995741  1
+  O  O13  1  0.30258223  0.04795385  0.27004259  1
+  O  O14  1  0.70669160  0.46530160  0.79744100  1
+  O  O15  1  0.29330841  0.53469842  0.20255900  1

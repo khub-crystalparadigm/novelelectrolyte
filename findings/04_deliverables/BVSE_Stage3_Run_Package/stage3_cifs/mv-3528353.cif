@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_NaLi3WO5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.41185602
+_cell_length_b   5.41185585
+_cell_length_c   8.23226686
+_cell_angle_alpha   78.20986631
+_cell_angle_beta   78.20987416
+_cell_angle_gamma   75.96701232
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaLi3WO5
+_chemical_formula_sum   'Na2 Li6 W2 O10'
+_cell_volume   225.91599592
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.25113883  0.74886118  0.50000000  1
+  Na  Na1  1  0.74886118  0.25113882  0.50000000  1
+  Li  Li2  1  0.18737560  0.18737560  0.73327268  1
+  Li  Li3  1  0.81262440  0.81262440  0.26672732  1
+  Li  Li4  1  0.84420856  0.34858971  0.11500346  1
+  Li  Li5  1  0.34858971  0.84420856  0.11500346  1
+  Li  Li6  1  0.15579144  0.65141030  0.88499654  1
+  Li  Li7  1  0.65141029  0.15579144  0.88499654  1
+  O  O8  1  0.53595635  0.53595635  0.25633579  1
+  O  O9  1  0.46404365  0.46404365  0.74366421  1
+  O  O10  1  0.58488921  0.09626794  0.13696115  1
+  O  O11  1  0.09626794  0.58488921  0.13696116  1
+  O  O12  1  0.41511078  0.90373206  0.86303885  1
+  O  O13  1  0.90373207  0.41511078  0.86303885  1
+  O  O14  1  0.91518065  0.91518065  0.75067668  1
+  O  O15  1  0.08481936  0.08481936  0.24932331  1
+  O  O16  1  0.75294759  0.75294759  0.51010880  1
+  O  O17  1  0.24705242  0.24705242  0.48989120  1
+  W  W18  1  0.30907844  0.30907844  0.25601351  1
+  W  W19  1  0.69092154  0.69092155  0.74398650  1

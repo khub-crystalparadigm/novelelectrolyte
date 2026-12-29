@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_LiEr(CO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.27475464
+_cell_length_b   6.27475528
+_cell_length_c   6.58744006
+_cell_angle_alpha   101.30029086
+_cell_angle_beta   101.30030080
+_cell_angle_gamma   102.71159846
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiEr(CO3)2
+_chemical_formula_sum   'Li2 Er2 C4 O12'
+_cell_volume   240.22919179
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  C  C0  1  0.12779096  0.37484702  0.23474814  1
+  C  C1  1  0.62515297  0.87220904  0.26525186  1
+  C  C2  1  0.87220903  0.62515298  0.76525185  1
+  C  C3  1  0.37484704  0.12779096  0.73474814  1
+  Er  Er4  1  0.59405092  0.40594908  0.25000001  1
+  Er  Er5  1  0.40594909  0.59405092  0.74999998  1
+  Li  Li6  1  0.07241184  0.92758818  0.25000001  1
+  Li  Li7  1  0.92758816  0.07241182  0.74999999  1
+  O  O8  1  0.17353153  0.20531639  0.11982329  1
+  O  O9  1  0.79468360  0.82646848  0.38017672  1
+  O  O10  1  0.82646848  0.79468361  0.88017672  1
+  O  O11  1  0.20531641  0.17353153  0.61982329  1
+  O  O12  1  0.29672889  0.51228086  0.38919309  1
+  O  O13  1  0.48771915  0.70327111  0.11080691  1
+  O  O14  1  0.70327111  0.48771914  0.61080691  1
+  O  O15  1  0.51228084  0.29672888  0.88919308  1
+  O  O16  1  0.93422763  0.41152923  0.20133472  1
+  O  O17  1  0.58847079  0.06577236  0.29866529  1
+  O  O18  1  0.06577237  0.58847080  0.79866529  1
+  O  O19  1  0.41152921  0.93422763  0.70133471  1

@@ -1,0 +1,12 @@
+{
+  "material": "mv-31101918_supercell_3x2x2",
+  "cif": "mv-31101918_3x2x2.cif",
+  "temperature_K": 300.0,
+  "timestep_fs": 2.0,
+  "total_steps": 600000,
+  "trajectory_interval": 100,
+  "checkpoint_interval": 1000,
+  "completed_steps": 600000,
+  "trajectory_frames": 6001,
+  "status": "completed"
+}

@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_KLiHo2O4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.44460420
+_cell_length_b   6.00475419
+_cell_length_c   11.53902537
+_cell_angle_alpha   90.00000001
+_cell_angle_beta   90.00000077
+_cell_angle_gamma   106.66785634
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KLiHo2O4
+_chemical_formula_sum   'K2 Li2 Ho4 O8'
+_cell_volume   228.64501824
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ho  Ho0  1  0.62932758  0.25865517  0.68796729  1
+  Ho  Ho1  1  0.37067241  0.74134483  0.18796729  1
+  Ho  Ho2  1  0.36312930  0.72625860  0.80544743  1
+  Ho  Ho3  1  0.63687070  0.27374140  0.30544744  1
+  K  K4  1  0.89397128  0.78794258  0.49919000  1
+  K  K5  1  0.10602872  0.21205742  -0.00081000  1
+  Li  Li6  1  0.83076161  0.66152323  0.99695021  1
+  Li  Li7  1  0.16923838  0.33847677  0.49695021  1
+  O  O8  1  0.99477196  0.98954393  0.74358248  1
+  O  O9  1  0.00522803  0.01045607  0.24358247  1
+  O  O10  1  0.75395007  0.50790013  0.14575353  1
+  O  O11  1  0.24604994  0.49209988  0.64575354  1
+  O  O12  1  0.74633435  0.49266870  0.84989006  1
+  O  O13  1  0.25366565  0.50733128  0.34989006  1
+  O  O14  1  0.58838890  0.17677779  0.49581900  1
+  O  O15  1  0.41161111  0.82322222  -0.00418101  1

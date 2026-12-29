@@ -1,0 +1,2 @@
+TabPFN paired run: 4327 training, 1442 validation, 1442 test rows.
+{'target': 'distance_proxy', 'model': 'TabPFN-v2', 'strategy': 'Full context, validation cutoff', 'threshold': 0.44, 'validation_F1': 0.9074889867841409, 'F1': 0.8859649122807017, 'precision': 0.8559322033898306, 'recall': 0.9181818181818182, 'average_precision': 0.9760305364946567, 'ROC_AUC': 0.9976931476931478, 'TN': 1315, 'FP': 17, 'FN': 9, 'TP': 101}

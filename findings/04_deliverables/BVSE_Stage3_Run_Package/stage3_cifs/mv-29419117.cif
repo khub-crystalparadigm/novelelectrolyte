@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_LiPr(GeO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.92573340
+_cell_length_b   7.37075236
+_cell_length_c   7.37075137
+_cell_angle_alpha   84.72638538
+_cell_angle_beta   73.44830247
+_cell_angle_gamma   73.44831408
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiPr(GeO3)2
+_chemical_formula_sum   'Li2 Pr2 Ge4 O12'
+_cell_volume   295.78582502
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pr  Pr0  1  0.75000001  0.11154489  0.88845510  1
+  Pr  Pr1  1  0.25000005  0.88845509  0.11154488  1
+  Li  Li2  1  0.75000000  0.74623779  0.25376220  1
+  Li  Li3  1  0.25000000  0.25376221  0.74623779  1
+  O  O4  1  0.68044934  0.79032181  0.96603120  1
+  O  O5  1  0.81955062  0.03396884  0.20967820  1
+  O  O6  1  0.31955064  0.20967820  0.03396883  1
+  O  O7  1  0.18044934  0.96603117  0.79032180  1
+  O  O8  1  0.88138832  0.38095368  0.85512080  1
+  O  O9  1  0.61861167  0.14487919  0.61904632  1
+  O  O10  1  0.11861167  0.61904632  0.14487919  1
+  O  O11  1  0.38138832  0.85512082  0.38095366  1
+  O  O12  1  0.60924342  0.65214070  0.64006616  1
+  O  O13  1  0.89075659  0.35993384  0.34785930  1
+  O  O14  1  0.39075658  0.34785930  0.35993384  1
+  O  O15  1  0.10924340  0.64006615  0.65214071  1
+  Ge  Ge16  1  0.81420392  0.61778172  0.78517326  1
+  Ge  Ge17  1  0.68579608  0.21482672  0.38221829  1
+  Ge  Ge18  1  0.18579610  0.38221827  0.21482672  1
+  Ge  Ge19  1  0.31420391  0.78517329  0.61778174  1

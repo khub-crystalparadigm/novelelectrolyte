@@ -1,0 +1,58 @@
+{
+  "rows": 8006,
+  "source_columns_including_id": 169,
+  "removed_from_candidate_matrix": 8,
+  "numeric_candidate_columns": 161,
+  "constant_columns": 20,
+  "nonconstant_numeric_columns": 141,
+  "dropped_by_correlation": 97,
+  "retained_exact_original_order": 44,
+  "max_abs_value_difference": 6.617444900424222e-24,
+  "largest_abs_correlation_between_two_retained": 0.7311736693519689,
+  "reconstructions": {
+    "All 8,006 rows": {
+      "retained": 44,
+      "extra": [],
+      "missing": []
+    },
+    "Historical 70% training reconstruction": {
+      "retained": 46,
+      "extra": [
+        "MagpieData mean NpUnfilled",
+        "avg_dev CN_VoronoiNN"
+      ],
+      "missing": []
+    },
+    "Historical 60% training reconstruction": {
+      "retained": 46,
+      "extra": [
+        "MagpieData mean NpUnfilled",
+        "avg_dev CN_VoronoiNN"
+      ],
+      "missing": []
+    },
+    "New composition-grouped training": {
+      "retained": 42,
+      "extra": [],
+      "missing": [
+        "MagpieData maximum Electronegativity",
+        "MagpieData minimum NsValence"
+      ]
+    }
+  },
+  "trial_count": 168,
+  "smote_winners": {
+    "Val (Untouched)": {
+      "Gradient Boosting": "20%",
+      "Logistic Regression": "20%",
+      "Random Forest": "20%",
+      "XGBoost": "20%"
+    },
+    "Test (Untouched)": {
+      "Gradient Boosting": "20%",
+      "Logistic Regression": "20%",
+      "Random Forest": "20%",
+      "XGBoost": "20%"
+    }
+  }
+}

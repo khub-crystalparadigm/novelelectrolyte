@@ -1,0 +1,12 @@
+{
+  "material": "mv-24017972_supercell_2x2x1",
+  "input_structure": "mv-24017972_2x2x1.vasp",
+  "temperature_K": 300.0,
+  "timestep_fs": 2.0,
+  "total_steps": 600000,
+  "completed_steps": 600000,
+  "trajectory_interval": 100,
+  "chunk_steps": 1000,
+  "thermostat_tau_fs": 100.0,
+  "latest_chunk": "chunk_000599.traj"
+}

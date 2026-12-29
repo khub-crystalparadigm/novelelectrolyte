@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_KLiCO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.07104423
+_cell_length_b   5.70029467
+_cell_length_c   9.99813347
+_cell_angle_alpha   106.56291060
+_cell_angle_beta   107.67449319
+_cell_angle_gamma   89.99999190
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KLiCO3
+_chemical_formula_sum   'K4 Li4 C4 O12'
+_cell_volume   314.56925640
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.75000000  0.88744750  -0.00000000  1
+  Li  Li1  1  0.24999999  0.61255249  -0.00000001  1
+  Li  Li2  1  0.25000000  0.11255249  -0.00000000  1
+  Li  Li3  1  0.75000000  0.38744751  -0.00000000  1
+  C  C4  1  0.60998843  0.85998837  0.21997680  1
+  C  C5  1  0.89001160  0.64001161  0.78002321  1
+  C  C6  1  0.39001160  0.14001160  0.78002320  1
+  C  C7  1  0.10998841  0.35998841  0.21997681  1
+  K  K8  1  0.32529854  0.57529854  0.65059708  1
+  K  K9  1  0.17470146  0.92470146  0.34940292  1
+  K  K10  1  0.67470146  0.42470147  0.34940292  1
+  K  K11  1  0.82529854  0.07529854  0.65059708  1
+  O  O12  1  0.68087603  0.93087604  0.36175206  1
+  O  O13  1  0.81912398  0.56912397  0.63824796  1
+  O  O14  1  0.31912398  0.06912398  0.63824796  1
+  O  O15  1  0.18087602  0.43087602  0.36175205  1
+  O  O16  1  0.71811527  0.70065923  0.14633128  1
+  O  O17  1  0.42821598  0.94567207  0.14633127  1
+  O  O18  1  0.07178400  0.79934077  0.85366872  1
+  O  O19  1  0.78188472  0.55432794  0.85366871  1
+  O  O20  1  0.28188473  0.29934077  0.85366872  1
+  O  O21  1  0.57178399  0.05432794  0.85366872  1
+  O  O22  1  0.92821600  0.20065922  0.14633128  1
+  O  O23  1  0.21811527  0.44567205  0.14633128  1

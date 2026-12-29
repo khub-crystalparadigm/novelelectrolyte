@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_LiMgAlO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.88464249
+_cell_length_b   5.92949290
+_cell_length_c   5.27582299
+_cell_angle_alpha   57.49081176
+_cell_angle_beta   56.98453421
+_cell_angle_gamma   60.00220147
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiMgAlO3
+_chemical_formula_sum   'Li2 Mg2 Al2 O6'
+_cell_volume   124.46498812
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.74988183  0.07413528  0.74319311  1
+  Li  Li1  1  0.25011818  0.92586471  0.25680691  1
+  Mg  Mg2  1  0.40929191  0.75985468  0.75574083  1
+  Mg  Mg3  1  0.59070811  0.24014536  0.24425915  1
+  Al  Al4  1  0.08872362  0.41718910  0.74898559  1
+  Al  Al5  1  0.91127632  0.58281088  0.25101443  1
+  O  O6  1  0.38971109  0.11223929  0.73825542  1
+  O  O7  1  0.61028891  0.88776069  0.26174458  1
+  O  O8  1  0.08427085  0.71305316  0.77474860  1
+  O  O9  1  0.91572915  0.28694685  0.22525139  1
+  O  O10  1  0.77572290  0.42781136  0.73561789  1
+  O  O11  1  0.22427712  0.57218864  0.26438210  1

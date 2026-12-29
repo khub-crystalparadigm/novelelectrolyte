@@ -1,0 +1,7 @@
+# Keep supplied source files byte-identical for the checksum manifests.
+"additional data/**" -text
+"source_documents/**" -text
+*.traj filter=lfs diff=lfs merge=lfs -text
+*.ckpt filter=lfs diff=lfs merge=lfs -text
+"additional data/reference/nebBVSE122k.zip" filter=lfs diff=lfs merge=lfs -text
+"additional data/reference/initial_material_database_export.csv" filter=lfs diff=lfs merge=lfs -text

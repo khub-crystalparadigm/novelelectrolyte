@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_NaLi4TaO5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.04244727
+_cell_length_b   6.00831009
+_cell_length_c   5.96303391
+_cell_angle_alpha   122.04671921
+_cell_angle_beta   92.97321941
+_cell_angle_gamma   97.42186000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaLi4TaO5
+_chemical_formula_sum   'Na2 Li8 Ta2 O10'
+_cell_volume   239.69012305
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.55096724  0.34249239  0.16031143  1
+  Na  Na1  1  0.44903275  0.65750761  0.83968858  1
+  Li  Li2  1  0.12192551  0.09651620  0.69502351  1
+  Li  Li3  1  0.87807449  0.90348381  0.30497649  1
+  Li  Li4  1  0.09690976  0.60356762  0.20844668  1
+  Li  Li5  1  0.90309024  0.39643237  0.79155331  1
+  Li  Li6  1  0.39750093  0.87995784  0.55349864  1
+  Li  Li7  1  0.60249906  0.12004215  0.44650135  1
+  Li  Li8  1  0.87085005  0.34812490  0.33655953  1
+  Li  Li9  1  0.12914995  0.65187510  0.66344047  1
+  Ta  Ta10  1  0.80836077  0.85908971  0.79277622  1
+  Ta  Ta11  1  0.19163925  0.14091029  0.20722378  1
+  O  O12  1  0.64403360  0.94164293  0.62451706  1
+  O  O13  1  0.35596639  0.05835707  0.37548292  1
+  O  O14  1  0.95465240  0.74332196  0.49655937  1
+  O  O15  1  0.04534759  0.25667804  0.50344063  1
+  O  O16  1  0.02088146  0.77810040  0.00819437  1
+  O  O17  1  0.97911855  0.22189959  0.99180562  1
+  O  O18  1  0.29502234  0.01010455  0.87640710  1
+  O  O19  1  0.70497766  0.98989545  0.12359290  1
+  O  O20  1  0.28976012  0.51272496  0.35552430  1
+  O  O21  1  0.71023987  0.48727503  0.64447569  1

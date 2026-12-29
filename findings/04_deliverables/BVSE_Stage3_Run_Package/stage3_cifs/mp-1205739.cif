@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Li2SnF6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.04830003
+_cell_length_b   5.04829993
+_cell_length_c   4.64013806
+_cell_angle_alpha   90.00000318
+_cell_angle_beta   90.00000332
+_cell_angle_gamma   120.00000327
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2SnF6
+_chemical_formula_sum   'Li2 Sn1 F6'
+_cell_volume   102.41223113
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.66666698  0.33333302  0.50000000  1
+  Li  Li1  1  0.33333302  0.66666698  0.50000000  1
+  Sn  Sn2  1  -0.00000001  -0.00000000  -0.00000000  1
+  F  F3  1  0.32505204  0.32505204  0.25275177  1
+  F  F4  1  0.67494796  0.67494796  0.74724823  1
+  F  F5  1  0.67494795  0.00000000  0.25275177  1
+  F  F6  1  0.32505205  0.00000000  0.74724823  1
+  F  F7  1  0.00000000  0.67494795  0.25275177  1
+  F  F8  1  0.00000000  0.32505205  0.74724823  1

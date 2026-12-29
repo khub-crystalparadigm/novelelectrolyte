@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_Li2MnFe(BO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.17465904
+_cell_length_b   6.21353147
+_cell_length_c   7.98952598
+_cell_angle_alpha   78.88393726
+_cell_angle_beta   88.63841950
+_cell_angle_gamma   87.60703259
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2MnFe(BO3)2
+_chemical_formula_sum   'Li4 Mn2 Fe2 B4 O12'
+_cell_volume   251.81479057
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.91675176  0.52524084  0.14829991  1
+  Li  Li1  1  0.08330301  0.47457633  0.85156818  1
+  Li  Li2  1  0.41700352  0.02499571  0.65219838  1
+  Li  Li3  1  0.58311857  0.97499210  0.34786903  1
+  Mn  Mn4  1  0.09517496  0.74370660  0.49548470  1
+  Mn  Mn5  1  0.90493213  0.25649079  0.50435825  1
+  Fe  Fe6  1  0.40530404  0.75573290  0.01144996  1
+  Fe  Fe7  1  0.59370414  0.24335105  0.98850405  1
+  B  B8  1  0.09579987  0.09396051  0.16747852  1
+  B  B9  1  0.90395714  0.90617765  0.83237383  1
+  B  B10  1  0.40127506  0.41025202  0.32928647  1
+  B  B11  1  0.59905427  0.58990809  0.67088044  1
+  O  O12  1  0.98200740  0.25222743  0.04283892  1
+  O  O13  1  0.01801178  0.74795490  0.95702218  1
+  O  O14  1  0.95662186  0.00783232  0.31489710  1
+  O  O15  1  0.04321577  0.99229885  0.68500595  1
+  O  O16  1  0.35578744  0.02593982  0.14982653  1
+  O  O17  1  0.64402093  0.97396611  0.85012692  1
+  O  O18  1  0.54474558  0.50063868  0.18431830  1
+  O  O19  1  0.45594857  0.49976324  0.81616758  1
+  O  O20  1  0.50644162  0.24602642  0.45322999  1
+  O  O21  1  0.49359963  0.75388967  0.54688734  1
+  O  O22  1  0.14327982  0.48328190  0.34369563  1
+  O  O23  1  0.85693813  0.51679606  0.65623183  1

@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_K2Li2SiS4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.60411578
+_cell_length_b   6.92474334
+_cell_length_c   12.19858672
+_cell_angle_alpha   96.61024424
+_cell_angle_beta   99.09288140
+_cell_angle_gamma   122.77357089
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2Li2SiS4
+_chemical_formula_sum   'K4 Li4 Si2 S8'
+_cell_volume   517.48884513
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.28522514  0.03522512  0.07045024  1
+  K  K1  1  0.71477486  0.96477488  0.92954976  1
+  K  K2  1  0.45721057  0.20721058  0.41442116  1
+  K  K3  1  0.54278943  0.79278942  0.58557884  1
+  Si  Si4  1  0.12153017  0.87153017  0.74306032  1
+  Si  Si5  1  0.87846983  0.12846983  0.25693967  1
+  Li  Li6  1  0.89704155  0.64704149  0.29408305  1
+  Li  Li7  1  0.10295843  0.35295852  0.70591695  1
+  Li  Li8  1  0.64122937  0.39122929  0.78245850  1
+  Li  Li9  1  0.35877065  0.60877071  0.21754151  1
+  S  S10  1  0.22407401  0.70074058  0.84425306  1
+  S  S11  1  0.12017892  0.14351236  0.84425300  1
+  S  S12  1  0.77592598  0.29925942  0.15574694  1
+  S  S13  1  0.87982107  0.85648764  0.15574699  1
+  S  S14  1  0.34146306  0.05557554  0.64511774  1
+  S  S15  1  0.80365477  0.58954218  0.64511767  1
+  S  S16  1  0.65853697  0.94442447  0.35488226  1
+  S  S17  1  0.19634522  0.41045781  0.35488232  1

@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_NaLi(AlS2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.06270972
+_cell_length_b   6.06271012
+_cell_length_c   10.81748765
+_cell_angle_alpha   93.58068098
+_cell_angle_beta   93.58067571
+_cell_angle_gamma   115.99838109
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaLi(AlS2)2
+_chemical_formula_sum   'Na2 Li2 Al4 S8'
+_cell_volume   354.88610108
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.01657737  0.98342263  0.25000000  1
+  Na  Na1  1  0.98342263  0.01657737  0.75000000  1
+  Li  Li2  1  0.39468579  0.60531421  0.25000000  1
+  Li  Li3  1  0.60531421  0.39468579  0.75000000  1
+  S  S4  1  0.00999390  0.50933391  0.34355872  1
+  S  S5  1  0.49066608  0.99000612  0.15644128  1
+  S  S6  1  0.99000611  0.49066609  0.65644128  1
+  S  S7  1  0.50933392  0.00999391  0.84355872  1
+  S  S8  1  0.21141350  0.34963297  0.03832826  1
+  S  S9  1  0.65036704  0.78858650  0.46167174  1
+  S  S10  1  0.78858649  0.65036702  0.96167174  1
+  S  S11  1  0.34963296  0.21141350  0.53832826  1
+  Al  Al12  1  0.26699476  0.53967397  0.51500117  1
+  Al  Al13  1  0.46032603  0.73300522  0.98499884  1
+  Al  Al14  1  0.73300523  0.46032604  0.48499883  1
+  Al  Al15  1  0.53967397  0.26699476  0.01500117  1

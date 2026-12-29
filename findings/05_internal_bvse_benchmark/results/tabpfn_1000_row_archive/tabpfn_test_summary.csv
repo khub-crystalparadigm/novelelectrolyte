@@ -1,0 +1,2 @@
+target,model,strategy,threshold,validation_F1,F1,precision,recall,average_precision,ROC_AUC,TN,FP,FN,TP
+BVSE_3D,"TabPFN-v2 (1,000-row context)","1,000-row context + threshold tuning",0.15,0.39215686274509803,0.33783783783783783,0.3333333333333333,0.3424657534246575,0.2973494370297918,0.8722395108918619,1319,50,48,25

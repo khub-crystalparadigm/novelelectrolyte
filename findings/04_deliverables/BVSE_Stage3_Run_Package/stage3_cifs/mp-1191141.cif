@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_SrLi2SiO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.08018765
+_cell_length_b   5.08018765
+_cell_length_c   12.58589118
+_cell_angle_alpha   89.99998769
+_cell_angle_beta   90.00000809
+_cell_angle_gamma   119.99999797
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrLi2SiO4
+_chemical_formula_sum   'Sr3 Li6 Si3 O12'
+_cell_volume   281.30284366
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.41870368  -0.00000005  0.83333309  1
+  Sr  Sr1  1  0.58129627  0.58129627  0.50000000  1
+  Sr  Sr2  1  -0.00000005  0.41870368  0.16666691  1
+  Li  Li3  1  0.66414865  0.59188100  0.74551788  1
+  Li  Li4  1  0.92773232  0.33585138  0.41218398  1
+  Li  Li5  1  0.40811906  0.07226768  0.07885088  1
+  Li  Li6  1  0.33585138  0.92773232  0.58781602  1
+  Li  Li7  1  0.59188100  0.66414865  0.25448212  1
+  Li  Li8  1  0.07226768  0.40811906  0.92114912  1
+  Si  Si9  1  0.27740965  0.00000001  0.33333315  1
+  Si  Si10  1  0.72259039  0.72259039  -0.00000000  1
+  Si  Si11  1  0.00000001  0.27740965  0.66666686  1
+  O  O12  1  0.55052654  0.51480506  0.10620880  1
+  O  O13  1  0.96427923  0.44947337  0.77287579  1
+  O  O14  1  0.48519503  0.03572066  0.43954181  1
+  O  O15  1  0.44947337  0.96427923  0.22712421  1
+  O  O16  1  0.51480506  0.55052653  0.89379120  1
+  O  O17  1  0.03572066  0.48519503  0.56045819  1
+  O  O18  1  0.06692028  0.76092939  0.99601600  1
+  O  O19  1  0.69400916  0.93307974  0.66268216  1
+  O  O20  1  0.23907061  0.30599090  0.32934904  1
+  O  O21  1  0.93307975  0.69400916  0.33731784  1
+  O  O22  1  0.76092939  0.06692029  0.00398400  1
+  O  O23  1  0.30599090  0.23907061  0.67065096  1

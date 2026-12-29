@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_LiCaDyCl6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.32537507
+_cell_length_b   6.32537519
+_cell_length_c   12.01906907
+_cell_angle_alpha   89.99999982
+_cell_angle_beta   89.99999823
+_cell_angle_gamma   90.00000213
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiCaDyCl6
+_chemical_formula_sum   'Li2 Ca2 Dy2 Cl12'
+_cell_volume   480.88740706
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.50000000  0.50000000  0.83628256  1
+  Li  Li1  1  -0.00000000  -0.00000000  0.33628256  1
+  Ca  Ca2  1  0.50000001  0.50000000  0.49970616  1
+  Ca  Ca3  1  -0.00000001  -0.00000001  -0.00029384  1
+  Dy  Dy4  1  0.50000000  0.49999999  0.16611599  1
+  Dy  Dy5  1  0.00000000  -0.00000001  0.66611598  1
+  Cl  Cl6  1  0.19249085  0.80750915  0.49839387  1
+  Cl  Cl7  1  0.80750914  0.19249086  0.49839386  1
+  Cl  Cl8  1  0.69249086  0.69249086  -0.00160613  1
+  Cl  Cl9  1  0.30750915  0.30750915  -0.00160614  1
+  Cl  Cl10  1  0.20415034  0.79584966  0.82741620  1
+  Cl  Cl11  1  0.79584966  0.20415034  0.82741620  1
+  Cl  Cl12  1  0.70415034  0.70415034  0.32741619  1
+  Cl  Cl13  1  0.29584967  0.29584966  0.32741619  1
+  Cl  Cl14  1  0.79692335  0.20307665  0.17118759  1
+  Cl  Cl15  1  0.20307665  0.79692336  0.17118759  1
+  Cl  Cl16  1  0.29692335  0.29692335  0.67118759  1
+  Cl  Cl17  1  0.70307665  0.70307665  0.67118758  1

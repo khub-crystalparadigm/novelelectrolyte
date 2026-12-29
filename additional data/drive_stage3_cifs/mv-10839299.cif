@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_LiCd2F5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.43245609
+_cell_length_b   5.86703547
+_cell_length_c   6.76865333
+_cell_angle_alpha   94.20867023
+_cell_angle_beta   113.65917228
+_cell_angle_gamma   90.00000011
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiCd2F5
+_chemical_formula_sum   'Li2 Cd4 F10'
+_cell_volume   196.96536487
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.00000000  0.00000000  0.50000000  1
+  Li  Li1  1  0.50000000  0.50000000  0.50000000  1
+  F  F2  1  0.93783676  0.25000000  1.00000000  1
+  F  F3  1  0.06216324  0.75000000  1.00000000  1
+  F  F4  1  0.29917190  0.81905073  0.44362548  1
+  F  F5  1  0.85554642  0.68094928  0.55637452  1
+  F  F6  1  0.70082810  0.18094928  0.55637452  1
+  F  F7  1  0.14445358  0.31905072  0.44362548  1
+  F  F8  1  0.71542727  0.92006232  0.18312347  1
+  F  F9  1  0.53230380  0.57993768  0.81687652  1
+  F  F10  1  0.28457273  0.07993768  0.81687653  1
+  F  F11  1  0.46769620  0.42006232  0.18312347  1
+  Cd  Cd12  1  0.86653182  0.55966201  0.20444825  1
+  Cd  Cd13  1  0.66208357  0.94033799  0.79555175  1
+  Cd  Cd14  1  0.13346818  0.44033798  0.79555175  1
+  Cd  Cd15  1  0.33791643  0.05966201  0.20444825  1

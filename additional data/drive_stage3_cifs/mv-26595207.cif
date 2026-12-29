@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_NaLiSiS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   11.89505372
+_cell_length_b   7.45633428
+_cell_length_c   5.69049292
+_cell_angle_alpha   90.00000017
+_cell_angle_beta   90.00000009
+_cell_angle_gamma   90.00000118
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaLiSiS3
+_chemical_formula_sum   'Na4 Li4 Si4 S12'
+_cell_volume   504.70971564
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.25820975  0.88149901  -0.00291922  1
+  Na  Na1  1  0.74179025  0.11850099  0.49708079  1
+  Na  Na2  1  0.75820975  0.61850099  0.49708079  1
+  Na  Na3  1  0.24179025  0.38149900  -0.00291921  1
+  Li  Li4  1  0.08006785  0.61720143  0.52362724  1
+  Li  Li5  1  0.91993215  0.38279857  0.02362724  1
+  Li  Li6  1  0.58006785  0.88279857  0.02362725  1
+  Li  Li7  1  0.41993215  0.11720143  0.52362724  1
+  Si  Si8  1  0.45171359  0.63257978  0.49928315  1
+  Si  Si9  1  0.54828641  0.36742022  -0.00071685  1
+  Si  Si10  1  0.95171359  0.86742022  -0.00071685  1
+  Si  Si11  1  0.04828641  0.13257978  0.49928315  1
+  S  S12  1  0.45691608  0.60680727  0.11474455  1
+  S  S13  1  0.54308392  0.39319272  0.61474456  1
+  S  S14  1  0.95691608  0.89319272  0.61474457  1
+  S  S15  1  0.04308392  0.10680728  0.11474455  1
+  S  S16  1  0.28437735  0.63659631  0.60380305  1
+  S  S17  1  0.71562264  0.36340369  0.10380304  1
+  S  S18  1  0.78437735  0.86340369  0.10380305  1
+  S  S19  1  0.21562265  0.13659631  0.60380305  1
+  S  S20  1  0.55270508  0.85766723  0.57616122  1
+  S  S21  1  0.44729492  0.14233277  0.07616122  1
+  S  S22  1  0.05270508  0.64233278  0.07616121  1
+  S  S23  1  0.94729491  0.35766723  0.57616122  1

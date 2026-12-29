@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_LiTmCl4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.91268292
+_cell_length_b   6.55561471
+_cell_length_c   9.51291385
+_cell_angle_alpha   90.00000161
+_cell_angle_beta   102.23599031
+_cell_angle_gamma   89.99999765
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiTmCl4
+_chemical_formula_sum   'Li4 Tm4 Cl16'
+_cell_volume   604.14129917
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.12623548  0.78819780  0.32109867  1
+  Li  Li1  1  0.87376452  0.28819779  0.17890133  1
+  Li  Li2  1  0.87376452  0.21180221  0.67890133  1
+  Li  Li3  1  0.12623548  0.71180221  0.82109866  1
+  Tm  Tm4  1  0.31032765  0.23310298  0.66571949  1
+  Tm  Tm5  1  0.68967235  0.73310299  0.83428051  1
+  Tm  Tm6  1  0.68967235  0.76689701  0.33428051  1
+  Tm  Tm7  1  0.31032765  0.26689701  0.16571949  1
+  Cl  Cl8  1  0.44363012  0.55871740  0.79438063  1
+  Cl  Cl9  1  0.55636988  0.05871739  0.70561937  1
+  Cl  Cl10  1  0.55636988  0.44128261  0.20561937  1
+  Cl  Cl11  1  0.44363012  0.94128261  0.29438062  1
+  Cl  Cl12  1  0.18842896  0.90801946  0.56417037  1
+  Cl  Cl13  1  0.81157105  0.40801946  0.93582963  1
+  Cl  Cl14  1  0.81157105  0.09198055  0.43582964  1
+  Cl  Cl15  1  0.18842896  0.59198054  0.06417037  1
+  Cl  Cl16  1  0.08136858  0.40364665  0.68538665  1
+  Cl  Cl17  1  0.91863141  0.90364665  0.81461335  1
+  Cl  Cl18  1  0.91863141  0.59635335  0.31461335  1
+  Cl  Cl19  1  0.08136859  0.09635335  0.18538665  1
+  Cl  Cl20  1  0.31054088  0.41888745  0.42235606  1
+  Cl  Cl21  1  0.68945913  0.91888746  0.07764394  1
+  Cl  Cl22  1  0.68945913  0.58111254  0.57764394  1
+  Cl  Cl23  1  0.31054087  0.08111255  0.92235606  1

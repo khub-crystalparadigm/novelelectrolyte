@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_LiErGeCl6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.18102940
+_cell_length_b   8.04488226
+_cell_length_c   10.36574659
+_cell_angle_alpha   66.33363067
+_cell_angle_beta   69.73469179
+_cell_angle_gamma   63.49329906
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiErGeCl6
+_chemical_formula_sum   'Li2 Er2 Ge2 Cl12'
+_cell_volume   480.49431397
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.63253597  0.59528004  0.14036521  1
+  Li  Li1  1  0.36818455  0.40471497  0.85963234  1
+  Ge  Ge2  1  0.48563791  0.01068192  0.52701609  1
+  Ge  Ge3  1  1.02334085  -0.01067752  0.47299369  1
+  Er  Er4  1  0.00099986  0.50000175  0.49999810  1
+  Er  Er5  1  0.00019343  -0.00000173  0.00000056  1
+  Cl  Cl6  1  0.60723071  0.10142026  0.66014260  1
+  Cl  Cl7  1  0.36878839  0.89858286  0.33986151  1
+  Cl  Cl8  1  1.07494373  0.15297034  0.70241400  1
+  Cl  Cl9  1  -0.06966193  0.84702816  0.29758260  1
+  Cl  Cl10  1  0.88344108  0.38496995  0.34877075  1
+  Cl  Cl11  1  0.61718786  0.61503217  0.65122312  1
+  Cl  Cl12  1  0.62172088  0.24922479  0.00842416  1
+  Cl  Cl13  1  0.87936872  0.75077278  0.99157432  1
+  Cl  Cl14  1  0.12107765  0.61346733  0.65077379  1
+  Cl  Cl15  1  0.38531600  0.38653170  0.34922921  1
+  Cl  Cl16  1  0.37896874  0.75058219  0.99117243  1
+  Cl  Cl17  1  0.12072559  0.24941806  0.00882553  1

@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_CsLiZrO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   13.20857759
+_cell_length_b   3.39707498
+_cell_length_c   8.79665202
+_cell_angle_alpha   90.00000009
+_cell_angle_beta   90.00000114
+_cell_angle_gamma   90.00000111
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsLiZrO3
+_chemical_formula_sum   'Cs4 Li4 Zr4 O12'
+_cell_volume   394.71042466
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.73481276  0.25000000  0.46693844  1
+  Cs  Cs1  1  0.23481276  0.25000000  0.03306156  1
+  Cs  Cs2  1  0.26518724  0.75000000  0.53306156  1
+  Cs  Cs3  1  0.76518724  0.75000000  0.96693844  1
+  Zr  Zr4  1  0.51237099  0.25000000  0.16507851  1
+  Zr  Zr5  1  0.01237099  0.25000000  0.33492150  1
+  Zr  Zr6  1  0.48762901  0.75000000  0.83492150  1
+  Zr  Zr7  1  0.98762900  0.75000000  0.66507850  1
+  Li  Li8  1  0.99160124  0.25000000  0.91346615  1
+  Li  Li9  1  0.49160124  0.25000000  0.58653385  1
+  Li  Li10  1  0.00839876  0.75000000  0.08653385  1
+  Li  Li11  1  0.50839876  0.75000000  0.41346615  1
+  O  O12  1  0.57383437  0.25000000  0.93338145  1
+  O  O13  1  0.07383436  0.25000000  0.56661855  1
+  O  O14  1  0.42616563  0.75000001  0.06661854  1
+  O  O15  1  0.92616564  0.75000000  0.43338145  1
+  O  O16  1  0.94383353  0.25000000  0.12788216  1
+  O  O17  1  0.44383353  0.25000000  0.37211783  1
+  O  O18  1  0.05616647  0.74999999  0.87211783  1
+  O  O19  1  0.55616647  0.75000000  0.62788217  1
+  O  O20  1  0.89986615  0.25000000  0.73459107  1
+  O  O21  1  0.39986614  0.25000000  0.76540893  1
+  O  O22  1  0.10013386  0.75000000  0.26540893  1
+  O  O23  1  0.60013386  0.75000000  0.23459107  1

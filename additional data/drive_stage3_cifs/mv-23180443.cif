@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Li3TbCl6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.39379742
+_cell_length_b   6.39379754
+_cell_length_c   6.34466827
+_cell_angle_alpha   90.00000337
+_cell_angle_beta   89.99999791
+_cell_angle_gamma   120.00000215
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li3TbCl6
+_chemical_formula_sum   'Li3 Tb1 Cl6'
+_cell_volume   224.62458875
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tb  Tb0  1  0.00000002  0.00000001  0.00000000  1
+  Li  Li1  1  0.00000001  0.00000001  0.50000000  1
+  Li  Li2  1  0.33333332  0.66666667  0.50000000  1
+  Li  Li3  1  0.66666666  0.33333332  0.50000000  1
+  Cl  Cl4  1  0.67418205  -0.00000002  0.73609597  1
+  Cl  Cl5  1  0.32581788  0.32581790  0.73609595  1
+  Cl  Cl6  1  -0.00000004  0.67418207  0.73609596  1
+  Cl  Cl7  1  0.32581794  0.00000003  0.26390403  1
+  Cl  Cl8  1  0.67418212  0.67418209  0.26390405  1
+  Cl  Cl9  1  0.00000005  0.32581793  0.26390404  1

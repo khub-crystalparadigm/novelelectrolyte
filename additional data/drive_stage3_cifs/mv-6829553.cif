@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_SrLiAlO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.21146383
+_cell_length_b   6.21146447
+_cell_length_c   7.15117210
+_cell_angle_alpha   107.82208635
+_cell_angle_beta   107.82207506
+_cell_angle_gamma   128.75913693
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrLiAlO3
+_chemical_formula_sum   'Sr2 Li2 Al2 O6'
+_cell_volume   151.98206446
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.96566420  -0.02365322  0.79373684  1
+  Li  Li1  1  -0.02365323  0.96566420  0.29373683  1
+  Al  Al2  1  0.66787104  0.32958485  0.81157889  1
+  Al  Al3  1  0.32958488  0.66787105  0.31157893  1
+  Sr  Sr4  1  0.61680467  0.33481164  0.29339869  1
+  Sr  Sr5  1  0.33481166  0.61680469  0.79339870  1
+  O  O6  1  0.50223489  0.40464690  0.94617962  1
+  O  O7  1  0.40464690  0.50223489  0.44617961  1
+  O  O8  1  0.26970004  0.89337238  0.47175634  1
+  O  O9  1  0.89337236  0.26970004  0.97175632  1
+  O  O10  1  0.00923632  0.71092627  0.85094961  1
+  O  O11  1  0.71092628  0.00923631  0.35094962  1

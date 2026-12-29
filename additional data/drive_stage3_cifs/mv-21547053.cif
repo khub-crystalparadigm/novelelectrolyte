@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_BaLi2TiO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.37224236
+_cell_length_b   5.37224234
+_cell_length_c   13.33738592
+_cell_angle_alpha   89.99999186
+_cell_angle_beta   90.00003477
+_cell_angle_gamma   119.99998944
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaLi2TiO4
+_chemical_formula_sum   'Ba3 Li6 Ti3 O12'
+_cell_volume   333.35930943
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.74328640  0.07633421  0.91722981  1
+  Ba  Ba1  1  0.33304781  0.25671360  0.58389647  1
+  Ba  Ba2  1  0.92366579  0.66695219  0.25056314  1
+  Li  Li3  1  0.99125409  0.73503287  0.00486795  1
+  Li  Li4  1  0.74377877  0.00874590  0.67153463  1
+  Li  Li5  1  0.26496714  0.25622123  0.33820129  1
+  Li  Li6  1  0.40305028  0.32581021  0.82934338  1
+  Li  Li7  1  0.92275993  0.59694973  0.49601004  1
+  Li  Li8  1  0.67418980  0.07724007  0.16267671  1
+  Ti  Ti9  1  0.05009714  0.66685506  0.75082676  1
+  Ti  Ti10  1  0.61675793  0.94990286  0.41749344  1
+  Ti  Ti11  1  0.33314492  0.38324207  0.08416010  1
+  O  O12  1  0.82725584  0.62317434  0.86116716  1
+  O  O13  1  0.79591848  0.17274413  0.52783383  1
+  O  O14  1  0.37682564  0.20408151  0.19450049  1
+  O  O15  1  0.29042117  0.15986371  0.97413011  1
+  O  O16  1  0.86944253  0.70957883  0.64079677  1
+  O  O17  1  0.84013630  0.13055746  0.30746344  1
+  O  O18  1  0.41233830  0.99024121  0.75186258  1
+  O  O19  1  0.57790291  0.58766173  0.41852925  1
+  O  O20  1  0.00975883  0.42209709  0.08519591  1
+  O  O21  1  0.08928335  0.34367979  0.74960557  1
+  O  O22  1  0.25439644  0.91071664  0.41627224  1
+  O  O23  1  0.65632020  0.74560355  0.08293890  1

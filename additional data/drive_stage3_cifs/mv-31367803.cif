@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_LiBrO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.76721476
+_cell_length_b   5.99337977
+_cell_length_c   11.00777594
+_cell_angle_alpha   89.99999588
+_cell_angle_beta   90.03587822
+_cell_angle_gamma   89.99999033
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiBrO3
+_chemical_formula_sum   'Li4 Br4 O12'
+_cell_volume   380.48489251
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.25010533  0.57941872  0.12389515  1
+  Li  Li1  1  0.25010531  -0.07941872  0.62389515  1
+  Li  Li2  1  0.74989468  0.42058128  0.87610485  1
+  Li  Li3  1  0.74989467  0.07941873  0.37610485  1
+  Br  Br4  1  0.25000442  0.36658178  0.49263848  1
+  Br  Br5  1  0.25000442  0.13341822  -0.00736152  1
+  Br  Br6  1  0.74999559  0.63341822  0.50736151  1
+  Br  Br7  1  0.74999559  0.86658176  0.00736153  1
+  O  O8  1  0.25007739  0.24848762  0.63135561  1
+  O  O9  1  0.25007723  0.25151237  0.13135560  1
+  O  O10  1  0.74992263  0.75151238  0.36864439  1
+  O  O11  1  0.74992276  0.74848763  0.86864442  1
+  O  O12  1  0.51754692  0.75722690  0.07880589  1
+  O  O13  1  0.98250518  0.74278174  0.57889347  1
+  O  O14  1  0.01749482  0.24278170  0.92110646  1
+  O  O15  1  0.48245309  0.25722695  0.42119403  1
+  O  O16  1  0.48245308  0.24277310  0.92119411  1
+  O  O17  1  0.01749482  0.25721825  0.42110653  1
+  O  O18  1  0.98250517  0.75721830  0.07889350  1
+  O  O19  1  0.51754689  0.74277306  0.57880596  1

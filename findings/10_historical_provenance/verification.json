@@ -1,0 +1,78 @@
+{
+  "provenance": {
+    "archive_current_identical_to_initial_commit_after_line_ending_normalization": {
+      "tabpfn/training_dataset.csv": true,
+      "datasets/STAGE-3(8006).csv": true
+    },
+    "stage3_matches_original_bvse_named_upload": true,
+    "archive_sha256": {
+      "training_dataset": "a9dbd5a7512b9f0e0b71feb406a6b9d73057c0388b4f9fa0855b188ffd0de71e",
+      "stage3": "a2013878f7573010dc9e6cdab86ba0732306047e103d6994189ff0f6a8653c64"
+    },
+    "archive_label_matches": 8006,
+    "archive_positive": 572,
+    "max_abs_reciprocal_error_inverse_A": 4.440892098500626e-16,
+    "stratified_label_counts": {
+      "False": {
+        "0": 6325,
+        "1": 518
+      },
+      "True": {
+        "0": 335,
+        "1": 33
+      },
+      "failed": {
+        "0": 774,
+        "1": 21
+      }
+    },
+    "cif_distance_max_abs_error_A": 0.0,
+    "stage7_rows": 346,
+    "original_cif_shortlist_count": 15,
+    "original_cifs_in_15_lowest_reciprocal_ranks": 15,
+    "additional_ids_in_15_lowest_reciprocal_ranks": [],
+    "original_cifs_outside_15_lowest_reciprocal_ranks": [],
+    "stage7_rankable_finite_3D_barriers": 346,
+    "count_of_top_15_grid_ranks": 16,
+    "original_cifs_in_15_lowest_computed_3D_ranks": [
+      "mv-31101918"
+    ],
+    "shortlist_fine_3D_barriers_below_0.40_eV": 1,
+    "md_accepted_conductivity_range_S_per_cm": [
+      0.00014414,
+      0.013166791
+    ]
+  },
+  "historical_replay": {
+    "feature_count": 44,
+    "scikit_learn": "1.8.0",
+    "xgboost": "3.2.0",
+    "split_counts": {
+      "test": {
+        "size": 1201,
+        "sum": 86
+      },
+      "train": {
+        "size": 5604,
+        "sum": 400
+      },
+      "validation": {
+        "size": 1201,
+        "sum": 86
+      }
+    },
+    "synthetic_rows": {
+      "20": 901,
+      "30": 1837,
+      "40": 3086
+    },
+    "exact_test_f1_reproductions": 7,
+    "total_test_f1_comparisons": 24,
+    "largest_absolute_test_f1_delta": 0.024983563445101886,
+    "exact_threshold_reproductions": 23,
+    "historical_tabpfn_threshold_table_fallback_check": {
+      "metrics_matching_fallback": 12,
+      "total_compared": 12
+    }
+  }
+}

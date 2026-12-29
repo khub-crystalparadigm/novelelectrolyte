@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_LiCaAsO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.47467672
+_cell_length_b   5.47467638
+_cell_length_c   6.67977697
+_cell_angle_alpha   90.00000246
+_cell_angle_beta   90.00000053
+_cell_angle_gamma   112.79961864
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiCaAsO4
+_chemical_formula_sum   'Li2 Ca2 As2 O8'
+_cell_volume   184.56381737
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.00000000  0.00000001  0.50000000  1
+  Ca  Ca1  1  -0.00000001  0.00000000  0.00000000  1
+  Li  Li2  1  0.34193501  0.65806498  0.75000000  1
+  Li  Li3  1  0.65806499  0.34193502  0.25000001  1
+  O  O4  1  0.74484156  0.25515845  0.53653207  1
+  O  O5  1  0.25515845  0.74484154  0.46346792  1
+  O  O6  1  0.74484155  0.25515845  0.96346792  1
+  O  O7  1  0.25515845  0.74484155  0.03653207  1
+  O  O8  1  0.74556107  0.70239977  0.75000000  1
+  O  O9  1  0.70239974  0.74556105  0.25000000  1
+  O  O10  1  0.25443895  0.29760027  0.25000000  1
+  O  O11  1  0.29760025  0.25443894  0.75000000  1
+  As  As12  1  0.64179637  0.35820360  0.75000001  1
+  As  As13  1  0.35820361  0.64179637  0.25000000  1

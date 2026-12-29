@@ -1,0 +1,17 @@
+{
+  "material": "mv-24017957_supercell_2x2x1",
+  "cif": "mv-24017957_2x2x1.cif",
+  "supercell": "2x2x1",
+  "atoms": 72,
+  "li_atoms": 8,
+  "temperature_K": 300,
+  "timestep_fs": 2,
+  "total_steps": 600000,
+  "trajectory_interval": 100,
+  "checkpoint_interval": 1000,
+  "completed_steps": 600000,
+  "trajectory_frames": 6001,
+  "status": "completed",
+  "final_trajectory": "/content/drive/MyDrive/ssb/mv-24017957_supercell_2x2x1/results/mv-24017957_supercell_2x2x1_md.traj",
+  "trajectory_chunks": "/content/drive/MyDrive/ssb/mv-24017957_supercell_2x2x1/checkpoints/trajectory_chunks"
+}

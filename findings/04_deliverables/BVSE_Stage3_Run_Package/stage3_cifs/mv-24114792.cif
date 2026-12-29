@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_LiCaDyBr6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.90788806
+_cell_length_b   6.90788783
+_cell_length_c   13.92152975
+_cell_angle_alpha   90.00000503
+_cell_angle_beta   89.99999728
+_cell_angle_gamma   119.99999746
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiCaDyBr6
+_chemical_formula_sum   'Li2 Ca2 Dy2 Br12'
+_cell_volume   575.31827666
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.33333333  0.66666666  0.25000000  1
+  Li  Li1  1  0.66666667  0.33333333  0.75000000  1
+  Ca  Ca2  1  -0.00000000  -0.00000001  0.50000000  1
+  Ca  Ca3  1  -0.00000000  -0.00000000  -0.00000000  1
+  Dy  Dy4  1  0.66666666  0.33333335  0.25000000  1
+  Dy  Dy5  1  0.33333331  0.66666664  0.75000000  1
+  Br  Br6  1  0.33482279  0.33831109  0.36486504  1
+  Br  Br7  1  0.66168891  -0.00348831  0.36486505  1
+  Br  Br8  1  1.00348830  0.66517721  0.36486505  1
+  Br  Br9  1  0.33831109  0.33482278  0.63513495  1
+  Br  Br10  1  -0.00348831  0.66168891  0.63513495  1
+  Br  Br11  1  0.66517723  1.00348832  0.63513495  1
+  Br  Br12  1  0.66517723  0.66168891  0.86486505  1
+  Br  Br13  1  0.33831109  1.00348831  0.86486505  1
+  Br  Br14  1  -0.00348830  0.33482278  0.86486505  1
+  Br  Br15  1  0.66168891  0.66517721  0.13513496  1
+  Br  Br16  1  1.00348831  0.33831109  0.13513496  1
+  Br  Br17  1  0.33482278  -0.00348831  0.13513495  1

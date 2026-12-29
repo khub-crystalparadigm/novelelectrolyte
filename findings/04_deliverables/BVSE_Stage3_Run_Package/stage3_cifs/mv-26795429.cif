@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_LiSiH3S
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.05983527
+_cell_length_b   4.69898212
+_cell_length_c   11.16802124
+_cell_angle_alpha   89.99999243
+_cell_angle_beta   145.01644445
+_cell_angle_gamma   90.00000794
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiSiH3S
+_chemical_formula_sum   'Li2 Si2 H6 S2'
+_cell_volume   182.32829679
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.31377336  0.10901983  0.71211916  1
+  Li  Li1  1  0.68622666  0.60901984  0.28788084  1
+  Si  Si2  1  0.95974412  0.55180204  0.78166408  1
+  Si  Si3  1  0.04025589  0.05180205  0.21833593  1
+  S  S4  1  0.08056347  0.63133691  0.65509974  1
+  S  S5  1  0.91943653  0.13133694  0.34490027  1
+  H  H6  1  1.00845336  0.24101962  0.82524115  1
+  H  H7  1  -0.00845335  0.74101960  0.17475887  1
+  H  H8  1  0.24213848  0.70338657  0.98727646  1
+  H  H9  1  0.75786150  0.20338660  0.01272351  1
+  H  H10  1  0.55926622  0.63043502  0.64021552  1
+  H  H11  1  0.44073377  0.13043499  0.35978448  1

@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_LiGaH2S
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.12341260
+_cell_length_b   8.17378465
+_cell_length_c   6.69271480
+_cell_angle_alpha   90.00000597
+_cell_angle_beta   115.95913135
+_cell_angle_gamma   89.99999706
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiGaH2S
+_chemical_formula_sum   'Li4 Ga4 H8 S4'
+_cell_volume   301.18280466
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.24717215  0.08967384  0.80249177  1
+  Li  Li1  1  0.75282784  0.58967384  0.69750822  1
+  Li  Li2  1  0.75282784  0.91032615  0.19750825  1
+  Li  Li3  1  0.24717216  0.41032615  0.30249177  1
+  Ga  Ga4  1  0.75844064  0.21393591  0.61321136  1
+  Ga  Ga5  1  0.24155935  0.71393591  0.88678865  1
+  Ga  Ga6  1  0.24155934  0.78606409  0.38678864  1
+  Ga  Ga7  1  0.75844064  0.28606410  0.11321136  1
+  H  H8  1  0.96594889  0.34027115  0.65502519  1
+  H  H9  1  0.03405116  0.84027116  0.84497481  1
+  H  H10  1  0.03405112  0.65972886  0.34497482  1
+  H  H11  1  0.96594890  0.15972885  0.15502519  1
+  H  H12  1  0.88508947  0.06085777  0.75361527  1
+  H  H13  1  0.11491052  0.56085776  0.74638473  1
+  H  H14  1  0.11491053  0.93914224  0.24638473  1
+  H  H15  1  0.88508947  0.43914223  0.25361525  1
+  S  S16  1  0.48649777  0.34139787  0.71967901  1
+  S  S17  1  0.51350221  0.84139786  0.78032098  1
+  S  S18  1  0.51350222  0.65860213  0.28032098  1
+  S  S19  1  0.48649778  0.15860213  0.21967902  1

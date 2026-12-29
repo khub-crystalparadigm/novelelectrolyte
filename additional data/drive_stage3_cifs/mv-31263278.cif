@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_LiSiHS2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.76599238
+_cell_length_b   5.52194080
+_cell_length_c   6.16086440
+_cell_angle_alpha   107.60223768
+_cell_angle_beta   120.58411070
+_cell_angle_gamma   96.99132342
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiSiHS2
+_chemical_formula_sum   'Li2 Si2 H2 S4'
+_cell_volume   177.90845941
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.85184793  0.14394656  0.73887945  1
+  Li  Li1  1  0.14815207  0.85605343  0.26112054  1
+  Si  Si2  1  0.47421745  0.57193505  0.76021037  1
+  Si  Si3  1  0.52578254  0.42806494  0.23978962  1
+  H  H4  1  0.38774620  0.81612055  0.78516070  1
+  H  H5  1  0.61225379  0.18387944  0.21483931  1
+  S  S6  1  0.77821497  0.59751119  0.71597137  1
+  S  S7  1  0.22178503  0.40248881  0.28402863  1
+  S  S8  1  0.25915243  0.25806168  0.77129882  1
+  S  S9  1  0.74084757  0.74193833  0.22870119  1

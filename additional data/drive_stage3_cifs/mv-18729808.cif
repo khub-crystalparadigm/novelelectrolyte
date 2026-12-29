@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Li2Cd(SeO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.69510655
+_cell_length_b   5.69510652
+_cell_length_c   6.60521246
+_cell_angle_alpha   103.36508499
+_cell_angle_beta   101.09190202
+_cell_angle_gamma   120.58248293
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2Cd(SeO3)2
+_chemical_formula_sum   'Li2 Cd1 Se2 O6'
+_cell_volume   166.69765742
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Se  Se0  1  0.26270656  0.59526858  0.85797517  1
+  Se  Se1  1  0.73729343  0.40473141  0.14202483  1
+  Li  Li2  1  0.22214372  0.24367831  0.46582201  1
+  Li  Li3  1  0.77785629  0.75632172  0.53417800  1
+  Cd  Cd4  1  -0.00000003  -0.00000001  0.00000000  1
+  O  O5  1  1.04896859  0.69964809  0.74861666  1
+  O  O6  1  -0.04896861  0.30035189  0.25138333  1
+  O  O7  1  0.04404108  0.21209673  0.71979272  1
+  O  O8  1  0.50769599  0.67575158  0.71979273  1
+  O  O9  1  0.95595895  0.78790329  0.28020729  1
+  O  O10  1  0.49230399  0.32424842  0.28020726  1

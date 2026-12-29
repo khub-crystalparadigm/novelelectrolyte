@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_CsLiTeO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   10.70772764
+_cell_length_b   9.22292743
+_cell_length_c   5.26029949
+_cell_angle_alpha   89.99999872
+_cell_angle_beta   89.99999360
+_cell_angle_gamma   90.00001313
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsLiTeO3
+_chemical_formula_sum   'Cs4 Li4 Te4 O12'
+_cell_volume   519.48926635
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.29431772  0.93986874  0.01231576  1
+  Cs  Cs1  1  0.70568228  0.06013127  0.51231577  1
+  Cs  Cs2  1  0.79431772  0.56013128  0.51231577  1
+  Cs  Cs3  1  0.20568228  0.43986873  0.01231576  1
+  Li  Li4  1  0.09295167  0.70989491  0.47319904  1
+  Li  Li5  1  0.90704834  0.29010509  -0.02680096  1
+  Li  Li6  1  0.59295167  0.79010509  -0.02680096  1
+  Li  Li7  1  0.40704832  0.20989491  0.47319905  1
+  Te  Te8  1  0.43693427  0.65752838  0.50841528  1
+  Te  Te9  1  0.56306576  0.34247164  0.00841529  1
+  Te  Te10  1  0.93693431  0.84247162  0.00841532  1
+  Te  Te11  1  0.06306574  0.15752836  0.50841529  1
+  O  O12  1  0.47363825  0.67707088  0.15888485  1
+  O  O13  1  0.52636175  0.32292909  0.65888483  1
+  O  O14  1  0.97363826  0.82292912  0.65888482  1
+  O  O15  1  0.02636174  0.17707088  0.15888483  1
+  O  O16  1  0.26548429  0.70455301  0.51874016  1
+  O  O17  1  0.73451571  0.29544700  0.01874018  1
+  O  O18  1  0.76548426  0.79544698  0.01874016  1
+  O  O19  1  0.23451570  0.20455300  0.51874015  1
+  O  O20  1  0.51209407  0.82631375  0.64314490  1
+  O  O21  1  0.48790592  0.17368622  0.14314490  1
+  O  O22  1  0.01209406  0.67368625  0.14314490  1
+  O  O23  1  0.98790593  0.32631376  0.64314491  1

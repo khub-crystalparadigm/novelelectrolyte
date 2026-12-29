@@ -1,0 +1,55 @@
+Fold 1: {'train': 4326, 'validation': 1443, 'test': 1442}, 63 training-selected features
+BVSE_3D LogisticRegression SMOTE-NC 20% + threshold tuning test F1=0.3768
+BVSE_3D RandomForest Unweighted + threshold tuning test F1=0.5652
+BVSE_3D GradientBoosting SMOTE-NC 20% + threshold tuning test F1=0.3846
+BVSE_3D XGBoost Unweighted + threshold tuning test F1=0.4522
+distance_proxy LogisticRegression SMOTE-NC 20% + threshold tuning test F1=0.9000
+distance_proxy RandomForest SMOTE-NC 20% + threshold tuning test F1=0.9412
+distance_proxy GradientBoosting SMOTE-NC 20% test F1=0.9244
+distance_proxy XGBoost Unweighted + threshold tuning test F1=0.9156
+Fold 2: {'train': 4326, 'validation': 1442, 'test': 1443}, 65 training-selected features
+BVSE_3D LogisticRegression Unweighted + threshold tuning test F1=0.3008
+BVSE_3D RandomForest Unweighted + threshold tuning test F1=0.5085
+BVSE_3D GradientBoosting Unweighted + threshold tuning test F1=0.4571
+BVSE_3D XGBoost Unweighted + threshold tuning test F1=0.4935
+distance_proxy LogisticRegression SMOTE-NC 30% + threshold tuning test F1=0.9035
+distance_proxy RandomForest Unweighted test F1=0.9244
+distance_proxy GradientBoosting SMOTE-NC 30% + threshold tuning test F1=0.9427
+distance_proxy XGBoost Unweighted + threshold tuning test F1=0.9339
+Fold 3: {'train': 4327, 'validation': 1442, 'test': 1442}, 64 training-selected features
+BVSE_3D LogisticRegression Unweighted + threshold tuning test F1=0.4343
+BVSE_3D RandomForest Unweighted + threshold tuning test F1=0.5985
+BVSE_3D GradientBoosting SMOTE-NC 30% + threshold tuning test F1=0.4645
+BVSE_3D XGBoost SMOTE-NC 40% test F1=0.5161
+distance_proxy LogisticRegression Unweighted + threshold tuning test F1=0.8093
+distance_proxy RandomForest SMOTE-NC 20% + threshold tuning test F1=0.8785
+distance_proxy GradientBoosting Class weighted + threshold tuning test F1=0.8482
+distance_proxy XGBoost SMOTE-NC 40% + threshold tuning test F1=0.8634
+Fold 4: {'train': 4327, 'validation': 1442, 'test': 1442}, 64 training-selected features
+BVSE_3D LogisticRegression Unweighted + threshold tuning test F1=0.4624
+BVSE_3D RandomForest SMOTE-NC 20% + threshold tuning test F1=0.5942
+BVSE_3D GradientBoosting SMOTE-NC 30% + threshold tuning test F1=0.5714
+BVSE_3D XGBoost Unweighted + threshold tuning test F1=0.6165
+distance_proxy LogisticRegression Unweighted + threshold tuning test F1=0.8636
+distance_proxy RandomForest Unweighted + threshold tuning test F1=0.9041
+distance_proxy GradientBoosting Unweighted + threshold tuning test F1=0.8638
+distance_proxy XGBoost Class weighted + threshold tuning test F1=0.9115
+Fold 5: {'train': 4327, 'validation': 1442, 'test': 1442}, 63 training-selected features
+BVSE_3D LogisticRegression Unweighted + threshold tuning test F1=0.4891
+BVSE_3D RandomForest Unweighted + threshold tuning test F1=0.6136
+BVSE_3D GradientBoosting Unweighted + threshold tuning test F1=0.5714
+BVSE_3D XGBoost Unweighted + threshold tuning test F1=0.5949
+distance_proxy LogisticRegression Class weighted + threshold tuning test F1=0.8327
+distance_proxy RandomForest SMOTE-NC 40% + threshold tuning test F1=0.8879
+distance_proxy GradientBoosting SMOTE-NC 40% + threshold tuning test F1=0.8548
+distance_proxy XGBoost Class weighted + threshold tuning test F1=0.8947
+                                   F1_mean  F1_std  average_precision_mean
+model              target                                                 
+GradientBoosting   BVSE_3D           0.490   0.081                   0.471
+                   distance_proxy    0.887   0.044                   0.953
+LogisticRegression BVSE_3D           0.413   0.075                   0.350
+                   distance_proxy    0.862   0.041                   0.941
+RandomForest       BVSE_3D           0.576   0.042                   0.611
+                   distance_proxy    0.907   0.026                   0.966
+XGBoost            BVSE_3D           0.535   0.069                   0.600
+                   distance_proxy    0.904   0.027                   0.970

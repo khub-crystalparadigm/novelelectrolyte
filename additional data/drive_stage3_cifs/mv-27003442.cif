@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_LiFeBO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.21645920
+_cell_length_b   8.21645914
+_cell_length_c   3.12808057
+_cell_angle_alpha   89.99999982
+_cell_angle_beta   90.00000167
+_cell_angle_gamma   119.99999971
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiFeBO3
+_chemical_formula_sum   'Li3 Fe3 B3 O9'
+_cell_volume   182.88494900
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.29467155  1.00599777  0.50000000  1
+  Li  Li1  1  0.71132622  0.70532844  0.50000000  1
+  Li  Li2  1  -0.00599777  0.28867378  0.50000000  1
+  Fe  Fe3  1  0.00161065  0.63727375  0.00000000  1
+  Fe  Fe4  1  0.63566310  0.99838936  -0.00000000  1
+  Fe  Fe5  1  0.36272625  0.36433689  0.00000001  1
+  B  B6  1  -0.00000001  -0.00000002  -0.00000000  1
+  B  B7  1  0.66666668  0.33333334  0.50000000  1
+  B  B8  1  0.33333332  0.66666666  0.50000000  1
+  O  O9  1  0.21162407  0.73871963  0.49999999  1
+  O  O10  1  0.52709556  0.78837594  0.50000000  1
+  O  O11  1  0.26128037  0.47290444  0.50000000  1
+  O  O12  1  0.86159151  0.43372855  0.50000001  1
+  O  O13  1  0.57213703  0.13840847  0.50000000  1
+  O  O14  1  0.56627144  0.42786298  0.50000000  1
+  O  O15  1  0.88438313  0.80555623  0.00000000  1
+  O  O16  1  0.92117309  0.11561686  0.00000000  1
+  O  O17  1  0.19444378  0.07882691  0.00000000  1

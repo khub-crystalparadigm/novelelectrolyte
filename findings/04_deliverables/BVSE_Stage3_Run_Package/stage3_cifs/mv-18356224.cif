@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_BaLi2(SiS3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.49792263
+_cell_length_b   8.69550076
+_cell_length_c   8.72092649
+_cell_angle_alpha   89.99999902
+_cell_angle_beta   132.70121974
+_cell_angle_gamma   89.99999981
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaLi2(SiS3)2
+_chemical_formula_sum   'Ba2 Li4 Si4 S12'
+_cell_volume   529.31498793
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.29867151  0.80113106  0.93224487  1
+  Li  Li1  1  0.79867151  0.69886893  0.43224486  1
+  Li  Li2  1  0.70132850  0.19886893  0.06775514  1
+  Li  Li3  1  0.20132850  0.30113107  0.56775514  1
+  Ba  Ba4  1  0.50000000  0.00000000  0.50000001  1
+  Ba  Ba5  1  -0.00000000  0.50000000  0.00000000  1
+  Si  Si6  1  0.95011359  0.03251413  0.60682838  1
+  Si  Si7  1  0.45011359  0.46748587  0.10682838  1
+  Si  Si8  1  0.04988641  0.96748587  0.39317162  1
+  Si  Si9  1  0.54988641  0.53251413  0.89317163  1
+  S  S10  1  0.23946450  0.04629149  0.72368977  1
+  S  S11  1  0.73946452  0.45370852  0.22368976  1
+  S  S12  1  0.76053549  0.95370852  0.27631022  1
+  S  S13  1  0.26053549  0.54629148  0.77631022  1
+  S  S14  1  0.03357855  0.15588464  0.22964208  1
+  S  S15  1  0.53357855  0.34411536  0.72964208  1
+  S  S16  1  0.96642145  0.84411536  0.77035791  1
+  S  S17  1  0.46642146  0.65588464  0.27035791  1
+  S  S18  1  0.17749116  0.77547300  0.39514436  1
+  S  S19  1  0.67749115  0.72452699  0.89514437  1
+  S  S20  1  0.82250884  0.22452699  0.60485564  1
+  S  S21  1  0.32250884  0.27547301  0.10485564  1

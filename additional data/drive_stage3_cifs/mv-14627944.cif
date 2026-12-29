@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Li6B(SBr)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.18027260
+_cell_length_b   7.28708358
+_cell_length_c   11.52431591
+_cell_angle_alpha   96.05306631
+_cell_angle_beta   106.24901464
+_cell_angle_gamma   63.42072615
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li6B(SBr)3
+_chemical_formula_sum   'Li12 B2 S6 Br6'
+_cell_volume   589.66969289
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.80286493  0.72279536  0.69507638  1
+  Li  Li1  1  0.19713507  0.27720465  0.30492362  1
+  Li  Li2  1  0.70818264  0.33740179  0.62721364  1
+  Li  Li3  1  0.29181737  0.66259821  0.37278636  1
+  Li  Li4  1  0.23111557  0.99200687  0.62449234  1
+  Li  Li5  1  0.76888443  0.00799313  0.37550766  1
+  Li  Li6  1  0.96614151  0.32365638  0.89225535  1
+  Li  Li7  1  0.03385849  0.67634362  0.10774465  1
+  Li  Li8  1  0.25338424  0.60186724  0.76504406  1
+  Li  Li9  1  0.74661577  0.39813276  0.23495594  1
+  Li  Li10  1  0.43209756  0.92886813  0.08783463  1
+  Li  Li11  1  0.56790244  0.07113187  0.91216538  1
+  B  B12  1  0.59108553  0.65027106  0.86619607  1
+  B  B13  1  0.40891446  0.34972895  0.13380393  1
+  Br  Br14  1  0.51438653  0.73511771  0.54917500  1
+  Br  Br15  1  0.48561346  0.26488229  0.45082500  1
+  Br  Br16  1  0.92706429  0.63967802  0.29659476  1
+  Br  Br17  1  0.07293572  0.36032197  0.70340524  1
+  Br  Br18  1  0.96294389  0.90418228  0.63206557  1
+  Br  Br19  1  0.03705611  0.09581772  0.36793444  1
+  S  S20  1  0.61432726  0.39453464  0.82235416  1
+  S  S21  1  0.38567274  0.60546536  0.17764584  1
+  S  S22  1  0.79530429  0.70897211  0.90505483  1
+  S  S23  1  0.20469573  0.29102789  0.09494516  1
+  S  S24  1  0.36461689  0.86314951  0.86611198  1
+  S  S25  1  0.63538311  0.13685049  0.13388801  1

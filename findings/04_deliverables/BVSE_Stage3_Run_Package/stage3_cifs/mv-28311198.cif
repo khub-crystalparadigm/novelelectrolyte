@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Cs2LiBiF6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.49081806
+_cell_length_b   6.49081811
+_cell_length_c   5.82958523
+_cell_angle_alpha   89.99998921
+_cell_angle_beta   90.00000339
+_cell_angle_gamma   120.00000472
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2LiBiF6
+_chemical_formula_sum   'Cs2 Li1 Bi1 F6'
+_cell_volume   212.69982984
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.66666668  0.33333334  0.68584648  1
+  Cs  Cs1  1  0.33333333  0.66666667  0.31415353  1
+  Li  Li2  1  -0.00000002  -0.00000002  0.50000000  1
+  Bi  Bi3  1  -0.00000002  -0.00000002  0.00000001  1
+  F  F4  1  0.29646648  0.14823323  0.26914975  1
+  F  F5  1  0.85176678  0.70353354  0.26914976  1
+  F  F6  1  0.85176676  0.14823323  0.26914971  1
+  F  F7  1  0.70353353  0.85176678  0.73085023  1
+  F  F8  1  0.14823323  0.29646646  0.73085026  1
+  F  F9  1  0.14823325  0.85176677  0.73085027  1

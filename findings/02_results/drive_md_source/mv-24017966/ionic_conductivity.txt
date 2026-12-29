@@ -1,0 +1,24 @@
+Robust Ionic Conductivity Results
+=================================
+
+Material: mv-24017966_supercell_2x2x1
+Temperature_K: 300.0
+Frames: 6001
+Simulation_time_ps: 1200.0
+Li_atoms: 8
+Cell_volume_A3: 2323.57591597
+Li_number_density_cm-3: 3.44296907e+21
+
+MSD_method: Multi-time-origin MSD
+Origin_stride_frames: 5
+Maximum_lag_ps: 600.0
+Fit_start_ps: 100.2
+Fit_end_ps: 400.0
+MSD_slope_A2_per_ps: 3.81432892e-02
+Fit_R2: 0.99971674
+
+D_A2_per_ps: 6.35721487e-03
+D_cm2_per_s: 6.35721487e-07
+
+Conductivity_S_per_cm: 1.35648895e-02
+Conductivity_mS_per_cm: 13.56488953

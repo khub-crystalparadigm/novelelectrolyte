@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_LiH2IO
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.54184991
+_cell_length_b   5.38720970
+_cell_length_c   6.46825488
+_cell_angle_alpha   89.58973597
+_cell_angle_beta   89.99999673
+_cell_angle_gamma   90.00000586
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiH2IO
+_chemical_formula_sum   'Li2 H4 I2 O2'
+_cell_volume   158.26054241
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.50000000  0.74876618  0.74835059  1
+  Li  Li1  1  0.50000000  0.74467462  0.24704943  1
+  H  H2  1  0.67090420  0.38811556  0.99960477  1
+  H  H3  1  0.32909580  0.38811556  0.99960477  1
+  H  H4  1  0.67084601  0.10480002  0.49149921  1
+  H  H5  1  0.32915397  0.10480002  0.49149920  1
+  I  I6  1  -0.00000000  1.01263136  0.99856096  1
+  I  I7  1  0.00000000  0.48215137  0.49900090  1
+  O  O8  1  0.50000001  0.50344616  0.99957870  1
+  O  O9  1  0.50000001  0.98949914  0.49225245  1

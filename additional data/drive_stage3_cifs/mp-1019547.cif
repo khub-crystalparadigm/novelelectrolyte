@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_BaLi2Mg(PO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.10380069
+_cell_length_b   5.10379906
+_cell_length_c   7.17975459
+_cell_angle_alpha   90.00000390
+_cell_angle_beta   89.99999389
+_cell_angle_gamma   119.99999572
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaLi2Mg(PO4)2
+_chemical_formula_sum   'Ba1 Li2 Mg1 P2 O8'
+_cell_volume   161.96736771
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.00000000  -0.00000000  0.50000000  1
+  Li  Li1  1  0.66666697  0.33333303  0.23122383  1
+  Li  Li2  1  0.33333303  0.66666697  0.76877617  1
+  Mg  Mg3  1  -0.00000000  -0.00000000  0.00000000  1
+  P  P4  1  0.66666696  0.33333303  0.75132354  1
+  P  P5  1  0.33333303  0.66666696  0.24867646  1
+  O  O6  1  0.66666699  0.33333301  0.53586394  1
+  O  O7  1  0.33333301  0.66666699  0.46413606  1
+  O  O8  1  0.35978529  0.29542638  0.82127004  1
+  O  O9  1  0.93564206  0.64021473  0.82127006  1
+  O  O10  1  0.70457363  0.06435792  0.82127005  1
+  O  O11  1  0.64021471  0.70457361  0.17872996  1
+  O  O12  1  0.06435795  0.35978529  0.17872995  1
+  O  O13  1  0.29542637  0.93564208  0.17872995  1

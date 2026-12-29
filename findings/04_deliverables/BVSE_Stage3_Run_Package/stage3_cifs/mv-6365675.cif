@@ -1,0 +1,54 @@
+# generated using pymatgen
+data_Li3Er2Br9
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   9.68613249
+_cell_length_b   9.68613352
+_cell_length_c   9.68613230
+_cell_angle_alpha   93.15550240
+_cell_angle_beta   93.15550213
+_cell_angle_gamma   93.15549338
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li3Er2Br9
+_chemical_formula_sum   'Li6 Er4 Br18'
+_cell_volume   904.47215783
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Br  Br0  1  0.09963772  0.25000002  0.40036231  1
+  Br  Br1  1  0.24999998  0.40036227  0.09963769  1
+  Br  Br2  1  0.40036231  0.09963772  0.25000000  1
+  Br  Br3  1  0.59963770  0.90036228  0.75000000  1
+  Br  Br4  1  0.90036228  0.74999999  0.59963769  1
+  Br  Br5  1  0.75000001  0.59963774  0.90036231  1
+  Br  Br6  1  0.20609961  0.59103686  0.42132587  1
+  Br  Br7  1  0.59103686  0.42132584  0.20609963  1
+  Br  Br8  1  0.42132587  0.20609967  0.59103691  1
+  Br  Br9  1  0.70609965  0.92132586  0.09103690  1
+  Br  Br10  1  0.92132582  0.09103684  0.70609960  1
+  Br  Br11  1  0.09103688  0.70609964  0.92132583  1
+  Br  Br12  1  0.79390039  0.40896315  0.57867415  1
+  Br  Br13  1  0.40896314  0.57867417  0.79390038  1
+  Br  Br14  1  0.57867413  0.79390035  0.40896310  1
+  Br  Br15  1  0.29390034  0.07867415  0.90896311  1
+  Br  Br16  1  0.07867419  0.90896317  0.29390039  1
+  Br  Br17  1  0.90896312  0.29390036  0.07867416  1
+  Li  Li18  1  0.01092889  0.48907123  0.74999996  1
+  Li  Li19  1  0.48907117  0.74999997  0.01092887  1
+  Li  Li20  1  0.75000003  0.01092882  0.48907113  1
+  Li  Li21  1  0.51092883  0.24999997  0.98907113  1
+  Li  Li22  1  0.24999997  0.98907115  0.51092884  1
+  Li  Li23  1  0.98907109  0.51092876  0.25000004  1
+  Er  Er24  1  0.87202356  0.87202355  0.87202356  1
+  Er  Er25  1  0.37202355  0.37202356  0.37202357  1
+  Er  Er26  1  0.12797645  0.12797645  0.12797644  1
+  Er  Er27  1  0.62797645  0.62797646  0.62797644  1

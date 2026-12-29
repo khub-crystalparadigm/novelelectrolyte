@@ -1,0 +1,25 @@
+{
+  "cif": "git\\novelelectrolyte\\datasets\\top_15_cif\\mv-24017966.cif",
+  "seed": 42,
+  "smoke_only": true,
+  "device": "cpu",
+  "chgnet": "0.1.4",
+  "ase": "3.26.0",
+  "torch": "2.9.1",
+  "checkpoint": "MPtrj-efsm",
+  "thermostat": "berendsen",
+  "temperature_K": 300.0,
+  "timestep_fs": 2.0,
+  "tau_fs": 100.0,
+  "equilibration_steps": 0,
+  "production_steps": 50,
+  "frame_interval": 10,
+  "repeat": [
+    2,
+    2,
+    1
+  ],
+  "n_atoms": 72,
+  "n_li": 8,
+  "production_wall_seconds": 12.156789799999387
+}

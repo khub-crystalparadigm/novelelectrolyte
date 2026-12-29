@@ -1,0 +1,54 @@
+# generated using pymatgen
+data_Li2ZnBr4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.58170624
+_cell_length_b   7.95578050
+_cell_length_c   13.77323660
+_cell_angle_alpha   89.99999832
+_cell_angle_beta   90.00000176
+_cell_angle_gamma   90.00000076
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2ZnBr4
+_chemical_formula_sum   'Li8 Zn4 Br16'
+_cell_volume   721.20261905
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  -0.00000000  -0.00000000  -0.00000000  1
+  Li  Li1  1  0.50000000  -0.00000000  0.50000000  1
+  Li  Li2  1  -0.00000000  0.50000000  0.00000000  1
+  Li  Li3  1  0.50000000  0.50000000  0.50000000  1
+  Li  Li4  1  0.99486844  0.75000000  0.26528755  1
+  Li  Li5  1  0.49486844  0.25000000  0.23471245  1
+  Li  Li6  1  0.00513156  0.25000000  0.73471245  1
+  Li  Li7  1  0.50513156  0.75000000  0.76528755  1
+  Zn  Zn8  1  0.58899921  0.75000000  0.08764125  1
+  Zn  Zn9  1  0.08899920  0.25000000  0.41235875  1
+  Zn  Zn10  1  0.41100079  0.25000000  0.91235875  1
+  Zn  Zn11  1  0.91100079  0.75000000  0.58764125  1
+  Br  Br12  1  0.21983973  0.75000000  0.08934768  1
+  Br  Br13  1  0.71983973  0.25000000  0.41065232  1
+  Br  Br14  1  0.78016027  0.25000000  0.91065232  1
+  Br  Br15  1  0.28016027  0.75000000  0.58934768  1
+  Br  Br16  1  0.74971700  0.75000000  0.42645678  1
+  Br  Br17  1  0.24971700  0.25000000  0.07354322  1
+  Br  Br18  1  0.25028300  0.25000000  0.57354322  1
+  Br  Br19  1  0.75028300  0.75000000  0.92645678  1
+  Br  Br20  1  0.75025916  0.99139751  0.16635967  1
+  Br  Br21  1  0.25025916  0.00860249  0.33364033  1
+  Br  Br22  1  0.24974084  0.49139751  0.83364033  1
+  Br  Br23  1  0.74974084  0.50860250  0.66635967  1
+  Br  Br24  1  0.24974084  0.00860249  0.83364033  1
+  Br  Br25  1  0.74974084  0.99139751  0.66635967  1
+  Br  Br26  1  0.75025916  0.50860250  0.16635967  1
+  Br  Br27  1  0.25025916  0.49139751  0.33364033  1

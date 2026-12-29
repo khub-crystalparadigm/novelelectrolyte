@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Li3TaO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.50334781
+_cell_length_b   5.65254699
+_cell_length_c   5.12728414
+_cell_angle_alpha   89.99999284
+_cell_angle_beta   90.00000760
+_cell_angle_gamma   89.99999244
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li3TaO4
+_chemical_formula_sum   'Li6 Ta2 O8'
+_cell_volume   188.48142154
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.50000000  0.82472664  0.00837267  1
+  Li  Li1  1  0.00000000  0.17527335  0.50837267  1
+  Li  Li2  1  0.74436875  0.67471455  0.50310831  1
+  Li  Li3  1  0.25563125  0.67471454  0.50310831  1
+  Li  Li4  1  0.75563125  0.32528546  1.00310832  1
+  Li  Li5  1  0.24436875  0.32528546  1.00310832  1
+  Ta  Ta6  1  0.50000001  0.18093242  0.50096826  1
+  Ta  Ta7  1  0.00000000  0.81906757  0.00096827  1
+  O  O8  1  0.50000000  0.16890111  0.13560937  1
+  O  O9  1  0.00000000  0.83109890  0.63560938  1
+  O  O10  1  0.50000000  0.86827910  0.62018114  1
+  O  O11  1  0.00000000  0.13172091  0.12018114  1
+  O  O12  1  0.76249335  0.66310540  0.11537596  1
+  O  O13  1  0.23750665  0.66310540  0.11537596  1
+  O  O14  1  0.73750664  0.33689460  0.61537596  1
+  O  O15  1  0.26249335  0.33689461  0.61537596  1

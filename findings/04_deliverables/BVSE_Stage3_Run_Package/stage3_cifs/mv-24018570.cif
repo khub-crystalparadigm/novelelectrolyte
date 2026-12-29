@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_LiZnCrF6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.73596036
+_cell_length_b   4.73596027
+_cell_length_c   9.26034399
+_cell_angle_alpha   90.00000320
+_cell_angle_beta   89.99999867
+_cell_angle_gamma   89.99999630
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiZnCrF6
+_chemical_formula_sum   'Li2 Zn2 Cr2 F12'
+_cell_volume   207.70321939
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.50000000  0.50000000  0.83597027  1
+  Li  Li1  1  0.00000000  -0.00000000  0.33597026  1
+  Zn  Zn2  1  0.50000000  0.50000000  0.50104165  1
+  Zn  Zn3  1  0.00000000  -0.00000001  0.00104165  1
+  Cr  Cr4  1  0.50000006  0.50000006  0.16568007  1
+  Cr  Cr5  1  0.00000000  0.00000001  0.66568004  1
+  F  F6  1  0.19371536  0.80628464  0.50703933  1
+  F  F7  1  0.80628464  0.19371536  0.50703933  1
+  F  F8  1  0.69371533  0.69371533  0.00703931  1
+  F  F9  1  0.30628464  0.30628464  0.00703933  1
+  F  F10  1  0.19295972  0.80704028  0.82429063  1
+  F  F11  1  0.80704028  0.19295972  0.82429063  1
+  F  F12  1  0.69295972  0.69295972  0.32429064  1
+  F  F13  1  0.30704025  0.30704025  0.32429062  1
+  F  F14  1  0.79251689  0.20748311  0.16537406  1
+  F  F15  1  0.20748311  0.79251689  0.16537406  1
+  F  F16  1  0.29251689  0.29251689  0.66537406  1
+  F  F17  1  0.70748311  0.70748311  0.66537406  1

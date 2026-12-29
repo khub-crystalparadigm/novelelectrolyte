@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Na2LiPO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.19383630
+_cell_length_b   5.11838479
+_cell_length_c   7.32241982
+_cell_angle_alpha   89.99999654
+_cell_angle_beta   90.60897532
+_cell_angle_gamma   90.00000270
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2LiPO4
+_chemical_formula_sum   'Na4 Li2 P2 O8'
+_cell_volume   194.64859963
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.24963539  0.51351747  0.49574278  1
+  Na  Na1  1  0.75036461  0.01351748  0.50425722  1
+  Na  Na2  1  0.80058085  0.47752212  0.78275868  1
+  Na  Na3  1  0.19941915  -0.02247788  0.21724132  1
+  Li  Li4  1  0.21468472  0.49112383  1.00113719  1
+  Li  Li5  1  0.78531527  -0.00887617  -0.00113719  1
+  P  P6  1  0.71698680  0.49438327  0.23731588  1
+  P  P7  1  0.28301320  -0.00561674  0.76268411  1
+  O  O8  1  0.87698861  0.63676833  0.08729604  1
+  O  O9  1  0.12301139  0.13676832  0.91270397  1
+  O  O10  1  0.80576438  0.57795830  0.43337258  1
+  O  O11  1  0.19423562  0.07795831  0.56662742  1
+  O  O12  1  0.75151334  0.19330570  0.21885900  1
+  O  O13  1  0.24848665  0.69330570  0.78114100  1
+  O  O14  1  0.42694378  0.56802100  0.21180946  1
+  O  O15  1  0.57305623  0.06802100  0.78819054  1

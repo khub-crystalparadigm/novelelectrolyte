@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_LiHfPCO7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.60405785
+_cell_length_b   5.48141440
+_cell_length_c   9.43118021
+_cell_angle_alpha   88.12747280
+_cell_angle_beta   90.00000413
+_cell_angle_gamma   89.99999895
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiHfPCO7
+_chemical_formula_sum   'Li2 Hf2 P2 C2 O14'
+_cell_volume   341.22243146
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.42340333  0.74234934  0.87779194  1
+  Li  Li1  1  0.92340334  0.25765066  0.12220806  1
+  Hf  Hf2  1  0.26350008  0.21281670  0.65859597  1
+  Hf  Hf3  1  0.76350008  0.78718331  0.34140404  1
+  P  P4  1  0.76419577  0.27715263  0.56300587  1
+  P  P5  1  0.26419578  0.72284738  0.43699412  1
+  C  C6  1  0.24847054  0.25936000  0.93282642  1
+  C  C7  1  0.74847054  0.74064000  0.06717355  1
+  O  O8  1  0.70223615  0.71527541  0.94113371  1
+  O  O9  1  0.26975130  0.04610195  0.87003603  1
+  O  O10  1  0.27474190  0.44492955  0.83874911  1
+  O  O11  1  0.95286635  0.22470820  0.65434848  1
+  O  O12  1  0.57457924  0.21875525  0.65196987  1
+  O  O13  1  0.26677370  0.88156757  0.57068606  1
+  O  O14  1  0.76163363  0.54710878  0.51012187  1
+  O  O15  1  0.26163363  0.45289121  0.48987813  1
+  O  O16  1  0.76677370  0.11843242  0.42931394  1
+  O  O17  1  0.07457924  0.78124475  0.34803013  1
+  O  O18  1  0.45286635  0.77529180  0.34565152  1
+  O  O19  1  0.77474191  0.55507044  0.16125090  1
+  O  O20  1  0.76975131  0.95389806  0.12996398  1
+  O  O21  1  0.20223615  0.28472458  0.05886630  1

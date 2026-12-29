@@ -1,0 +1,183 @@
+{
+  "workspace": "E:\\research paper",
+  "checked_utc": "2026-12-29T13:55:50.195304+00:00",
+  "document_checks": {
+    "reviewer_comments": 14,
+    "supplementary_tables": 8,
+    "abstract_words": 155,
+    "matching_marked_and_clean_text": true,
+    "highlight_colors": [
+      "cyan",
+      "yellow"
+    ],
+    "complete_model_table_cells": true
+  },
+  "word_pdf_pages": {
+    "Manuscript_Highlighted.pdf": 19,
+    "Manuscript_Clean.pdf": 19,
+    "Response_to_Reviewers_Final.pdf": 6,
+    "Supplementary_Information.pdf": 7
+  },
+  "verified_csv_rows": {
+    "findings/03_supplementary/BVSE_stage3_020A.csv": 8006,
+    "findings/08_arrhenius_rank_audit/training_dataset_BVSE_3D.csv": 7211,
+    "findings/02_results/bvlain_shortlist_fine.csv": 15,
+    "findings/08_arrhenius_rank_audit/all_720_permutations.csv": 720,
+    "findings/07_feature_selection_audit/correlation_sensitivity.csv": 168,
+    "findings/09_bvse_grouped_sensitivity/results/fold_test_metrics.csv": 40,
+    "findings/09_bvse_grouped_sensitivity/results/out_of_fold_predictions.csv": 57688,
+    "findings/06_full_reciprocal_distance/results/all_8006_conventional_model_outputs.csv": 8006,
+    "findings/10_historical_provenance/historical_replay.csv": 24,
+    "findings/10_historical_provenance/tabpfn_fallback_check.csv": 12,
+    "findings/10_historical_provenance/shortlist_provenance.csv": 346
+  },
+  "BVSE_status": {
+    "computed": 7211,
+    "failed": 795
+  },
+  "extracted_CIF_files": 8006,
+  "CIF_files_in_run_zip": 8006,
+  "recovered_trajectory_files": 7,
+  "saved_model_files": {
+    "internal_conventional_model_files": 8,
+    "full_distance_conventional_model_files": 9,
+    "grouped_fold_conventional_model_files": 40
+  },
+  "key_files": {
+    "findings/03_supplementary/BVSE_stage3_020A.csv": {
+      "description": "All Stage 3 BVSE outcomes",
+      "bytes": 1084921,
+      "sha256": "26c82fcbb751c56023c1d4c4aa0cf72e662de442f40b1cb84d1d54c481fdd372"
+    },
+    "findings/02_results/bvlain_shortlist_fine.csv": {
+      "description": "Fine-grid BVSE results for the 15 shortlist CIFs",
+      "bytes": 1790,
+      "sha256": "a86e254114cf6ae0e1b2be51c0cd6b2daaafa92088cf20d207d509c14c95ef09"
+    },
+    "findings/02_results/drive_md_refits/fixed_window_fits.csv": {
+      "description": "Recovered MD fits",
+      "bytes": 6821,
+      "sha256": "551f2aba0d32da8810b1a300f7139e4cef6e33b5feaa513cd74e3ad733084246"
+    },
+    "findings/08_arrhenius_rank_audit/training_dataset_BVSE_3D.csv": {
+      "description": "BVSE inputs and labels",
+      "bytes": 4791351,
+      "sha256": "4af12a9ba7fc50ffc99575894c22d0395a66db0a0e3da75b725e9cda34b05039"
+    },
+    "findings/08_arrhenius_rank_audit/all_720_permutations.csv": {
+      "description": "Exact six-material permutation results",
+      "bytes": 271020,
+      "sha256": "b07433a425f4d2d25f903013dc02fd42eee505b1912f9ebfe5c98563b5c7736f"
+    },
+    "findings/05_internal_bvse_benchmark/results/all_test_results.csv": {
+      "description": "Internal classifier comparison",
+      "bytes": 1740,
+      "sha256": "844da0023f34c4e72a36f074e8637929ff0f2d074f9b4a2d1beea5423394f992"
+    },
+    "findings/06_full_reciprocal_distance/results/all_classification_metrics.csv": {
+      "description": "Full original-label model comparison",
+      "bytes": 1081,
+      "sha256": "1e8066e54c72a5c1bbb162c803507876b3c5c2f4f88f49f91a48c10bdc21e08f"
+    },
+    "findings/06_full_reciprocal_distance/results/all_regression_metrics.csv": {
+      "description": "Full reciprocal-distance numeric regression",
+      "bytes": 680,
+      "sha256": "74e450c84c5a85b26f94376cf9bf0e58063e44f65e4e392d742e1bc136e2d1a5"
+    },
+    "findings/07_feature_selection_audit/correlation_sensitivity.csv": {
+      "description": "168 feature-filter configurations",
+      "bytes": 257081,
+      "sha256": "a74f38a180c36db212a82ed9c70e9f46252f7dbcb1527f871c89ca929a531655"
+    },
+    "findings/09_bvse_grouped_sensitivity/results/five_fold_summary.csv": {
+      "description": "Conventional grouped cross-validation",
+      "bytes": 3540,
+      "sha256": "f0f49be9c79ff5cba30de5bca7c6035a56af9d55b1651e4bc0bd382cd3658a50"
+    },
+    "findings/09_bvse_grouped_sensitivity/results/tabpfn_matched_target_metrics.csv": {
+      "description": "Matched TabPFN comparison",
+      "bytes": 461,
+      "sha256": "cbeedfdb3a6232a2acdddcb22029845b256758a52f38f2ffc5a2c3cb8fc1e159"
+    },
+    "findings/09_bvse_grouped_sensitivity/figures/Figure_8_LiCaTbBr6_two_MSD_fits.png": {
+      "description": "Rebuilt Figure 8",
+      "bytes": 176070,
+      "sha256": "7a3e3ea83a5c757c889798a367172d952c718728897785176a131083b0d765ad"
+    },
+    "findings/10_historical_provenance/historical_replay.csv": {
+      "description": "Historical conventional classifier replay",
+      "bytes": 7515,
+      "sha256": "c0fa3abe6da069810951f80c95ecec3e31c87c3fb22da61c86e6e582ffe2852a"
+    },
+    "findings/10_historical_provenance/tabpfn_fallback_check.csv": {
+      "description": "Archived TabPFN threshold output provenance",
+      "bytes": 766,
+      "sha256": "b5d7de1b7788cd3e66a8ec3137b4edb84bcabf5ef764035ee1ab0a2c1306d3e9"
+    },
+    "findings/10_historical_provenance/shortlist_provenance.csv": {
+      "description": "Original geometric and calculated BVSE shortlist ranking",
+      "bytes": 35747,
+      "sha256": "0013560109077367bf9797a5b8f00561cf57dca7f212b27661f21e01da90d339"
+    },
+    "findings/04_deliverables/BVSE_Stage3_Run_Package_Updated.zip": {
+      "description": "BVSE package with structures, scripts and saved outcomes",
+      "bytes": 8982381,
+      "sha256": "64c6533a27e6f40208386100b9ea3bdeef5dfdc93d4e23f35e570573197cad6a"
+    },
+    "findings/05_internal_bvse_benchmark/tabpfn-v2-classifier-v2_default.ckpt": {
+      "description": "Local TabPFN classifier checkpoint",
+      "bytes": 29009539,
+      "sha256": "cf8c519c01eaf1613ee91239006d57b1c806ff5f23ac1aeb1315ba1015210e49"
+    },
+    "findings/05_internal_bvse_benchmark/tabpfn-v2-regressor-v2_default.ckpt": {
+      "description": "Local TabPFN regressor checkpoint",
+      "bytes": 44390977,
+      "sha256": "2ab5a07d5c41dfe6db9aa7ae106fc6de898326c2765be66505a07e2868c10736"
+    },
+    "findings/04_deliverables/Final_Revision/Manuscript_Highlighted.docx": {
+      "description": "Marked manuscript, blue editorial and yellow scientific changes",
+      "bytes": 2753900,
+      "sha256": "02f7e3b751602bca1c5119c239aeb975f1c353d2d7ab2d2c2c8eb2a84ed8e500"
+    },
+    "findings/04_deliverables/Final_Revision/Word_PDF_Previews/Manuscript_Highlighted.pdf": {
+      "description": "Marked manuscript, blue editorial and yellow scientific changes (local Word PDF preview)",
+      "bytes": 1339849,
+      "sha256": "ea5c2cc5c287ed7c307448dc66555f7be29ffb15d9a737c09f17070ec9a2ae0a"
+    },
+    "findings/04_deliverables/Final_Revision/Manuscript_Clean.docx": {
+      "description": "Clean reading copy of the same manuscript",
+      "bytes": 2753388,
+      "sha256": "4094c0ec6873846372a6fa8bd436276e04c2a851ba1e8e93fe905f107e95e2bb"
+    },
+    "findings/04_deliverables/Final_Revision/Word_PDF_Previews/Manuscript_Clean.pdf": {
+      "description": "Clean reading copy of the same manuscript (local Word PDF preview)",
+      "bytes": 1315289,
+      "sha256": "569964ed5021ee80530a065e45dfd47328868f5efad0f5fc28dc080634d10b4f"
+    },
+    "findings/04_deliverables/Final_Revision/Response_to_Reviewers_Final.docx": {
+      "description": "Final response letter with all 14 original comments and replies",
+      "bytes": 41511,
+      "sha256": "81e28edaf8c87f47a34a0af9e313e25b29909b38f33507bf9191419bddfd70e2"
+    },
+    "findings/04_deliverables/Final_Revision/Word_PDF_Previews/Response_to_Reviewers_Final.pdf": {
+      "description": "Final response letter with all 14 original comments and replies (local Word PDF preview)",
+      "bytes": 259905,
+      "sha256": "e69145dc3d87a54fc4f6b333eb86e0e04401d6d16e6facdd461ab00375bfb178"
+    },
+    "findings/04_deliverables/Final_Revision/Supplementary_Information.docx": {
+      "description": "Tables S1–S8 and Figure S1",
+      "bytes": 293770,
+      "sha256": "0e074af8b38fb77bea31fa9e1056c5df03ed1ef788d62d291c7b2ed77562bd10"
+    },
+    "findings/04_deliverables/Final_Revision/Word_PDF_Previews/Supplementary_Information.pdf": {
+      "description": "Tables S1–S8 and Figure S1 (local Word PDF preview)",
+      "bytes": 485940,
+      "sha256": "d226b0f239091637678e2617c03bb5667ad1064634be42462458973a9cd95dc4"
+    },
+    "findings/04_deliverables/Final_Revision/Document_checks.json": {
+      "description": "Current document verification",
+      "bytes": 413,
+      "sha256": "96785a54d6e0aa08a18ca930398bf0520d7e523b00c0960920db58b5931c59fc"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "version": "10.5.0",
+  "context_rows": 1000,
+  "context_positives": 51,
+  "device": "cpu",
+  "estimators": 1,
+  "checkpoint_sha256": "cf8c519c01eaf1613ee91239006d57b1c806ff5f23ac1aeb1315ba1015210e49",
+  "validation": {
+    "strategy": "1,000-row context + threshold tuning",
+    "threshold": 0.15,
+    "F1": 0.39215686274509803,
+    "precision": 0.375,
+    "recall": 0.410958904109589,
+    "average_precision": 0.3223167446195856,
+    "ROC_AUC": 0.8408997668531176,
+    "TN": 1319,
+    "FP": 50,
+    "FN": 43,
+    "TP": 30
+  }
+}

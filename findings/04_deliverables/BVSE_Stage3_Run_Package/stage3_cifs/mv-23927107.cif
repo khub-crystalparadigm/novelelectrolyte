@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_SrLiClO
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.06198623
+_cell_length_b   7.10935036
+_cell_length_c   6.98838094
+_cell_angle_alpha   89.99999742
+_cell_angle_beta   90.00000618
+_cell_angle_gamma   89.99999881
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrLiClO
+_chemical_formula_sum   'Sr4 Li4 Cl4 O4'
+_cell_volume   301.17674388
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.81455217  0.85895022  0.42621543  1
+  Li  Li1  1  0.68544784  0.14104978  0.92621542  1
+  Li  Li2  1  0.31455217  0.64104977  0.57378457  1
+  Li  Li3  1  0.18544781  0.35895022  0.07378456  1
+  Sr  Sr4  1  0.66762091  0.41533944  0.22123080  1
+  Sr  Sr5  1  0.83237908  0.58466055  0.72123081  1
+  Sr  Sr6  1  0.16762091  0.08466056  0.77876920  1
+  Sr  Sr7  1  0.33237909  0.91533945  0.27876919  1
+  O  O8  1  0.58481095  0.67422438  0.44315667  1
+  O  O9  1  0.91518907  0.32577561  0.94315669  1
+  O  O10  1  0.08481094  0.82577563  0.55684333  1
+  O  O11  1  0.41518905  0.17422438  0.05684334  1
+  Cl  Cl12  1  0.88114080  0.86045516  1.06483678  1
+  Cl  Cl13  1  0.61885920  0.13954484  0.56483678  1
+  Cl  Cl14  1  0.38114080  0.63954484  -0.06483678  1
+  Cl  Cl15  1  0.11885920  0.36045516  0.43516322  1

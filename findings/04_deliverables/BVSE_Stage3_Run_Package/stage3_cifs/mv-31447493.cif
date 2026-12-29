@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_LiDyO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.41486166
+_cell_length_b   10.85682085
+_cell_length_c   3.45000024
+_cell_angle_alpha   90.00001074
+_cell_angle_beta   90.00000594
+_cell_angle_gamma   90.00000186
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiDyO2
+_chemical_formula_sum   'Li4 Dy4 O8'
+_cell_volume   202.81924549
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Dy  Dy0  1  0.70370273  0.63539837  0.20413932  1
+  Dy  Dy1  1  0.79629725  0.36460163  0.70413933  1
+  Dy  Dy2  1  0.20370277  0.86460162  0.79586067  1
+  Dy  Dy3  1  0.29629726  0.13539837  0.29586066  1
+  Li  Li4  1  0.70143250  0.89950160  0.47022637  1
+  Li  Li5  1  0.79856749  0.10049840  0.97022636  1
+  Li  Li6  1  0.20143251  0.60049840  0.52977363  1
+  Li  Li7  1  0.29856750  0.39950160  0.02977362  1
+  O  O8  1  0.90832881  0.72498104  0.70934129  1
+  O  O9  1  0.59167119  0.27501897  0.20934129  1
+  O  O10  1  0.40832879  0.77501898  0.29065873  1
+  O  O11  1  0.09167120  0.22498103  0.79065871  1
+  O  O12  1  0.51139291  0.52431290  0.73195133  1
+  O  O13  1  0.98860710  0.47568709  0.23195135  1
+  O  O14  1  0.01139290  0.97568709  0.26804866  1
+  O  O15  1  0.48860710  0.02431290  0.76804866  1

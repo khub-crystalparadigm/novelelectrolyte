@@ -1,0 +1,2 @@
+target,model,strategy,threshold,validation_F1,F1,precision,recall,average_precision,ROC_AUC,TN,FP,FN,TP
+distance_proxy,TabPFN-v2,Full training context + threshold tuning,0.49,0.925764192139738,0.9298245614035088,0.9298245614035088,0.9298245614035088,0.9808658304389208,0.9982408915964204,1478,8,8,106

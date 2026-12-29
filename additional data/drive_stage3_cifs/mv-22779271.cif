@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_LiTlGe2O5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.31810665
+_cell_length_b   5.04878448
+_cell_length_c   8.72522551
+_cell_angle_alpha   89.99999811
+_cell_angle_beta   95.03724990
+_cell_angle_gamma   90.00000265
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiTlGe2O5
+_chemical_formula_sum   'Li2 Tl2 Ge4 O10'
+_cell_volume   277.24892878
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tl  Tl0  1  0.01075412  0.68097963  0.67963662  1
+  Tl  Tl1  1  0.98924587  0.18097963  0.32036338  1
+  Li  Li2  1  0.86886849  0.20380500  0.91285237  1
+  Li  Li3  1  0.13113150  0.70380500  0.08714763  1
+  Ge  Ge4  1  0.55739149  0.13823981  0.60914053  1
+  Ge  Ge5  1  0.44260851  0.63823981  0.39085946  1
+  Ge  Ge6  1  0.36403316  0.22200790  0.93506786  1
+  Ge  Ge7  1  0.63596685  0.72200790  0.06493214  1
+  O  O8  1  0.47324943  0.28907203  0.42833394  1
+  O  O9  1  0.52675057  0.78907202  0.57166606  1
+  O  O10  1  0.81428655  0.20052736  0.68414911  1
+  O  O11  1  0.18571345  0.70052736  0.31585088  1
+  O  O12  1  0.34951120  0.21870761  0.72954516  1
+  O  O13  1  0.65048881  0.71870762  0.27045486  1
+  O  O14  1  0.13731666  0.35852091  0.99365136  1
+  O  O15  1  0.86268333  0.85852092  0.00634864  1
+  O  O16  1  0.61113268  0.38143975  0.00111145  1
+  O  O17  1  0.38886733  0.88143972  0.99888853  1

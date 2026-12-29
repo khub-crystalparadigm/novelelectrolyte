@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_LiTm2Ni2F11
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.97324199
+_cell_length_b   7.00073769
+_cell_length_c   6.38995950
+_cell_angle_alpha   87.64947122
+_cell_angle_beta   117.88219578
+_cell_angle_gamma   90.01309698
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiTm2Ni2F11
+_chemical_formula_sum   'Li1 Tm2 Ni2 F11'
+_cell_volume   235.93641797
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ni  Ni0  1  0.23172997  0.81428766  0.46293816  1
+  Ni  Ni1  1  0.76827002  0.18571233  0.53706185  1
+  Tm  Tm2  1  0.33619077  0.35566305  0.67249878  1
+  Tm  Tm3  1  0.66380924  0.64433695  0.32750121  1
+  Li  Li4  1  0.00000001  0.00000005  0.00000003  1
+  F  F5  1  0.87590462  0.81633884  0.18705548  1
+  F  F6  1  0.47015148  0.36658503  0.37863969  1
+  F  F7  1  0.31128011  0.81631215  0.18701248  1
+  F  F8  1  0.90841193  0.36643070  0.37892116  1
+  F  F9  1  0.12409539  0.18366114  0.81294451  1
+  F  F10  1  0.52984852  0.63341495  0.62136031  1
+  F  F11  1  0.68871988  0.18368785  0.81298751  1
+  F  F12  1  0.09158811  0.63356931  0.62107888  1
+  F  F13  1  0.76708030  0.91311611  0.53427229  1
+  F  F14  1  0.23291966  0.08688388  0.46572765  1
+  F  F15  1  0.50000002  0.49999997  0.00000001  1

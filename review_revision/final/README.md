@@ -1,5 +1,7 @@
 # Materials manuscript 4789655
 
+The [submission package](../../findings/04_deliverables/Final_Revision/README.md) includes the matching Word drafts, Word PDF previews, standalone tables, correlation figure and supporting evidence.
+
 The two manuscript files contain the same text, equations and figures. The highlighted copy identifies revisions to the original submission. The response letter preserves the reviewers' questions and gives section, table and figure locations. Use the supplement in this folder when reading the letter.
 
 | Question | Where to check the evidence |

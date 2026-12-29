@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_LiGeBO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.76030228
+_cell_length_b   4.76030244
+_cell_length_c   4.76030261
+_cell_angle_alpha   122.82410166
+_cell_angle_beta   122.82410071
+_cell_angle_gamma   85.17437727
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiGeBO4
+_chemical_formula_sum   'Li1 Ge1 B1 O4'
+_cell_volume   72.73859973
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.50000000  0.50000000  -0.00000000  1
+  Ge  Ge1  1  0.00000000  0.00000001  0.00000001  1
+  B  B2  1  0.24999999  0.74999999  0.50000000  1
+  O  O3  1  0.30061868  0.41887422  0.45456065  1
+  O  O4  1  0.96431358  0.84605803  0.54543934  1
+  O  O5  1  0.15394197  0.69938132  0.11825554  1
+  O  O6  1  0.58112578  0.03568643  0.88174446  1

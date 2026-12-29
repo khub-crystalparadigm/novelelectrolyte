@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_LiCaInF6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.03790377
+_cell_length_b   5.03790374
+_cell_length_c   10.06544385
+_cell_angle_alpha   90.00000773
+_cell_angle_beta   89.99999877
+_cell_angle_gamma   90.00000133
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiCaInF6
+_chemical_formula_sum   'Li2 Ca2 In2 F12'
+_cell_volume   255.46573855
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.50000000  0.50000000  0.83572600  1
+  Li  Li1  1  0.00000000  -0.00000000  0.33572600  1
+  Ca  Ca2  1  0.50000000  0.50000001  0.50132917  1
+  Ca  Ca3  1  0.00000000  0.00000001  0.00132917  1
+  In  In4  1  0.49999999  0.50000000  0.16634973  1
+  In  In5  1  0.00000001  0.00000000  0.66634973  1
+  F  F6  1  0.18407622  0.81592378  0.50140004  1
+  F  F7  1  0.81592377  0.18407622  0.50140004  1
+  F  F8  1  0.68407622  0.68407622  0.00140004  1
+  F  F9  1  0.31592378  0.31592378  0.00140004  1
+  F  F10  1  0.20035785  0.79964215  0.82224180  1
+  F  F11  1  0.79964215  0.20035785  0.82224180  1
+  F  F12  1  0.70035785  0.70035785  0.32224180  1
+  F  F13  1  0.29964215  0.29964215  0.32224180  1
+  F  F14  1  0.79579595  0.20420405  0.17270571  1
+  F  F15  1  0.20420406  0.79579595  0.17270571  1
+  F  F16  1  0.29579595  0.29579595  0.67270571  1
+  F  F17  1  0.70420405  0.70420405  0.67270571  1

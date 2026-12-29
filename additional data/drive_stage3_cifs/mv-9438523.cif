@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Li2Al4S7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.23679623
+_cell_length_b   6.23679635
+_cell_length_c   14.87415964
+_cell_angle_alpha   93.83673928
+_cell_angle_beta   93.83673933
+_cell_angle_gamma   58.81611875
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2Al4S7
+_chemical_formula_sum   'Li4 Al8 S14'
+_cell_volume   493.50967511
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.52400769  0.79209011  0.29570156  1
+  Li  Li1  1  0.20790989  0.47599232  0.20429844  1
+  Li  Li2  1  0.47599231  0.20790989  0.70429844  1
+  Li  Li3  1  0.79209011  0.52400768  0.79570156  1
+  S  S4  1  0.27516108  0.79978043  0.46444884  1
+  S  S5  1  0.20021957  0.72483892  0.03555115  1
+  S  S6  1  0.72483892  0.20021957  0.53555116  1
+  S  S7  1  0.79978043  0.27516108  0.96444884  1
+  S  S8  1  0.49217180  0.20895503  0.33696524  1
+  S  S9  1  0.79104497  0.50782820  0.16303477  1
+  S  S10  1  0.50782820  0.79104497  0.66303477  1
+  S  S11  1  0.20895503  0.49217181  0.83696524  1
+  S  S12  1  0.90363079  0.49104373  0.39819193  1
+  S  S13  1  0.50895628  0.09636921  0.10180807  1
+  S  S14  1  0.09636921  0.50895628  0.60180806  1
+  S  S15  1  0.49104372  0.90363079  0.89819193  1
+  S  S16  1  0.07205368  0.92794631  0.25000000  1
+  S  S17  1  0.92794632  0.07205368  0.75000000  1
+  Al  Al18  1  0.88092826  0.13050928  0.38044588  1
+  Al  Al19  1  0.86949071  0.11907173  0.11955412  1
+  Al  Al20  1  0.11907173  0.86949072  0.61955412  1
+  Al  Al21  1  0.13050929  0.88092826  0.88044588  1
+  Al  Al22  1  0.59133840  0.70296282  0.03453685  1
+  Al  Al23  1  0.29703718  0.40866160  0.46546315  1
+  Al  Al24  1  0.40866159  0.29703718  0.96546315  1
+  Al  Al25  1  0.70296282  0.59133840  0.53453685  1

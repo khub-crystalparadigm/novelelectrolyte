@@ -1,0 +1,50 @@
+# generated using pymatgen
+data_BaLiAsO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.37809178
+_cell_length_b   7.44651544
+_cell_length_c   7.24230380
+_cell_angle_alpha   89.99999785
+_cell_angle_beta   90.00000086
+_cell_angle_gamma   90.00000146
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaLiAsO3
+_chemical_formula_sum   'Ba4 Li4 As4 O12'
+_cell_volume   397.89995103
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.74148633  0.90686502  0.74908789  1
+  Li  Li1  1  0.74148633  0.90686502  0.25091211  1
+  Li  Li2  1  0.25851367  0.40686502  0.75091211  1
+  Li  Li3  1  0.25851367  0.40686502  0.24908789  1
+  As  As4  1  0.94999346  0.58145907  0.00000001  1
+  As  As5  1  0.05000654  0.08145907  0.50000001  1
+  As  As6  1  0.48238373  0.66410776  0.49999999  1
+  As  As7  1  0.51761628  0.16410776  0.00000001  1
+  Ba  Ba8  1  0.90682500  0.51803094  0.50000000  1
+  Ba  Ba9  1  0.09317499  0.01803093  0.00000000  1
+  Ba  Ba10  1  0.45326322  0.67969404  0.00000000  1
+  Ba  Ba11  1  0.54673679  0.17969404  0.50000000  1
+  O  O12  1  0.68987145  0.79977802  0.50000001  1
+  O  O13  1  0.31012855  0.29977802  0.00000000  1
+  O  O14  1  0.81093274  0.78892539  0.00000000  1
+  O  O15  1  0.18906726  0.28892539  0.50000000  1
+  O  O16  1  0.89756092  0.13400869  0.68909793  1
+  O  O17  1  0.89756091  0.13400869  0.31090205  1
+  O  O18  1  0.10243909  0.63400869  0.81090205  1
+  O  O19  1  0.10243908  0.63400869  0.18909794  1
+  O  O20  1  0.46118579  1.00867367  0.81527131  1
+  O  O21  1  0.46118578  1.00867368  0.18472868  1
+  O  O22  1  0.53881421  0.50867368  0.68472868  1
+  O  O23  1  0.53881421  0.50867368  0.31527133  1

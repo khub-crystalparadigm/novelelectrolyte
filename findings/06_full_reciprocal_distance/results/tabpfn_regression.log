@@ -1,0 +1,3 @@
+{"train": {"rows": 4806, "positive": 344}, "validation": {"rows": 1600, "positive": 114}, "test": {"rows": 1600, "positive": 114}}
+TabPFN regression: all 4806 context rows, 3200 unlabeled queries
+{'model': 'TabPFN-v2', 'strategy': 'Full training context', 'MAE_A_inv': 0.005702332585943679, 'RMSE_A_inv': 0.01740089026300496, 'R2': 0.9779138422452285, 'F1_after_numeric_cutoff': 0.9344978165938864}

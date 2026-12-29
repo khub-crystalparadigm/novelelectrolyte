@@ -1,0 +1,49 @@
+# generated using pymatgen
+data_BaLi6(TeO3)4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.13437426
+_cell_length_b   8.89351330
+_cell_length_c   9.18095662
+_cell_angle_alpha   116.05837027
+_cell_angle_beta   106.23757013
+_cell_angle_gamma   90.00000668
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaLi6(TeO3)4
+_chemical_formula_sum   'Ba1 Li6 Te4 O12'
+_cell_volume   357.90253583
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.91987253  0.50000000  1.00000000  1
+  Li  Li1  1  0.63343407  0.77945155  0.32920210  1
+  Li  Li2  1  0.30423197  0.22054845  0.67079790  1
+  Li  Li3  1  0.17966264  0.38247154  0.42044106  1
+  Li  Li4  1  0.75922158  0.61752846  0.57955894  1
+  Li  Li5  1  0.70191080  0.18382638  0.47491300  1
+  Li  Li6  1  0.22699779  0.81617363  0.52508700  1
+  O  O7  1  0.59109577  0.38156069  0.42460858  1
+  O  O8  1  0.16648720  0.61843931  0.57539143  1
+  O  O9  1  0.55209236  0.52651033  0.18862922  1
+  O  O10  1  0.36346313  0.47348967  0.81137077  1
+  O  O11  1  1.00068115  0.80427830  0.29955284  1
+  O  O12  1  0.70112832  0.19572170  0.70044716  1
+  O  O13  1  0.63883912  0.82737552  0.56426547  1
+  O  O14  1  0.07457365  0.17262449  0.43573453  1
+  O  O15  1  0.45984052  0.96872147  0.28358550  1
+  O  O16  1  0.17625501  0.03127854  0.71641450  1
+  O  O17  1  0.11148776  0.30779550  0.15965423  1
+  O  O18  1  -0.04816648  0.69220450  0.84034576  1
+  Te  Te19  1  0.49300228  0.31745116  0.18843891  1
+  Te  Te20  1  0.30456338  0.68254884  0.81156109  1
+  Te  Te21  1  0.08006261  0.97399521  0.23959976  1
+  Te  Te22  1  0.84046285  0.02600479  0.76040023  1

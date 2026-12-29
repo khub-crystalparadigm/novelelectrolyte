@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_Cs3LiAs2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.13548007
+_cell_length_b   6.13548014
+_cell_length_c   15.07541468
+_cell_angle_alpha   90.00000365
+_cell_angle_beta   90.00001257
+_cell_angle_gamma   112.38789378
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs3LiAs2O7
+_chemical_formula_sum   'Cs6 Li2 As4 O14'
+_cell_volume   524.72616674
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.86664183  0.86664183  0.50000000  1
+  Cs  Cs1  1  0.13335816  0.13335816  -0.00000000  1
+  Cs  Cs2  1  0.53678886  0.22361573  0.37706322  1
+  Cs  Cs3  1  0.22361573  0.53678886  0.62293678  1
+  Cs  Cs4  1  0.46321115  0.77638427  0.87706322  1
+  Cs  Cs5  1  0.77638427  0.46321114  0.12293678  1
+  Li  Li6  1  0.01463561  0.98536439  0.25000000  1
+  Li  Li7  1  0.98536439  0.01463561  0.75000000  1
+  O  O8  1  0.96922178  0.67399071  0.31578042  1
+  O  O9  1  0.67399072  0.96922177  0.68421958  1
+  O  O10  1  0.03077820  0.32600929  0.81578043  1
+  O  O11  1  0.32600929  0.03077822  0.18421958  1
+  O  O12  1  0.05820328  0.25492669  0.34476127  1
+  O  O13  1  0.25492668  0.05820328  0.65523873  1
+  O  O14  1  0.94179672  0.74507331  0.84476128  1
+  O  O15  1  0.74507332  0.94179672  0.15523873  1
+  O  O16  1  0.34070992  0.68744131  0.43104357  1
+  O  O17  1  0.68744132  0.34070991  0.56895644  1
+  O  O18  1  0.65929009  0.31255870  0.93104357  1
+  O  O19  1  0.31255869  0.65929008  0.06895643  1
+  O  O20  1  0.38426764  0.61573235  0.25000000  1
+  O  O21  1  0.61573237  0.38426764  0.75000001  1
+  As  As22  1  0.17416335  0.55724385  0.34107970  1
+  As  As23  1  0.55724386  0.17416338  0.65892029  1
+  As  As24  1  0.82583664  0.44275613  0.84107969  1
+  As  As25  1  0.44275614  0.82583664  0.15892030  1

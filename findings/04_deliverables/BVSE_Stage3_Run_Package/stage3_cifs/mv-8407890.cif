@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_K2Li3Br5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.50824858
+_cell_length_b   5.32625879
+_cell_length_c   12.78933049
+_cell_angle_alpha   102.01867808
+_cell_angle_beta   89.99999856
+_cell_angle_gamma   89.99999923
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2Li3Br5
+_chemical_formula_sum   'K2 Li3 Br5'
+_cell_volume   300.36699261
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.50000000  0.62353518  0.24707036  1
+  K  K1  1  -0.00000001  0.26523971  0.53047940  1
+  Br  Br2  1  0.50000002  0.37036902  0.74073805  1
+  Br  Br3  1  -0.00000001  0.52453370  0.04906740  1
+  Br  Br4  1  -0.00000001  0.92159407  0.84318814  1
+  Br  Br5  1  0.50000000  0.75908850  0.51817701  1
+  Br  Br6  1  0.00000001  0.12997820  0.25995640  1
+  Li  Li7  1  0.50000001  0.86511905  0.73023807  1
+  Li  Li8  1  -0.00000001  0.42373413  0.84746826  1
+  Li  Li9  1  -0.00000000  0.02607844  0.05215692  1

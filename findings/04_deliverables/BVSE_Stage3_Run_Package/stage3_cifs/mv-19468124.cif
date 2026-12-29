@@ -1,0 +1,48 @@
+# generated using pymatgen
+data_Li2Fe(SeO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.62029312
+_cell_length_b   5.62029279
+_cell_length_c   10.94137998
+_cell_angle_alpha   100.22618208
+_cell_angle_beta   100.22618354
+_cell_angle_gamma   107.98479629
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2Fe(SeO3)2
+_chemical_formula_sum   'Li4 Fe2 Se4 O12'
+_cell_volume   313.37849785
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.72669601  0.69324205  0.30806691  1
+  Li  Li1  1  0.30675793  0.27330399  0.69193308  1
+  Li  Li2  1  0.66862908  0.13517515  0.19193308  1
+  Li  Li3  1  0.86482486  0.33137091  0.80806692  1
+  O  O4  1  0.48177699  0.17072865  0.35350882  1
+  O  O5  1  0.82927135  0.51822298  0.64649117  1
+  O  O6  1  0.37826819  0.56721982  0.14649119  1
+  O  O7  1  0.43278016  0.62173183  0.85350882  1
+  O  O8  1  -0.05734612  1.03842458  0.29043047  1
+  O  O9  1  -0.03842458  1.05734612  0.70956953  1
+  O  O10  1  -0.09777660  0.49799413  0.20956953  1
+  O  O11  1  0.50200588  1.09777661  0.79043047  1
+  O  O12  1  0.19967877  0.31210993  0.51891595  1
+  O  O13  1  0.68789008  0.80032124  0.48108405  1
+  O  O14  1  0.93076282  0.54319400  -0.01891595  1
+  O  O15  1  0.45680599  0.06923717  1.01891593  1
+  Se  Se16  1  0.23013336  0.29049310  0.36174573  1
+  Se  Se17  1  0.70950689  0.76986664  0.63825427  1
+  Se  Se18  1  0.11838762  0.67874738  0.13825427  1
+  Se  Se19  1  0.32125265  0.88161236  0.86174575  1
+  Fe  Fe20  1  0.79405932  0.20594068  0.50000000  1
+  Fe  Fe21  1  0.54405933  0.45594068  0.00000000  1

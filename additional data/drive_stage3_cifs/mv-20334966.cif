@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Li2AsNO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.02703340
+_cell_length_b   5.53040744
+_cell_length_c   5.53040738
+_cell_angle_alpha   61.05563776
+_cell_angle_beta   90.00000759
+_cell_angle_gamma   90.00000673
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2AsNO2
+_chemical_formula_sum   'Li4 As2 N2 O4'
+_cell_volume   134.54847531
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.49349575  0.01063753  0.32685484  1
+  Li  Li1  1  0.49349576  0.67314516  0.98936246  1
+  Li  Li2  1  0.99349575  0.98936246  0.67314516  1
+  Li  Li3  1  0.99349576  0.32685483  0.01063754  1
+  N  N4  1  0.63937349  0.63966268  0.36033733  1
+  N  N5  1  0.13937351  0.36033733  0.63966267  1
+  O  O6  1  0.59608448  0.33189415  0.96485801  1
+  O  O7  1  0.59608450  0.03514197  0.66810584  1
+  O  O8  1  0.09608449  0.66810585  0.03514198  1
+  O  O9  1  0.09608449  0.96485803  0.33189416  1
+  As  As10  1  0.50046601  0.34087203  0.65912798  1
+  As  As11  1  0.00046600  0.65912797  0.34087202  1

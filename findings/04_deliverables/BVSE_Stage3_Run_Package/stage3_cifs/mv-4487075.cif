@@ -1,0 +1,52 @@
+# generated using pymatgen
+data_LiNdSe3O8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.80381247
+_cell_length_b   6.89372903
+_cell_length_c   11.84209056
+_cell_angle_alpha   76.20056219
+_cell_angle_beta   91.78759955
+_cell_angle_gamma   76.26568043
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiNdSe3O8
+_chemical_formula_sum   'Li2 Nd2 Se6 O16'
+_cell_volume   445.02798931
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.20923473  0.07778108  0.77063103  1
+  Li  Li1  1  0.79076528  0.92221892  0.22936897  1
+  Nd  Nd2  1  0.49999999  0.49999999  0.00000000  1
+  Nd  Nd3  1  0.00000000  0.50000000  0.50000000  1
+  Se  Se4  1  0.80095550  0.99333213  0.60872933  1
+  Se  Se5  1  0.19904450  0.00666787  0.39127068  1
+  Se  Se6  1  0.93090216  0.72034189  0.85888702  1
+  Se  Se7  1  0.06909783  0.27965812  0.14111298  1
+  Se  Se8  1  0.48650815  0.49176294  0.68131027  1
+  Se  Se9  1  0.51349186  0.50823706  0.31868974  1
+  O  O10  1  0.82168515  0.74513265  0.60275451  1
+  O  O11  1  0.17831485  0.25486735  0.39724549  1
+  O  O12  1  0.72614434  0.95603838  0.76728985  1
+  O  O13  1  0.27385566  0.04396160  0.23271016  1
+  O  O14  1  0.08703747  1.00249806  0.63151304  1
+  O  O15  1  0.91296252  -0.00249806  0.36848695  1
+  O  O16  1  0.78135432  0.70578676  0.98078058  1
+  O  O17  1  0.21864568  0.29421325  0.01921942  1
+  O  O18  1  0.17618947  0.80128326  0.89614493  1
+  O  O19  1  0.82381052  0.19871674  0.10385507  1
+  O  O20  1  0.60312979  0.42001147  0.82377302  1
+  O  O21  1  0.39687022  0.57998854  0.17622698  1
+  O  O22  1  0.70600498  0.36903813  0.60750339  1
+  O  O23  1  0.29399503  0.63096186  0.39249661  1
+  O  O24  1  0.27092692  0.35278845  0.67980879  1
+  O  O25  1  0.72907308  0.64721155  0.32019121  1

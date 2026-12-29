@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_LiTaSiO5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.49830780
+_cell_length_b   5.49830794
+_cell_length_c   7.48116323
+_cell_angle_alpha   109.78970881
+_cell_angle_beta   109.78970009
+_cell_angle_gamma   93.55696928
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiTaSiO5
+_chemical_formula_sum   'Li2 Ta2 Si2 O10'
+_cell_volume   196.21377383
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.35991224  0.64008774  0.24999999  1
+  Si  Si1  1  0.64008775  0.35991226  0.75000000  1
+  Li  Li2  1  0.31405703  0.68594297  0.75000000  1
+  Li  Li3  1  0.68594297  0.31405702  0.25000000  1
+  O  O4  1  0.07316608  0.92683392  0.75000000  1
+  O  O5  1  0.92683392  0.07316608  0.25000000  1
+  O  O6  1  0.31483469  0.29770082  0.65171619  1
+  O  O7  1  0.70229921  0.68516535  0.84828383  1
+  O  O8  1  0.68516533  0.70229919  0.34828382  1
+  O  O9  1  0.29770080  0.31483466  0.15171618  1
+  O  O10  1  0.23640336  0.75252489  0.42689391  1
+  O  O11  1  0.24747512  0.76359665  0.07310610  1
+  O  O12  1  0.76359664  0.24747511  0.57310610  1
+  O  O13  1  0.75252489  0.23640334  0.92689389  1
+  Ta  Ta14  1  -0.00000000  0.00000001  0.49999999  1
+  Ta  Ta15  1  -0.00000003  -0.00000001  -0.00000001  1

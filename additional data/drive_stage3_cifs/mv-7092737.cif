@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Na2Li2HfO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.18503184
+_cell_length_b   7.34878646
+_cell_length_c   5.82285282
+_cell_angle_alpha   129.12312554
+_cell_angle_beta   90.00015877
+_cell_angle_gamma   102.51573340
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2Li2HfO4
+_chemical_formula_sum   'Na2 Li2 Hf1 O4'
+_cell_volume   101.52398068
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.36598403  0.73196680  0.20068807  1
+  Na  Na1  1  0.63401596  0.26803320  0.79931193  1
+  Li  Li2  1  0.22205719  0.44411788  0.58234674  1
+  Li  Li3  1  0.77794283  0.55588213  0.41765327  1
+  O  O4  1  0.54966809  1.09933148  0.30076642  1
+  O  O5  1  0.45033190  -0.09933147  0.69923357  1
+  O  O6  1  0.18173339  0.36346526  0.16538068  1
+  O  O7  1  0.81826660  0.63653474  0.83461932  1
+  Hf  Hf8  1  -0.00000002  -0.00000000  0.00000002  1
