@@ -10,7 +10,7 @@ Materials manuscript **4789655**, branch **`revision`**. The [submission files](
 | Initial screening data and model labels | [Stage 3 CSV](<datasets/STAGE-3(8006).csv>), [44-descriptor training CSV](tabpfn/training_dataset.csv), [original uploaded tables](<additional data/uploads/>) and [historical audit](findings/10_historical_provenance/README.md) |
 | Final BVSE calculations | [All 8,006 Stage 3 outcomes](findings/03_supplementary/BVSE_stage3_020A.csv), [failure summary](findings/03_supplementary/BVSE_stage3_failure_summary.csv), [15 fine-grid results](findings/02_results/bvlain_shortlist_fine.csv) and [BVSE training labels](findings/08_arrhenius_rank_audit/training_dataset_BVSE_3D.csv) |
 | Original structures and MD | [8,006 Stage 3 CIFs](<additional data/drive_stage3_cifs/>), [15 shortlisted CIFs](datasets/top_15_cif/), [six raw MD case folders](<additional data/drive_md_source/>) and [six refits](findings/02_results/drive_md_refits/) |
-| Spearman and Pearson evidence | [Paired inputs and all 720 permutations](findings/08_arrhenius_rank_audit/README.md), [correlation figure](findings/04_deliverables/Final_Revision/Figures_and_Tables/Spearman_Rank_Comparison.png) and Supplementary Table S8 |
+| Spearman and Pearson evidence | [Paired inputs and all 720 permutations](findings/08_arrhenius_rank_audit/README.md), [correlation figure](findings/04_deliverables/Final_Revision/Figures_and_Tables/Spearman_Rank_Comparison.png) and the [internal analysis tables](findings/08_arrhenius_rank_audit/Revision_Analysis_Tables_Internal.docx) |
 | Classifiers and TabPFN | [Archived models and imbalance experiments](<class imbalance/>), [TabPFN notebook](tabpfn/), [local TabPFN v2 benchmark and weights](findings/05_internal_bvse_benchmark/), [full reciprocal-distance run](findings/06_full_reciprocal_distance/) and [matched BVSE comparison](findings/09_bvse_grouped_sensitivity/) |
 
 ## Findings folders
@@ -48,6 +48,6 @@ python findings/04_deliverables/release_tools/build_delivery_assets.py
 python findings/01_code/analyze_recovered_md.py
 ```
 
-The Word files in `findings/04_deliverables/Final_Revision/` are the source for the submission. The asset builder exports their Table 4 and Table 5 values directly. The original draft-building scripts remain available for provenance. For the current figures, see the [image and table guide](findings/04_deliverables/Final_Revision/Figures_and_Tables/README.md).
+The Word files in `findings/04_deliverables/Final_Revision/` are the source for the submission. The asset builder exports their Table 4 and Table 5 values directly. The reviewer letter and its figures carry the additional methodological explanations and MSD refits. The expanded BVSE tables and model benchmarks are preserved with the research analyses. For the current figures, see the [image and table guide](findings/04_deliverables/Final_Revision/Figures_and_Tables/README.md).
 
 **Built with PriorLabs-TabPFN** for the internal benchmarks. [TabPFN license](licenses/Prior_Labs_TabPFN_v2_LICENSE.txt) · [Third-party source notices](licenses/README.md)

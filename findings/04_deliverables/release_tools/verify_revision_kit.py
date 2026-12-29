@@ -69,7 +69,7 @@ def verify():
 
     assets = FINAL / 'Figures_and_Tables'
     images = {'Figure_3_descriptor_correlations', 'Figure_6_SMOTE_sensitivity',
-              'Figure_8_LiCaTbBr6_two_MSD_fits', 'Figure_S1_Six_MSD_Curves',
+              'Figure_8_Original_MSD_Fit', 'Figure_8_LiCaTbBr6_two_MSD_fits', 'Figure_S1_Six_MSD_Curves',
               'Table_4', 'Table_5', 'Spearman_Rank_Comparison'}
     for name in images:
         with Image.open(assets / f'{name}.png') as png:

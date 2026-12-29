@@ -7,8 +7,9 @@
 | Six-material Spearman comparison | [PNG](Spearman_Rank_Comparison.png), [PDF](Spearman_Rank_Comparison.pdf), [paired inputs](../../../08_arrhenius_rank_audit/six_paired_inputs.csv) |
 | Figure 3, descriptor correlations | [PNG](Figure_3_descriptor_correlations.png), [PDF](Figure_3_descriptor_correlations.pdf) |
 | Figure 6, SMOTE-NC sensitivity | [PNG](Figure_6_SMOTE_sensitivity.png), [PDF](Figure_6_SMOTE_sensitivity.pdf) |
-| Figure 8, two LiCaTbBr₆ fit windows | [PNG](Figure_8_LiCaTbBr6_two_MSD_fits.png), [PDF](Figure_8_LiCaTbBr6_two_MSD_fits.pdf) |
+| Figure 8, original LiCaTbBr₆ fit window | [PNG](Figure_8_Original_MSD_Fit.png), [PDF](Figure_8_Original_MSD_Fit.pdf) |
 | Figure S1, six MSD curves | [PNG](Figure_S1_Six_MSD_Curves.png) |
+| Figure S2, two alternative LiCaTbBr₆ fits | [PNG](Figure_8_LiCaTbBr6_two_MSD_fits.png), [PDF](Figure_8_LiCaTbBr6_two_MSD_fits.pdf) |
 
 The Word manuscript keeps Tables 4 and 5 editable. The PNG and PDF exports reproduce their cells on single pages. The CSV retains the text in the Word tables. The PNGs were generated directly by the [Python asset builder](../../release_tools/build_delivery_assets.py). To regenerate a PNG from the corresponding vector PDF with ImageMagick and its PDF delegate, run the following from this directory.
 

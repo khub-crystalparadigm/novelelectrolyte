@@ -1,48 +1,19 @@
 {
-  "reviewer_comments_checked_against_original": 14,
-  "yellow_highlight_elements": 1031,
-  "clean_and_marked_text_identical": true,
-  "citation_first_use_verified": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15,
-    16,
-    17,
-    18,
-    19,
-    20,
-    21,
-    22,
-    23,
-    24,
-    25,
-    26,
-    27,
-    28,
-    29,
-    30,
-    31,
-    32,
-    33,
-    34
+  "reviewer_comments": 14,
+  "supplementary_tables": 0,
+  "abstract_words": 105,
+  "matching_marked_and_clean_text": true,
+  "highlight_colors": [
+    "cyan",
+    "yellow"
   ],
-  "abstract_words": 135,
-  "word_render_pages": {
-    "Manuscript_Clean": 19,
-    "Manuscript_Highlighted": 19,
-    "Response_to_Reviewers_Final": 6,
-    "Supplementary_Information": 6
-  }
+  "complete_model_table_cells": true,
+  "word_pdf_pages": {
+    "Manuscript_Highlighted.pdf": 18,
+    "Manuscript_Clean.pdf": 18,
+    "Response_to_Reviewers_Final.pdf": 6,
+    "Supplementary_Information.pdf": 2
+  },
+  "supplementary_figures": 2,
+  "manuscript_research_tables": 5
 }
